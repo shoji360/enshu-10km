@@ -114,7 +114,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド cc195c4b</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド ebf6416a</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -183,7 +183,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド cc195c4b</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド ebf6416a</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -2555,6 +2555,7 @@ function storyTalkTarget(){
  if(!storyEnabled||residentFloor(actors[0])!==1||policeTrip||policeLevel||ACT.trip)return null;
  const earlyNagi=KNOT_SCENE.step===0&&STORY.phase==="stamp"&&storyInsideStore()&&Math.hypot(x-storyNPC("nagi").x,z-storyNPC("nagi").z)<2.65;const id=KNOT_SCENE.step===2||earlyNagi?"nagi":STORY.stamp?(chapterGuide()[1]?.kind==="npc"?chapterGuide()[1].id:null):({register:"yui",stock:"shizue",report:"shizue",nagi:"nagi",stamp:"yui"})[STORY.phase];
  const a=id&&storyNPC(id),me=actors[0];if(!a||a.rescued||!actionRecovered(a)||!residentSameFloor(a)||stance(a,me)!=="idle")return null;
+ if(id==="shizue"&&STORY.phase==="report"&&!STORY.stamp&&storyInsideStore())return null;
  const d=Math.hypot(a.x-x,a.z-z),max=!STORY.stamp&&STORY.phase==="register"?3.15:STORY.phase==="report"&&!STORY.stamp&&!storyInsideStore()?3.2:!STORY.stamp&&STORY.phase==="nagi"?3.45:2.65;if(d>(KNOT_SCENE.step===2&&id==="nagi"?3.45:max)||id==="nagi"&&(storyEntryGuide()||KNOT_SCENE.step===2&&!storyInsideStore()))return null;
  // Yui's reception is an open counter: no precise reticle/line across the desk needed.
  if(id==="yui")return a;
@@ -2592,7 +2593,7 @@ function storyEntryGuide(){
  else if(x<-.05||x>W+.05||z<-.05||z>D+.35)STORY.doorInside=false;
  const inside=STORY.doorInside,inward=["shelve","nagi","bento"].includes(STORY.phase),outward=["report","deliver"].includes(STORY.phase);
  if(inward&&!inside)return{pos:[8.26,12],label:"入口 · 店内へ",text:({shelve:"品出し棚へ",nagi:"凪に弁当箱の話を聞く",bento:"凪の弁当箱を預かる"})[STORY.phase]+"（コンビニ入口から店内へ）",inward:true};
- if(outward&&inside)return{pos:[8.26,12],label:"出口",text:"コンビニの出口",inward:false};
+ if(outward&&inside)return{pos:[8.26,12],label:"出口",text:STORY.phase==="report"?"出口から荷台のしず江へ空箱を返そう":"コンビニの出口",inward:false};
  return storyClassGuide();
 }
 function storyDoorAction(){const g=storyEntryGuide();if(!g||residentFloor(actors[0])!==1||policeTrip||policeLevel||ACT.trip|| (g.classroom?(g.approach||Math.hypot(x+3.53,z-39.41)>3.0):Math.hypot(x-8.26,z-12)>3.35))return null;return g;}
@@ -3139,7 +3140,7 @@ function storyMeaningKey(){
  if(waterSceneActive())return "water"+Math.min(3,WATER_SCENE.step);
  return STORY.stamp?null:STORY.phase;
 }
-function storyMeaning(){const k=storyMeaningKey(),row=STORY_MEANING[k];return row?{key:k,purpose:row[0],next:row[1],meaning:row[2],who:row[3],verb:row[4]}:null;}
+function storyMeaning(){const k=storyMeaningKey(),row=STORY_MEANING[k];return row?{key:k,purpose:row[0],next:k==="report"&&storyEntryGuide()?"コンビニの出口を歩いて出て、荷台のしず江へ空箱を返す（E）":row[1],meaning:row[2],who:row[3],verb:row[4]}:null;}
 function storyMeaningRepeatText(a){
  const q=storyMeaning();if(!q||q.key==="final5")return null;
  if(a.id!=="yui"&&a.id!=="nagi"&&!(a.id==="shizue"&&q.who==="しず江"))return null;
@@ -3162,14 +3163,14 @@ function storyTip(){
  if(KNOT_SCENE.step===3)return "凪の手元を見守る";
  if(knotSeatGuideActive())return "結び直した布片を祖父の席へ";
  if(waterSceneActive())return "水門を調べる";
- if(STORY.stamp)return chapterGuide()[0];const p=STORY.phase;
+ if(STORY.stamp)return chapterGuide()[0];const p=STORY.phase;if(p==="report"&&storyEntryGuide())return "出口から空箱を返しに行く";
  const labels={register:"遠州用事ギルドに登録しよう",boards:"掲示板の3枚を読もう",stock:"店長しず江に品出しを聞く",box:"納品の箱を預かる",shelve:"店内の品出し棚へ",report:"空の箱を店長へ返す",nagi:"店員の凪に話す",bento:"レジ下の弁当箱を預かる",deliver:"夜間教室・祖父の席へ届ける",water:"水門を調べる",stamp:"ギルドのユイに報告する",done:"第1章・最初のスタンプ取得。自由行動"};
  return labels[p]||"今日の用事";
 }
 function storyWaypoint(){
  if(GRAND_SCENE.active)return null;if(LAKE04.letter)return finalGuide()?.pos||null;if(grandSearchGuide())return lake04Guide()?.pos||null;if(knotPending())return null;const knot=knotGuide();if(knot)return knot.pos;
  if(STORY.stamp){const [,o,legacy]=chapterGuide();if(legacy)return questWaypoint(legacy);if(!o)return null;if(o.kind==="npc")return [o.x,o.z];const c=objectMid(o);return[c[0],c[2]];}
- if(waterSceneActive())return waterSceneGuide()?.pos||null;const p=STORY.phase;
+ if(waterSceneActive())return waterSceneGuide()?.pos||null;const p=STORY.phase;if(p==="report"){const e=storyEntryGuide();if(e)return e.pos.slice();}
  const q={register:storyNPC("yui"),boards:questArea["story-board-"+[0,1,2].find(i=>!(STORY.cards&(1<<i)))],stock:storyNPC("shizue"),box:questArea["story-stockbox"],shelve:questArea["story-shelf-"+STORY.stocked],report:storyNPC("shizue"),nagi:storyNPC("nagi"),bento:questArea.bento,deliver:questArea.desk,water:questArea.bell,stamp:storyNPC("yui")}[p];
  if(!q)return null;return q.kind==="npc"?[q.x,q.z]:(()=>{const c=objectMid(q);return[c[0],c[2]];})();
 }
@@ -3189,7 +3190,7 @@ function storySpeak(a){
  if(a.id==="yui"&&STORY.phase==="register"){complete("Q1",INTRO.stage==="street"?"ユイ：「はい、あんたのカード。用事はあの掲示板」":"ユイ：「ようこそ、遠州用事ギルド。これがスタンプカード。掲示板の用事3枚を読んでね」");if(INTRO.stage==="street"){streetCardStart();setTimeout(()=>introReceiveCard(),900);}return true;}
  if(a.id==="yui"&&STORY.phase==="boards"){storyLine("ユイ：「受付横の色付き掲示板3枚をEで読んでね。困っている人と用事が分かるよ。まずはコンビニの品出しから」");return true;}
  if(a.id==="shizue"&&STORY.phase==="stock"){STORY.phase="box";storyLine("しず江：「荷台の緑帯の納品箱だよ。3つのお菓子を店内の品出し棚にお願い」");return true;}
- if(a.id==="shizue"&&STORY.phase==="report"){handOverCargo("story-stockbox",storeOwner);chapterMark("chapter:Q2");wallet+=300;questClearRecord("story:stock","はまかぜストアの品出し","配送箱からお菓子を出して棚を整え、空箱を店長しず江へ返した。","large",["+300円 · 残高 "+wallet+"円","ギルド必須の用事"]);STORY.phase=qstate.get("Q2")==="done"?"water":"nagi";if(STORY.phase==="water"){if(qstate.get("Q20")==="done")STORY.phase="stamp";else{waterSceneStart();storyClock(18.8);}}else storyClock(17);storyLine("しず江：「棚にお菓子が並んだからお客さんが買えるね。手伝いのお礼は300円。夜勤の凪が困ってるから、次は凪に話を聞いて」");return true;}
+ if(a.id==="shizue"&&STORY.phase==="report"){handOverCargo("story-stockbox",storeOwner);chapterMark("chapter:Q2");wallet+=300;questClearRecord("story:stock","はまかぜストアの品出し","配送箱からお菓子を出して棚を整え、空箱を店長しず江へ返した。","large",["+300円 · 残高 "+wallet+"円","ギルド必須の用事"]);STORY.phase=qstate.get("Q2")==="done"?"water":"nagi";if(STORY.phase==="water"){if(qstate.get("Q20")==="done")STORY.phase="stamp";else{waterSceneStart();storyClock(18.8);}}storyLine("しず江：「棚にお菓子が並んだからお客さんが買えるね。手伝いのお礼は300円。夜勤の凪が困ってるから、次は凪に話を聞いて」"+(STORY.phase==="water"?" · 水門の時刻まで待った。":""));return true;}
  if(a.id==="nagi"&&STORY.phase==="nagi"){STORY.phase=qstate.get("Q2")==="carrying"?"deliver":"bento";begin("Q2");storyLine("凪：「夜勤の凪だよ。今日は早く店番に入って、祖父の夕飯を届けに行けないの。ギルドのあなたなら頼める。19時の水門の音が夕飯の合図だよ。まずレジ下の緑紐の弁当箱を預かって、さざなみ湖南小の夜間教室へ届けて。今日でも明日でもいいよ」");return true;}
  if(a.id==="yui"&&STORY.phase==="stamp"){if(WATER_SCENE.step===4){knotStart(a,"yui");return true;}STORY.stamp=true;STORY.phase="done";hatPlay("station");questClearRecord("story:small-stamp","はじめての用事","街の用事を終えてユイに報告し、最初のスタンプを受け取った。","small",["序盤小スタンプ"]);storyLine("ユイ：「あんた、もう街の人だね」");return true;}
  if(a.id==="yui"||a.id==="nagi"&&["bento","deliver","water"].includes(STORY.phase)){if(storyMeaningRepeat(a))return true;}
@@ -3209,7 +3210,7 @@ function storyAction(o){
   else storyLine("店長に品出しを頼まれてから預かろう。");return true;
  }
  if(id.startsWith("story-shelf-")){
-  const i=Number(id.at(-1));if(p==="shelve"&&i===STORY.stocked&&storyInsideStore()){STORY.stocked++;const g=questArea["story-filled-"+i];g.taken=false;dirty=true;STORY.phase=STORY.stocked===3?"report":"shelve";storyLine("お菓子を棚に並べた。"+STORY.stocked+"/3。"+(STORY.phase==="report"?"店長へ空箱を返そう。":"次の区画へ。"));}else storyLine("品出し棚 "+(i+1)+"。"+(i<STORY.stocked?"補充済み。":"順に補充しよう。"));return true;
+  const i=Number(id.at(-1));if(p==="shelve"&&i===STORY.stocked&&storyInsideStore()){STORY.stocked++;const g=questArea["story-filled-"+i];g.taken=false;dirty=true;STORY.phase=STORY.stocked===3?"report":"shelve";storyLine("お菓子を棚に並べた。"+STORY.stocked+"/3。"+(STORY.phase==="report"?"出口から店外へ出て、荷台のしず江に空箱を返そう。":"次の区画へ。"));}else storyLine("品出し棚 "+(i+1)+"。"+(i<STORY.stocked?"補充済み。":"順に補充しよう。"));return true;
  }
  if(id==="story-tomorrow"&&p==="bento"){STORY.deferred=true;storyClock(9);STORY.phase="bento";storyLine("翌朝。弁当箱の用事はまだ残っている。凪から預かろう。");return true;}
  return false;
@@ -12713,7 +12714,7 @@ function homeBedReady(){
  !ZAKO.active.some(a=>a.active&&(monDist(a)<2.5||a.engaged&&a.combatTargetId==="player"&&monDist(a)<15))&&!(lastHostileStrike?.actor?.active&&elapsed-lastHostileStrike.at<5&&monDist(lastHostileStrike.actor)<15);
 }
 function homeBedCancel(){const q=homeBedSession;homeBedSession=null;if(q?.d.open)q.d.close();}
-function homeBedDelta(target){const now=hatHours(),h=(target-now+24)%24;return h<.025?24+h:h;}
+function homeBedDelta(target){const m=worldClock().total,at=Math.floor(m/1440)*1440+Math.round(target*60),next=at>m?at:at+1440;const exact=(9+(elapsed+HAT.clock)/15)*60;return Math.max(0,(next-exact)/60);}
 function homeBedRefresh(){
  const q=homeBedSession;if(!q)return;if(!q.d.open){homeBedSession=null;return;}
  if(!homeBedReady()||Math.hypot(q.x-x,q.z-z)>.12||actionVitals(actors[0]).hurt>q.hurt||actionVitals(actors[0]).hp<q.hp-.001){homeBedCancel();actTell("休憩を中止しました。");return;}
@@ -14954,7 +14955,8 @@ function bearingObjective(){
  const g=LAKE04.letter?finalGuide():grandSearchGuide()?lake04Guide():knotGuide()||waterSceneGuide();
  if(g)return {...g,y:g.object?fallBox(g.object)[1]:g.person?residentGround(g.person):surfaceHeight(...g.pos),floor:1};
  const p=storyWaypoint();if(!p)return null;
- const phase=STORY.phase,labels={register:"ギルド受付・ユイ",boards:"ギルド掲示板",stock:"しず江",box:"納品箱",shelve:"品出し棚",report:"しず江",nagi:"凪",bento:"祖父の弁当箱",deliver:"祖父の席",stamp:"ユイ"};
+ const phase=STORY.phase;if(!STORY.stamp&&phase==="report"&&storyEntryGuide())return {pos:[8.26,12],label:"コンビニ出口",y:surfaceHeight(8.26,12),floor:1,storeExit:true};
+ const labels={register:"ギルド受付・ユイ",boards:"ギルド掲示板",stock:"しず江",box:"納品箱",shelve:"品出し棚",report:"しず江",nagi:"凪",bento:"祖父の弁当箱",deliver:"祖父の席",stamp:"ユイ"};
  const label=STORY.stamp?chapterGuide()[0]:labels[phase]||storyTip();
  return {pos:p,label,y:surfaceHeight(...p),floor:1};
 }
@@ -14972,6 +14974,8 @@ function paintStoryMarker(m){
  const g=bearingObjective();if(!g){e.hidden=true;return;}
  const [a,c]=g.pos,dx=a-x,dz=c-z,d=Math.hypot(dx,dz),f=dx*Math.sin(yaw)-dz*Math.cos(yaw),r=dx*Math.cos(yaw)+dz*Math.sin(yaw);
  const arrow=["↑","↗","→","↘","↓","↙","←","↖"][(Math.round(Math.atan2(r,f)/(Math.PI/4))+8)%8];
+ if(g.storeExit){const text=arrow+" コンビニ出口 · "+(d<10?d.toFixed(1):Math.round(d))+"m · 開口部を歩く";if(e.textContent!==text)e.textContent=text;e.hidden=false;return;}
+ if(!g.tutorial&&!g.ritsu&&!STORY.stamp&&STORY.phase==="report"){const t=storyTalkTarget(),text=t?.id==="shizue"?"荷台のしず江 · 空箱を返す E":arrow+" 荷台のしず江 · "+(d<10?d.toFixed(1):Math.round(d))+"m · 近づく";if(e.textContent!==text)e.textContent=text;e.hidden=false;return;}
  // The three public cards have a proximity action, not a camera-angle action.
  if(!g.tutorial&&!g.ritsu&&!STORY.stamp&&STORY.phase==="boards"){
   const board=storyBoardNear(),read=[0,1,2].filter(i=>STORY.cards&(1<<i)).length;
