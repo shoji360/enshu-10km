@@ -115,7 +115,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド ff48bfcd</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド cc0f21ce</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -184,7 +184,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド ff48bfcd</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド cc0f21ce</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -2141,7 +2141,7 @@ function fieldDefensePaint(){if(!fieldDefense||elapsed>=fieldDefense.until||!fie
  const q=fieldDefense,txt=q.kind==="guard"?(q.perfect?"ジャストガード":"受けた")+(q.damage>0?"  −"+Math.round(q.damage):""):q.kind==="dodge"?(q.perfect?"ジャスト回避":"回避"):"被弾  −"+Math.round(q.damage);if(fieldDefenseUI.textContent!==txt)fieldDefenseUI.textContent=txt;fieldDefenseUI.dataset.kind=q.kind;fieldDefenseUI.hidden=false;
 }
 function fieldBattlePaint(m){
- fieldDefensePaint();
+ fieldDefensePaint();paintRetreatHUD();
  if(!fieldBattle.size&&!fieldGuardKeys.size){if(fieldCueUI&&!fieldCueUI.hidden){fieldCueUI.replaceChildren();fieldCueUI.hidden=true;}fieldMiniFade(false);fieldMiniRect=null;const low=crouched?"立つ Ctrl":"しゃがむ Ctrl";if(fieldCueLow!==low){fieldCueLow=low;$("low").textContent=low;}return;}
  if(!fieldCueUI){fieldCueUI=document.createElement("div");fieldCueUI.id="fieldBattleCues";fieldCueUI.setAttribute("aria-label","戦闘の予備動作");fieldCueUI.style.cssText="position:fixed;inset:0;pointer-events:none;z-index:12";document.body.append(fieldCueUI);}
  const used=new Set(),visible=!document.querySelector("dialog[open]")&&fieldBattleZone();
@@ -9213,6 +9213,7 @@ function zakoCachedTarget(m,reach,pool,fish=false,which="actor"){
 }
 function zakoNotice(a,d){if((d<20||zakoVisible(a.x,a.z,40))&&!ZAKO.seen.has(a.group)&&(residentFloor(a)>1?sees(actors[0],a,40):seesLineForCity(x,z,a.x,a.z))){ZAKO.seen.add(a.group);ZAKO.encounters++;zakoLog("encounter",{group:a.group,species:a.record.id,place:a.place});}}
 function zakoFarStep(a,d,dt){
+ if(a.combatTargetId==="player"&&d>Math.max(26,(a.record.detect||12)+3)){a.actorCache=null;a.engaged=false;a.combatTargetId=null;}
  const interval=d<=60?.25:1;if(elapsed-(a.farAt??-999)<interval)return;
  const step=Math.min(interval,Math.max(dt,elapsed-(a.farAt??elapsed-dt)));a.farAt=elapsed;
  if(d<=60){zakoPerf.simple++;if(d<40)zakoNotice(a,d);const target=a.actorCache?.a,goal=target&&zakoTargetAllowed(a,target)?personPos(target):a.home;zakoMove(a,goal[0],goal[1],a.record.speed*.45,step);}
@@ -15563,6 +15564,40 @@ function zakoFleeFeedback(a,wasFleeing,cause,fromId){
  if(fromId!=="player"&&zakoFeedback.actor!==a)return;
  zakoFeedbackEvent(a,"flee",a.name+"は逃げ出した。",3,{cause,from:fromId});
 }
+function zakoRankRisk(a){
+ if(!a?.active||!a.zako||!residentSameFloor(a)||a.calm>elapsed||a.hp<=0)return false;
+ const r=a.record,base=combatSelected(actors[0],"melee")?.power??5;
+ return r.tier>=3||r.attack>=10&&r.attack>=base*2;
+}
+let retreatHUD=null,retreatArrow=null,retreatText=null,retreatAt=-99,retreatSample=null;
+function retreatSafety(a){return Math.max(12,Math.min(36,Number(a.record.detect||12)+4));}
+function retreatWalkDirection(a,others){
+ const away=Math.atan2(x-a.x,a.z-z);
+ let best=null,score=-Infinity;
+ // Immediate open-ground direction only, no route or teleport, no new aggro behavior.
+ for(const off of [0,-.52,.52,-1.05,1.05,-1.57,1.57]){
+  const angle=away+off,dx=Math.sin(angle),dz=-Math.cos(angle);
+  let clear=0;for(let d=.45;d<=3.15;d+=.45){const A=x+dx*d,B=z+dz*d;if(mallMode?(mallMode.stair||!mallCanWalk(A,B)||!!waterAtPlayer(A,B,false)):playerBlocked(A,B)||!!waterAtPlayer(A,B,false))break;clear=d;}
+  if(clear<1.35)continue;
+  let improvement=Infinity;for(const b of others)improvement=Math.min(improvement,Math.hypot(x+dx*clear-b.x,z+dz*clear-b.z)-monDist(b));
+  const v=improvement+clear*.35-Math.abs(off)*.15;if(v>score){score=v;best=angle;}
+ }
+ return best;
+}
+function paintRetreatHUD(){
+ const valid=fieldBattleZone()&&!document.querySelector("dialog[open]");
+ if(!valid){retreatSample=null;retreatAt=-99;if(retreatHUD)retreatHUD.hidden=true;return;}
+ if(elapsed<retreatAt||elapsed-retreatAt>=.18||retreatSample&&Math.hypot(x-retreatSample.x,z-retreatSample.z)>.7){
+  retreatAt=elapsed;
+  const notice=zakoFeedback.notice,engaged=[...fieldBattle.keys(),...ZAKO.active.filter(a=>a.engaged&&a.combatTargetId==="player"&&monDist(a)<=36)];if(notice?.kind==="rank"&&elapsed<notice.until&&notice.actor&&monDist(notice.actor)<=20)engaged.push(notice.actor);
+  const pool=[...new Set(engaged)].filter(zakoRankRisk).sort((a,b)=>monDist(a)-monDist(b));
+  const a=pool[0];retreatSample=a?{a,x,z,angle:retreatWalkDirection(a,pool),target:retreatSafety(a)}:null;
+ }
+ const q=retreatSample;if(!q||!zakoRankRisk(q.a)||monDist(q.a)>38||!fieldBattle.has(q.a)&&!(q.a.engaged&&q.a.combatTargetId==="player")&&!(zakoFeedback.notice?.kind==="rank"&&zakoFeedback.notice.actor===q.a&&elapsed<zakoFeedback.notice.until)){if(retreatHUD)retreatHUD.hidden=true;return;}
+ if(!retreatHUD){retreatHUD=document.createElement("div");retreatHUD.id="retreatHUD";retreatHUD.setAttribute("role","status");retreatHUD.style.cssText="position:fixed;top:31%;left:50%;transform:translateX(-50%);z-index:13;pointer-events:none;border:1px solid #e8c478;border-radius:9px;background:#3b2c15e8;color:#ffe6a8;padding:6px 12px;font:bold 13px system-ui;white-space:pre-line;text-align:center";retreatArrow=document.createElement("span");retreatArrow.textContent="↑";retreatArrow.style.cssText="display:inline-block;font-size:22px;margin-right:6px;vertical-align:middle";retreatArrow.setAttribute("aria-hidden","true");retreatText=document.createTextNode("");retreatHUD.append(retreatArrow,retreatText);document.body.append(retreatHUD);}
+ const relative=q.angle===null?null:Math.atan2(Math.sin(q.angle-yaw),Math.cos(q.angle-yaw)),d=monDist(q.a),txt="格上注意 · "+q.a.name+"\n"+(relative===null?"周囲を確認して離脱":"矢印方向へ離脱")+" · "+d.toFixed(1)+" / 目安 "+q.target+"m\n追跡が切れるまで距離を取る";
+ retreatArrow.hidden=relative===null;if(relative!==null)retreatArrow.style.transform="rotate("+relative+"rad)";if(retreatText.nodeValue!==txt)retreatText.nodeValue=txt;retreatHUD.dataset.distance=d.toFixed(1);retreatHUD.dataset.target=String(q.target);retreatHUD.dataset.bearing=relative===null?"":String(relative);retreatHUD.hidden=false;
+}
 function zakoRankWarning(a,cause){
  if(!a?.active||a.uiRankAssessed)return;a.uiRankAssessed=true;
  const r=a.record;if(r.tier<3&&r.attack<10)return;
@@ -15650,7 +15685,7 @@ function paintHostileHUD(m){
  if(hp<=0){const v=actionVitals(actors[0]),cause=playerDownReason?.v===v&&playerDownReason.at===v.hurt?playerDownReason.text:"HPが0になり倒れた";
   const tutorial=typeof tutActive==="function"&&tutActive()&&(tutNearPos(TUT_POS.entry,80)||tutNearPos(TUT_POS.hospital,42));
   const next=policeAssistance?.phase==="care"?"交番で手当て中。少し待とう":tutorial?elapsed-v.hurt>=2.5?"［E］救護を受けて再挑戦":"救護を待とう（準備後にEで再挑戦）":policeAssistance?.phase==="transport"?"［E］救護隊と最寄りの交番へ（救護搬送）":elapsed-v.hurt<6?"救護隊を手配中（目安あと "+Math.max(1,Math.ceil(6-(elapsed-v.hurt)))+"秒）。到着したらE":"救護隊を手配中。到着したらEで救護を受ける";
-  const t=cause+"。\n"+next;if(downHUD.textContent!==t)downHUD.textContent=t;downHUD.hidden=false;
+  const t=cause+"。\n所持金・持ち物・進行記録は失わない。救護先へ移動します。\n"+next;if(downHUD.textContent!==t)downHUD.textContent=t;downHUD.hidden=false;
  }else{downHUD.hidden=true;if(playerDownReason)playerDownReason=null;}
  const a=lastHostileStrike?.actor;if(!a?.active||hp<=0||elapsed-lastHostileStrike.at>5||!residentSameFloor(a)||monDist(a)>12){
   const seen=paintForestSighting(m,hp);if(!seen)hostileHUD.hidden=true;
