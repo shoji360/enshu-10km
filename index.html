@@ -115,7 +115,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド 266469e0</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド 02dc80fb</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -184,7 +184,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド 266469e0</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド 02dc80fb</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -7293,13 +7293,23 @@ const southStation={id:"south-station",name:"はまかぜ駅南・噴水広場",
   bx(446.50,h+1.15,717.49,.78,.54,.025,0xe8e1bc);
   bx(446.59,h+1.24,717.52,.60,.11,.025,0x3d91a0);
   bx(446.59,h+1.43,717.52,.60,.11,.025,0xbb7b51);
- },{anchored:true,stationSight:true,stationSouthSight:true,materialKey:"metal",reading:"南口広場・東側の青い水飲み場は無料。北側の駅ナカ・みやげ処ではお土産を買える。はまの塔へは南口広場から東へ。"});
+  // Flat, high-contrast route pictograms on the existing metal board.
+  const P=(a,b)=>[446.59+a,h+b,717.5455],ink=hex(0xfff9e6);
+  const rect=(a,b,w,d)=>quad(P(a,b),P(a+w,b),P(a+w,b+d),P(a,b+d),ink);
+  const arrow=(b,up)=>{rect(.46,b+.026,.025,.058);const c=b+(up?.091:.018),k=b+(up?.052:.056);quad(P(.423,k),P(.523,k),P(.473,c),P(.473,c),ink);};
+  // Bottom: water droplet and south/return arrow. Top: shopping bag and north arrow.
+  quad(P(.055,1.263),P(.115,1.263),P(.138,1.300),P(.086,1.338),ink);
+  quad(P(.055,1.263),P(.086,1.338),P(.034,1.300),P(.041,1.276),ink);
+  rect(.185,1.269,.18,.020);rect(.185,1.311,.12,.018);arrow(1.24,false);
+  rect(.035,1.448,.103,.068);rect(.058,1.516,.018,.014);rect(.103,1.516,.018,.014);rect(.058,1.530,.063,.010);
+  rect(.185,1.457,.18,.020);rect(.185,1.499,.12,.018);arrow(1.43,true);
+ },{anchored:true,stationSight:true,stationSouthSight:true,materialKey:"metal",reading:"南口広場・東側の青い水飲み場は無料。駅案内の前で北を向いていたら振り返り、青緑の床と南口の開口を歩く。広場の舗装の左手（東側）が給水。北側の駅ナカ・みやげ処ではお土産を買える。はまの塔へは南口広場から東へ。"});
  stationSouthSightObjects.push(southBoard);
  const stationSouthSign=(name,a,Y,b,face,color,maxFont=24)=>{landmark(name,a,Y,b,face,"store");const q=streetSigns.pop();q.maxFont=maxFont;q.labelLength=Array.from(name).reduce((n,c)=>n+(c.charCodeAt(0)>255?1:.58),0);Object.assign(q.e.style,{background:color,color:"#fff4df",border:"1px solid #e2cfac"});stationSouthSigns.push(q);};
  stationSouthSign("はまかぜ駅  ↑ 北口・駅ナカ",445,h+3.81,693.67,1,"#356f78",34);
  stationSouthSign("駅ナカ・みやげ処  ↑",435,h+2.95,693.67,1,"#98684c");
- stationSouthSign("南口広場・水飲み場（無料） ↓",449.9,h+2.95,693.67,1,"#28657d");
- stationSouthSign("南口広場・水飲み場（無料） ↑",445,h+3.81,734.27,-1,"#28657d",34);
+ stationSouthSign("南口広場・無料水 ↶ 後ろ",449.9,h+2.95,693.67,1,"#28657d");
+ stationSouthSign("南口広場・無料水 ↑ 青緑の床",445,h+3.81,734.27,-1,"#28657d",34);
  stationSouthSign("駅案内",446.89,h+1.95,717.60,1,"#356f78",22);
  
  // Upper roof covers the existing east-west guideway; its ends remain open for the fictional trains.
@@ -7312,6 +7322,8 @@ const southStation={id:"south-station",name:"はまかぜ駅南・噴水広場",
  bx(411,19.03,723.50,68,.38,.30,0x9eaeb0);bx(411,15.9,723.5,68,.38,.30,0xc6d0c7);
  landmark("はまかぜ駅・南口",445,8.1,735.14,1,"store");
  landmark("東西高速線・駅舎",445,17.0,724,1,"");
+ // Station-owned continuous south entrance paving; underlying solid geometry is untouched.
+ quad([442.10,h+.058,722.5],[447.90,h+.058,722.5],[447.90,h+.058,735],[442.10,h+.058,735],hex(0x7fa7a2));
  bx(438.3,h+4.6,732.8,13.4,.22,8.8,0xbac7c1);
  for(const a of [438.6,451.1])bx(a,h,739.7,.25,4.6,.25,0x93a5a6,true);
  districtMeshes.push({x:445,z:713,verts});
@@ -7320,7 +7332,7 @@ const southStation={id:"south-station",name:"はまかぜ駅南・噴水広場",
  bx(397,h-.10,735,96,.125,46,0xbfc6bb);
  bx(400,h+.023,741,34,.018,34,0x717a80);bx(479,h+.023,742,14,.018,33,0x717a80);
  bx(400,h+.035,774.8,93,.02,4,0x9ba59d);
- bx(439,h+.03,735,12,.022,46,0xd3d2bf);
+ bx(439,h+.03,735,12,.022,46,0xa0c1b5);
  for(let a=402;a<433;a+=4.3){bx(a,h+.051,742,.07,.012,8.5,0xe3e0c7);bx(a,h+.051,765,.07,.012,8.5,0xe3e0c7);}
  for(let b=744;b<774;b+=4.8)bx(485,h+.051,b,7,.012,.07,0xe3e0c7);
  const cars=[[405,744,0x7c99a6],[414,744,0xc1bfb2],[422,766,0x9d8176],[486,758,0xaab1b2]];
@@ -15863,9 +15875,10 @@ $("atlasOpen").onclick=openAtlas;$("atlasClose").onclick=()=>finishAtlasWarp();
 for(const [id,name] of AREAS){const b=document.createElement("button");b.type="button";b.textContent=name;b.title="試遊ワープ： "+name;b.dataset.area=id;b.onclick=()=>visitArea(id);$("atlasSites").append(b);}
 const actButton=document.createElement("button");actButton.type="button";actButton.dataset.site="act";actButton.textContent="はまの塔前";actButton.title="試遊ワープ： はまの塔前";actButton.onclick=visitAct;$("atlasSites").append(actButton);
 function visitDistrict(p){
- const [a,b]=p.gate;if(!atlasSafeArrival(a,b))return false;
- const northArrival=p.name===stationHub.name;[yaw,pitch,facing]=northArrival?[-.24,-.05,-.24]:[0,-.10,0];keys.clear();playerKnockX=playerKnockZ=0;
- updateChunks(x,z,true);checkBasket();worldBudget();finishAtlasWarp();message=northArrival?"はまかぜ駅北・輪の広場に着いた。階段を下りると西に市民の木、東に七灯の記念ガス燈。路線案内と無料の水もある。":p.id==="ichino"?"いちのモール・南入口に着いた。朱の庇をくぐり、館内の北口から回遊モール街へ。":p.name+"・正面。歩いて受付へ。";hud();return true;
+ const southArrival=p.id==="south-station",water=southArrival?publicWaterFountains.find(q=>q.id==="stationSouth"):null;
+ const [a,b]=water?.approach??p.gate;if(!atlasSafeArrival(a,b))return false;
+ const northArrival=p.name===stationHub.name,look=water?Math.atan2(water.X-x,z-water.Z):0;[yaw,pitch,facing]=northArrival?[-.24,-.05,-.24]:southArrival?[look-.24,-.20,look-.24]:[0,-.10,0];keys.clear();playerKnockX=playerKnockZ=0;
+ updateChunks(x,z,true);checkBasket();worldBudget();finishAtlasWarp();message=southArrival?"はまかぜ駅南・噴水広場に着いた。目の前の青い水飲み場は無料。噴水もある。":northArrival?"はまかぜ駅北・輪の広場に着いた。階段を下りると西に市民の木、東に七灯の記念ガス燈。路線案内と無料の水もある。":p.id==="ichino"?"いちのモール・南入口に着いた。朱の庇をくぐり、館内の北口から回遊モール街へ。":p.name+"・正面。歩いて受付へ。";hud();return true;
 }
 for(const p of DISTRICT_BUILD){
  const b=document.createElement("button");b.type="button";b.dataset.site=p.id;b.textContent=p.short;b.title="試遊ワープ： "+p.name;
@@ -20050,7 +20063,7 @@ function publicWaterBuild(){
   },{publicWaterFountain:id,publicWaterPlace:place,materialKey:"metal",anchored:true}));
   publicWaterFountains.push({id,place,o,...found});
   if(id==="stationNorth")stationNorthWaterObject=o;
-  landmark("水飲み場・無料",X,Y+1.56,Z,1,"shop");
+  landmark(id==="stationSouth"?"青い水飲み場・無料":"水飲み場・無料",X,Y+1.56,Z,1,"shop");
   streetSigns.at(-1).restaurantNormal=[found.approach[0]-X,found.approach[1]-Z];streetSigns.at(-1).e.style.background="#28657d";if(id==="stationNorth"||id==="stationSouth"){const q=streetSigns.at(-1);q.maxFont=22;Object.assign(q.e.style,{background:"#28657d",color:"#fff8dd",border:"1px solid #f7e6c9"});}
  }
 }
