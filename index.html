@@ -115,7 +115,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド c48f85fd</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド 266469e0</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -184,7 +184,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド c48f85fd</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド 266469e0</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -1099,7 +1099,7 @@ function wrBuild(){if(!storyEnabled)return;
  landmark('鉄食み兎の巣・南入口',20,surfaceHeight(20,-62)+2.8,-61.8,1,'quest');landmark('鉄食み兎の巣・大きな木',33,surfaceHeight(33,-96)+5.9,-96,1,'quest');landmark('木っ端広場・スギ材',-28,surfaceHeight(-28,-89)+2.5,-89,1,'quest');landmark('急募：親方のハンマー',WR.board[0],surfaceHeight(...WR.board)+1.5,WR.board[1],1,'quest');landmark('金床と湖風・鍛冶工房　北へ（民家の西側）',19.55,surfaceHeight(19.55,20.2)+1.7,20.2,1,'quest');landmark('金床と湖風　青緑の庇が入口',20.25,surfaceHeight(20.25,14.65)+2.0,14.65,1,'store');
  // Visible floor-marks and stakes at the workshop's open side and store exit, no new obstacles.
  const m={x:20,z:16,verts:[],plainSurface:true},keep=verts,prior=active;verts=m.verts;active=null;/* Actual street-side spur, not quest route. */ for(let i=0;i<10;i++){const zz=14.15+i*.94;bx(19.08,surfaceHeight(20,zz)+.018,zz,1.82,.035,.76,0x9caca0,false);}for(let i=0;i<4;i++){const xx=20.55+i*.88;bx(xx,surfaceHeight(xx,14.6)+.018,13.88,.73,.035,1.36,0x9caca0,false);}bx(19.08,surfaceHeight(19.55,20.2),19.98,.12,1.71,.12,0x526c64,false);bx(18.68,surfaceHeight(19.55,20.2)+1.13,19.98,1.28,.57,.15,0x476e69,false);districtMeshes.push(m);verts=keep;active=prior;
- landmark('出口・店外へ',8.2,2.45,11.7,1,'store');dirty=true;
+ landmark('出口・店外へ',8.2,2.45,11.7,-1,'store');landmark('入口・店内へ',8.2,2.45,12.18,1,'store');dirty=true;
 }
 const wrMobs=[...[ [23,-66],[32,-66],[34,-75],[19,-75],[6,-84],[22,-85],[32,-94],[33,-95] ].map((p,i)=>({id:'rabbit'+i,p,kind:'rabbit',boss:i===7})),...[[ -26,-88],[-31,-88],[-24,-93],[-32,-94],[-29,-84],[-22,-86],[-34,-85],[-28,-96]].map((p,i)=>({id:'wood'+i,p,kind:'wood'}))];
 function wrRecord(m){return {id:m.kind==='rabbit'?'WR-RABBIT':'WR-WOOD',num:m.kind==='rabbit'?'WR1':'WR2',name:m.kind==='rabbit'?(m.boss?'鉄食み親兎':'鉄食み兎'):'木の小鬼',tier:1,shape:m.kind==='rabbit'?'rabbit':'mush',hp:m.boss?66:m.kind==='rabbit'?34:23,attack:m.boss?5:3,size:m.boss?.88:m.kind==='rabbit'?.55:.60,color:m.kind==='rabbit'?0xa6a29a:0x9a7549,count:[1,1],speed:m.kind==='rabbit'?1.0:.83,detect:m.kind==='rabbit'?6:5,loot:m.kind==='rabbit'?'鉄くず':'スギ材',prey:[],place:'forest',note:'武器開放の狩場'};}
@@ -2810,13 +2810,16 @@ function storyClassAisleGuide(){
  if(!storyClassInside()||!storyClassCarry()&&!knotSeatGuideActive()||storyClassSeatTarget()||knotSeatGuideActive()&&reach(fallBox(questArea.desk))<2.20)return null;
  const c=objectMid(questArea.desk);return {pos:[c[0],c[2]],label:"祖父の席"};
 }
+// Two points of the same existing opening, not a computed route: aim at the safe side
+// of the frame until centered, then across the threshold so the objective cannot stall on it.
+function stockDoorTarget(inward){const aligned=Math.abs(x-8.26)<.74;return [8.26,inward?(aligned?11.02:13.05):(aligned?13.05:11.02)];}
 function storyEntryGuide(){
  if(!storyEnabled||STORY.stamp||residentFloor(actors[0])!==1)return null;
  if(x>.15&&x<W-.15&&z>.15&&z<D-.45)STORY.doorInside=true;
  else if(x<-.05||x>W+.05||z<-.05||z>D+.35)STORY.doorInside=false;
  const inside=STORY.doorInside,inward=["shelve","nagi","bento"].includes(STORY.phase),outward=["report","deliver"].includes(STORY.phase);
- if(inward&&!inside)return{pos:[8.26,12],label:"入口 · 店内へ",text:({shelve:"品出し棚へ",nagi:"凪に弁当箱の話を聞く",bento:"凪の弁当箱を預かる"})[STORY.phase]+"（コンビニ入口から店内へ）",inward:true};
- if(outward&&inside)return{pos:[8.26,12],label:"出口",text:STORY.phase==="report"?"出口から荷台のしず江へ空箱を返そう":"コンビニの出口",inward:false};
+ if(inward&&!inside)return{pos:STORY.phase==="shelve"?stockDoorTarget(true):[8.26,12],label:"入口 · 店内へ",text:({shelve:"品出し棚へ",nagi:"凪に弁当箱の話を聞く",bento:"凪の弁当箱を預かる"})[STORY.phase]+"（コンビニ入口から店内へ）",inward:true};
+ if(outward&&inside)return{pos:STORY.phase==="report"?stockDoorTarget(false):[8.26,12],label:"出口",text:STORY.phase==="report"?"出口から荷台のしず江へ空箱を返そう":"コンビニの出口",inward:false};
  return storyClassGuide();
 }
 function storyDoorAction(){const g=storyEntryGuide();if(!g||residentFloor(actors[0])!==1||policeTrip||policeLevel||ACT.trip|| (g.classroom?(g.approach||Math.hypot(x+3.53,z-39.41)>3.0):Math.hypot(x-8.26,z-12)>3.35))return null;return g;}
@@ -3315,10 +3318,10 @@ function grandCamera(){
 }
 // OMO-421: authored semantic guidance derived from existing story flags.
 // No saved field, no new quest, no routing. The journal is rendered only when opened/refreshed.
-const STORY_VISUAL_P1=new Set(["nagi","bento","deliver","water0","water1","water2","water3","stamp","knot1","knot2","knot3","knot4","grand"]);
+const STORY_VISUAL_P1=new Set(["box","shelve","report","nagi","bento","deliver","water0","water1","water2","water3","stamp","knot1","knot2","knot3","knot4","grand"]);
 let storyGuidePictures=true,storyBentoLiftAt=-99;try{storyGuidePictures=localStorage.getItem("enshu-story-guide-style-v1")!=="text";}catch{}
-const STORY_ICONS=Object.freeze({talk:'<path d="M4 5h24v17H15l-7 6v-6H4z"/><path d="M10 11h12M10 16h8"/>',bento:'<rect x="4" y="9" width="24" height="15" rx="2"/><path d="M4 13h24M15 9v15M4 17h24"/>',deliver:'<path d="M3 19h26M6 19v9m20-9v9"/><rect x="9" y="8" width="14" height="10" rx="1"/><path d="M16 8v10M9 12h14"/>',wood:'<path d="M8 4h16v25H8zM12 9h8M12 15h8M12 21h4"/><circle cx="16" cy="5" r="2"/>',wheel:'<circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="3"/><path d="M16 5v8m0 6v8M5 16h8m6 0h8M8 8l6 6m4 4 6 6M24 8l-6 6m-4 4-6 6"/>',cloth:'<path d="M6 7c6-6 13 4 20-1l-2 21c-8 3-12-5-18-1zM10 11c4-2 7 2 12 0M10 19c4-2 7 2 12 0"/>',brass:'<path d="M8 5h16l3 5v14l-4 3H8l-3-4V9z"/><circle cx="16" cy="9" r="2"/><path d="M11 16h10M11 21h10"/>',stamp:'<path d="M6 20h20v6H6zM10 20v-5h4v-5c-2-4 6-4 4 0v5h4v5"/>',knot:'<path d="M16 16c-4-1-11-10-12-4-1 6 6 7 12 4 5-3 11-9 12-3 1 7-7 7-12 3l-4 12m4-12 6 12"/>',door:'<path d="M5 29h22M8 29V4h16v25M12 29V8l12-4M18 17h2"/><path d="M1 17h9m-3-3 3 3-3 3"/>'});
-const storyIconFor=k=>({nagi:"talk",bento:"bento",deliver:"deliver",water0:"wood",water1:"wheel",water2:"cloth",water3:"brass",stamp:"stamp",knot1:"stamp",knot2:"knot",knot3:"knot",knot4:"deliver",grand:"knot"}[k]||"talk");
+const STORY_ICONS=Object.freeze({box:'<path d="M4 10l12-5 12 5v16H4zM4 10l12 5 12-5M16 15v11M11 7l12 5"/>',shelf:'<path d="M4 4v24m24-24v24M4 14h24M4 26h24M8 14V8h7v6M18 14V7h6v7M8 26v-7h7v7M18 26v-8h6v8"/>',talk:'<path d="M4 5h24v17H15l-7 6v-6H4z"/><path d="M10 11h12M10 16h8"/>',bento:'<rect x="4" y="9" width="24" height="15" rx="2"/><path d="M4 13h24M15 9v15M4 17h24"/>',deliver:'<path d="M3 19h26M6 19v9m20-9v9"/><rect x="9" y="8" width="14" height="10" rx="1"/><path d="M16 8v10M9 12h14"/>',wood:'<path d="M8 4h16v25H8zM12 9h8M12 15h8M12 21h4"/><circle cx="16" cy="5" r="2"/>',wheel:'<circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="3"/><path d="M16 5v8m0 6v8M5 16h8m6 0h8M8 8l6 6m4 4 6 6M24 8l-6 6m-4 4-6 6"/>',cloth:'<path d="M6 7c6-6 13 4 20-1l-2 21c-8 3-12-5-18-1zM10 11c4-2 7 2 12 0M10 19c4-2 7 2 12 0"/>',brass:'<path d="M8 5h16l3 5v14l-4 3H8l-3-4V9z"/><circle cx="16" cy="9" r="2"/><path d="M11 16h10M11 21h10"/>',stamp:'<path d="M6 20h20v6H6zM10 20v-5h4v-5c-2-4 6-4 4 0v5h4v5"/>',knot:'<path d="M16 16c-4-1-11-10-12-4-1 6 6 7 12 4 5-3 11-9 12-3 1 7-7 7-12 3l-4 12m4-12 6 12"/>',door:'<path d="M5 29h22M8 29V4h16v25M12 29V8l12-4M18 17h2"/><path d="M1 17h9m-3-3 3 3-3 3"/>'});
+const storyIconFor=k=>({box:"box",shelve:"shelf",report:"box",nagi:"talk",bento:"bento",deliver:"deliver",water0:"wood",water1:"wheel",water2:"cloth",water3:"brass",stamp:"stamp",knot1:"stamp",knot2:"knot",knot3:"knot",knot4:"deliver",grand:"knot"}[k]||"talk");
 function storyIconSvg(key){return '<svg viewBox="0 0 32 32" aria-hidden="true" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">'+(STORY_ICONS[key]||STORY_ICONS.talk)+'</svg>';}
 function storyVisualKey(g){if(!storyGuidePictures||!g||g.tutorial||g.ritsu)return null;const k=storyMeaningKey();return STORY_VISUAL_P1.has(k)?k:null;}
 function storyPicturesSet(on){storyGuidePictures=!!on;try{localStorage.setItem("enshu-story-guide-style-v1",on?"picture":"text");}catch{}const b=$("storyGuideStyle");if(b){b.textContent=on?"用事案内：絵（文字に切替）":"用事案内：文字（絵に切替）";b.setAttribute("aria-pressed",String(on));}const e=$("storyMarker");e.dataset.pictureKey="";}
@@ -3400,7 +3403,7 @@ function storyTip(){
 function storyWaypoint(){
  if(GRAND_SCENE.active)return null;if(LAKE04.letter)return finalGuide()?.pos||null;if(grandSearchGuide())return lake04Guide()?.pos||null;if(knotPending())return null;const knot=knotGuide();if(knot)return knot.pos;
  if(STORY.stamp){const [,o,legacy]=chapterGuide();if(legacy)return questWaypoint(legacy);if(!o)return null;if(o.kind==="npc")return [o.x,o.z];const c=objectMid(o);return[c[0],c[2]];}
- if(waterSceneActive())return waterSceneGuide()?.pos||null;const p=STORY.phase;if(p==="report"){const e=storyEntryGuide();if(e)return e.pos.slice();}
+ if(waterSceneActive())return waterSceneGuide()?.pos||null;const p=STORY.phase;if(p==="report"||p==="shelve"){const e=storyEntryGuide();if(e&&!e.classroom)return e.pos.slice();}
  const q={register:storyNPC("yui"),boards:questArea["story-board-"+[0,1,2].find(i=>!(STORY.cards&(1<<i)))],stock:storyNPC("shizue"),box:questArea["story-stockbox"],shelve:questArea["story-shelf-"+STORY.stocked],report:storyNPC("shizue"),nagi:storyNPC("nagi"),bento:questArea.bento,deliver:questArea.desk,water:questArea.bell,stamp:storyNPC("yui")}[p];
  if(!q)return null;return q.kind==="npc"?[q.x,q.z]:(()=>{const c=objectMid(q);return[c[0],c[2]];})();
 }
@@ -3549,10 +3552,10 @@ for(const x of [.27,2.6,5.3,7.04,9.45,10.6,13.25,15.65]){
 }
 for(const [x,w] of [[.29,2.30],[2.69,2.50],[5.39,1.57],[9.54,1.02],[10.70,2.47],[13.36,2.26]])
  for(let j=0;j<4;j++)bx(x,.54+j*.44,12.038+j*.013,w,.405,.026,[0x637a84,0x718c96,0x789397,0x839c9f][j]);
-bx(7.15,0,11.90,.11,2.45,.17,0xa9c0ba);
-bx(9.31,0,11.90,.10,2.45,.17,0xa9c0ba);
-bx(7.22,2.33,11.84,2.15,.14,.24,0x3e534d);
-bx(7.16,-.02,11.91,2.22,.026,.22,0x81928b);
+bx(7.15,0,11.90,.11,2.45,.17,0x299e88);
+bx(9.31,0,11.90,.10,2.45,.17,0x299e88);
+bx(7.22,2.33,11.84,2.15,.14,.24,0xd5b76e);
+bx(7.16,-.02,11.91,2.22,.026,.22,0x299e88);
 fluidSolid.push([-.12,0,.08,12],[15.92,0,16.12,12],[0,-.13,16,.10],[0,11.91,7.1,12.10],[9.42,11.91,16,12.1]);
 
 for(const z of [.16,11.82])for(const y of [1.92,2.06,2.24]){
@@ -3646,7 +3649,7 @@ group("fixture","買い物カゴの台",()=>{
 bx(.48,0,9.27,1.09,.78,1.05,0x7f8f83,true);
 for(let i=0;i<4;i++)bx(.45+i*.29,.77,9.28,.054,.25,.79,0xb7a386);
 });
-bx(7.32,.01,10.64,2.02,.012,1.0,0x50625e);
+bx(7.32,.01,10.64,2.02,.012,1.0,0x287c70);
 for(let i=0;i<13;i++)bx(7.38+i*.145,.023,10.71,.019,.003,.86,0x687c6c);
 group("fixture","ごみ箱",()=>{bx(.36,0,10.84,.55,.86,.62,0x8eaa94,true);bx(.4,.85,10.87,.48,.07,.53,0x536d63);});
 // Capture the unmodified original shop before its neighboring plot is built.
@@ -4069,7 +4072,7 @@ for(let i=0;i<3;i++){
 }
 questProp("story-stockbox","品出し用の納品箱","quest",()=>{bx(13.65,.04,12.83,.52,.34,.42,0xb69768);bx(13.65,.23,12.818,.52,.10,.012,0x219d88);bx(13.65,.23,13.25,.52,.10,.012,0x219d88);for(let i=0;i<3;i++)bx(13.68+i*.16,.38,12.89,.14,.14,.24,[0xba7a62,0x94ad86,0xe3c378][i]);},{materialKey:"board",propOwner:{kind:"group",id:"store"}});
 for(let i=0;i<3;i++){
- const a=10.0+i*.45;questProp("story-shelf-"+i,"品出し棚 "+(i+1),"quest",()=>{bx(a,.73,10.34,.40,.06,.40,0x8b947f);bx(a,.79,10.72,.40,.22,.04,0xd2c19a);},{materialKey:"wood"});
+ const a=10.0+i*.45;questProp("story-shelf-"+i,"品出し棚 "+(i+1),"quest",()=>{bx(a,.73,10.34,.40,.06,.40,0xc59e54);bx(a,.79,10.72,.40,.22,.04,0xefd18f);},{materialKey:"wood"});
  questProp("story-filled-"+i,"補充済みのお菓子 "+(i+1),"fixture",()=>{bx(a+.08,.79,10.4,.23,.22,.26,[0xba7a62,0x94ad86,0xe3c378][i]);},{materialKey:"board",initiallyHidden:true,propOwner:{kind:"group",id:"store"}});
 }
 questProp("story-tomorrow","夕方の用事・明日まで待つ","quest",()=>{bx(10.1,.8,9.81,.29,.09,.21,0xe8ddbd);},{materialKey:"board"});
@@ -13415,7 +13418,7 @@ function shoppingCartHud(){
 }
 function compactHud(){
  const a=actors[0],v=actionVitals(a);survivalHud();shoppingCartHud();if(growthReady&&growthNoticeUntil<performance.now()&&$("growthNotice")?.textContent)$("growthNotice").textContent="";
- if(storyEnabled){document.body.classList.toggle("story-tutorial",!STORY.stamp);$("storyGoal").hidden=false;if(!STORY.stamp&&!$("guide").dataset.original){$("guide").dataset.original=$("guide").innerHTML;$("guide").innerHTML="WASD：移動　Shift：ダッシュ　Space：ジャンプ　C：回避<br>E：インタラクト　Z：近距離　X：遠距離　Q：装備";}else if(STORY.stamp&&$("guide").dataset.original){$("guide").innerHTML=$("guide").dataset.original;delete $("guide").dataset.original;}document.querySelector(".guideHint").textContent=STORY.stamp?"WASD · E · Z/X · Q":"WASD · E";const g=bearingObjective(),b=questBearing(g?.pos);const v=storyTip()+(b?(bearingNear(g,b.distance)?" · すぐそこ":" · "+b.text.replace("（直線）","")+bearingHeight(g)):"");if($("storyGoal").textContent!==v)$("storyGoal").textContent=v;const key=storyVisualKey(g),e=$("storyGoal");e.classList.toggle("story-pictorial",!!key);if(key)e.dataset.display=["nagi","bento","deliver"].includes(key)?"祖父の夕飯":key.startsWith("water")||key==="stamp"?"水門03の異変":"布片と結び目";}
+ if(storyEnabled){document.body.classList.toggle("story-tutorial",!STORY.stamp);$("storyGoal").hidden=false;if(!STORY.stamp&&!$("guide").dataset.original){$("guide").dataset.original=$("guide").innerHTML;$("guide").innerHTML="WASD：移動　Shift：ダッシュ　Space：ジャンプ　C：回避<br>E：インタラクト　Z：近距離　X：遠距離　Q：装備";}else if(STORY.stamp&&$("guide").dataset.original){$("guide").innerHTML=$("guide").dataset.original;delete $("guide").dataset.original;}document.querySelector(".guideHint").textContent=STORY.stamp?"WASD · E · Z/X · Q":"WASD · E";const g=bearingObjective(),b=questBearing(g?.pos);const v=storyTip()+(b?(bearingNear(g,b.distance)?" · すぐそこ":" · "+b.text.replace("（直線）","")+bearingHeight(g)):"");if($("storyGoal").textContent!==v)$("storyGoal").textContent=v;const key=storyVisualKey(g),e=$("storyGoal");e.classList.toggle("story-pictorial",!!key);if(key)e.dataset.display=["box","shelve","report"].includes(key)?"コンビニの品出し": ["nagi","bento","deliver"].includes(key)?"祖父の夕飯":key.startsWith("water")||key==="stamp"?"水門03の異変":"布片と結び目";}
 $("compactStatus").textContent="MP "+Math.floor(magicData(a).mp)+"/"+growthMax(magicData(a),"mp")+" · 用事 "+stamps+"/"+errands.length+(storyEnabled?" · 章 "+grandChapterCount()+"/6"+(grandChapterCount()!==CHAPTER.done.size?" · 必須 "+CHAPTER.done.size+"/6":"")+(CHAPTER.big?" ★":""):"");
  $("compactWallet").textContent=wallet+"円 · カゴ "+basket.length+" · 所持 "+purchased.length+"点";if($("combatCompact"))$("combatCompact").textContent="Z "+(combatSelected(a,"melee")?.name||"素手")+" / X "+(combatSelected(a,"ranged")?.name||"なし");
 }
@@ -15507,7 +15510,7 @@ function bearingObjective(){
  const g=LAKE04.letter?finalGuide():grandSearchGuide()?lake04Guide():knotGuide()||waterSceneGuide();
  if(g)return {...g,y:g.object?fallBox(g.object)[1]:g.person?residentGround(g.person):surfaceHeight(...g.pos),floor:1};
  const p=storyWaypoint();if(!p)return null;
- const phase=STORY.phase;if(!STORY.stamp&&phase==="report"&&storyEntryGuide())return {pos:[8.26,12],label:"コンビニ出口",y:surfaceHeight(8.26,12),floor:1,storeExit:true};
+ const phase=STORY.phase;if(!STORY.stamp&&["shelve","report"].includes(phase)){const door=storyEntryGuide();if(door&&!door.classroom)return {pos:door.pos,label:door.inward?"コンビニ入口":"コンビニ出口",y:surfaceHeight(...door.pos),floor:1,storeDoor:true,storeExit:!door.inward};}
  const labels={register:"ギルド受付・ユイ",boards:"ギルド掲示板",stock:"しず江",box:"納品箱",shelve:"品出し棚",report:"しず江",nagi:"凪",bento:"祖父の弁当箱",deliver:"祖父の席",stamp:"ユイ"};
  const label=STORY.stamp?chapterGuide()[0]:labels[phase]||storyTip();
  return {pos:p,label,y:surfaceHeight(...p),floor:1};
@@ -15525,11 +15528,11 @@ function storyPictureMarker(e,k,icon,text,visible){const sig=k+":"+icon;if(e.dat
 function storyPictureClear(e){if(e.classList.contains("story-pictorial")){e.classList.remove("story-pictorial");e.replaceChildren();delete e.dataset.pictureKey;delete e.dataset.display;}}
 function storyPicturePin(m,g,k){const pin=$("storyPin");if(!k||!actionRecovered(actors[0])||residentFloor(actors[0])!==g.floor||INTRO.active||importantReveal||knotPending()||GRAND_SCENE.active||FINALE.scene||fieldBattle.size||document.querySelector("dialog[open]"))return false;
  let pos=g.pos,y=g.y+.35,icon=storyIconFor(k),ready=false,o=g.object,a=g.person,door=null;
- if(["nagi","bento","deliver","knot4"].includes(k))door=storyEntryGuide();
- if(door){pos=door.pos;y=surfaceHeight(...pos)+1.20;icon="door";}
- else{if(k==="nagi"||k==="stamp"||k==="knot2")a=storyNPC(k==="stamp"?"yui":"nagi");if(k==="bento")o=questArea.bento;if(k==="deliver"||k==="knot4")o=questArea.desk;
+ if(["nagi","bento","deliver","knot4","shelve","report"].includes(k))door=storyEntryGuide();
+ if(door){pos=g.storeDoor?[8.26,12]:door.pos;y=surfaceHeight(...pos)+(g.storeDoor?1.68:1.20);icon="door";}
+ else{if(k==="report")a=storyNPC("shizue");if(k==="box"||k==="shelve")o=storyRequiredProp();if(k==="nagi"||k==="stamp"||k==="knot2")a=storyNPC(k==="stamp"?"yui":"nagi");if(k==="bento")o=questArea.bento;if(k==="deliver"||k==="knot4")o=questArea.desk;
  if(a){pos=[a.x,a.z];y=residentGround(a)+residentHeight(a)*1.48;ready=storyTalkTarget()===a&&!storyNagiDefer(activeTarget);}
- if(o){const b=fallBox(o);if(!b||o.taken)return false;pos=[(b[0]+b[3])*.5,(b[2]+b[5])*.5];y=b[4]+.25;ready=k==="bento"?storyBentoTarget()===o:k==="deliver"?storyClassSeatTarget()===o:k==="knot4"?!!grandNear():waterSceneNear()===o;}}
+ if(o){const b=fallBox(o);if(!b||o.taken)return false;pos=[(b[0]+b[3])*.5,(b[2]+b[5])*.5];y=b[4]+.25;ready=k==="box"||k==="shelve"?storyPriorityProp()===o:k==="bento"?storyBentoTarget()===o:k==="deliver"?storyClassSeatTarget()===o:k==="knot4"?!!grandNear():waterSceneNear()===o;}}
  const [X,Z]=pos,d=Math.hypot(X-x,Z-z);if(d>8.0||Math.abs(y-playerDrawGround())>3.5)return false;
  // This is a local target, not a route. Wrong room/floor is already excluded; keep world marker inside the camera frustum and away from HUD.
  const W=X*m[3]+y*m[7]+Z*m[11]+m[15];if(W<=.08)return false;const px=(X*m[0]+y*m[4]+Z*m[8]+m[12])/W,py=(X*m[1]+y*m[5]+Z*m[9]+m[13])/W;if(Math.abs(px)>.83||py<-.66||py>.72)return false;
@@ -15542,8 +15545,8 @@ function paintStoryMarker(m){
  if(!g){e.hidden=true;return;}
  const [a,c]=g.pos,dx=a-x,dz=c-z,d=Math.hypot(dx,dz),f=dx*Math.sin(yaw)-dz*Math.cos(yaw),r=dx*Math.cos(yaw)+dz*Math.sin(yaw);
  const arrow=["↑","↗","→","↘","↓","↙","←","↖"][(Math.round(Math.atan2(r,f)/(Math.PI/4))+8)%8];
- if(g.storeExit){const text=arrow+" コンビニ出口 · "+(d<10?d.toFixed(1):Math.round(d))+"m · 開口部を歩く";if(e.textContent!==text)e.textContent=text;e.hidden=false;return;}
- if(!g.tutorial&&!g.ritsu&&!STORY.stamp&&STORY.phase==="report"){const t=storyTalkTarget(),text=t?.id==="shizue"?"荷台のしず江 · 空箱を返す E":arrow+" 荷台のしず江 · "+(d<10?d.toFixed(1):Math.round(d))+"m · 近づく";if(e.textContent!==text)e.textContent=text;e.hidden=false;return;}
+ if(g.storeDoor){const name=g.storeExit?"コンビニ出口":"品出し棚 "+(STORY.stocked+1)+"/3",text=arrow+" "+name+" · "+(d<10?d.toFixed(1):Math.round(d))+"m · 青緑の開口部から"+(g.storeExit?"退店":"入店")+" WASD";if(key){storyPictureMarker(e,key,"door",text,arrow+" "+name+" · 青緑の"+(g.storeExit?"出口":"入口")+" · 歩く");storyPicturePin(m,g,key);}else{if(e.textContent!==text)e.textContent=text;e.hidden=false;}return;}
+ if(!g.tutorial&&!g.ritsu&&!STORY.stamp&&STORY.phase==="report"){const t=storyTalkTarget(),text=t?.id==="shizue"?"荷台のしず江 · 空箱を返す E":arrow+" 荷台のしず江 · "+(d<10?d.toFixed(1):Math.round(d))+"m · 近づく";if(key){storyPictureMarker(e,key,"box",text,text);storyPicturePin(m,g,key);}else{if(e.textContent!==text)e.textContent=text;e.hidden=false;}return;}
  // The three public cards have a proximity action, not a camera-angle action.
  if(!g.tutorial&&!g.ritsu&&!STORY.stamp&&STORY.phase==="boards"){
   const board=storyBoardNear(),read=[0,1,2].filter(i=>STORY.cards&(1<<i)).length;
@@ -15554,7 +15557,7 @@ function paintStoryMarker(m){
  if(!g.tutorial&&!g.ritsu&&!STORY.stamp&&["box","shelve"].includes(STORY.phase)){
   const prop=storyPriorityProp(),name=STORY.phase==="box"?"緑帯の納品箱":"品出し棚 "+(STORY.stocked+1)+"/3";
   const label=prop?name+(STORY.phase==="box"?" · 預かる E":" · 並べる E"):arrow+" "+name+" · "+(d<10?d.toFixed(1):Math.round(d))+"m · "+(STORY.phase==="shelve"&&!storyInsideStore()?"店内へ入る":"近づく");
-  if(e.textContent!==label)e.textContent=label;e.hidden=false;return;
+  if(key){storyPictureMarker(e,key,storyIconFor(key),label,label);storyPicturePin(m,g,key);}else{if(e.textContent!==label)e.textContent=label;e.hidden=false;}return;
  }
  const close=bearingNear(g,d),hint=close?(g.tutorial?(g.entering?"南の岩穴へ歩く":g.verb||"操作を確認"):(d<.35?"周囲を確認":f<-.15?"振り返る":Math.abs(r)>.45*d?"向きを合わせる":"正面を確認")):null;
  const verb=g.tutorial?(close?null:g.verb):g.ritsu?null:STORY_MEANING[storyMeaningKey()]?.[4],subject=g.label+(verb?" · "+verb:"");const label=close?(d<.35?"":arrow+" ")+subject+" · すぐそこ · "+hint:arrow+" "+subject+" · "+(d<10?d.toFixed(1):Math.round(d))+"m"+bearingHeight(g);
