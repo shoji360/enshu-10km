@@ -115,7 +115,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド f62914aa</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド b81ce439</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -184,7 +184,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド f62914aa</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド b81ce439</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -2209,10 +2209,59 @@ function hitPushTick(dt){
  }
  return playerPushed;
 }
+// Finishers are presentation-only: they never pause simulation, steering, or damage.
+const finisherFX={events:[],focus:null,last:-99,serial:0};
+function finisherImpact(victim){
+ const box=magicBox(victim),p=[(box[0]+box[3])*.5,box[1]+(box[4]-box[1])*.61,(box[2]+box[5])*.5],floor=residentFloor(victim);
+ if(!p.every(Number.isFinite)||floor!==simFloor()||Math.hypot(p[0]-x,p[2]-z)>34)return;
+ const reduced=fieldMotionPreference.matches,e={p,floor,at:elapsed,id:++finisherFX.serial,seed:finisherFX.serial*2.39996,origin:[x,z],reduced};
+ finisherFX.events.push(e);if(finisherFX.events.length>4)finisherFX.events.shift();
+ // A multi-target sweep makes one camera beat, never a chain of camera snaps.
+ if(!reduced&&elapsed-finisherFX.last>.52){finisherFX.focus=e;finisherFX.last=elapsed;cameraJolt.at=elapsed;cameraJolt.power=1.2;}
+}
+function finisherCamera(eye){
+ const e=finisherFX.focus;if(!e)return null;
+ const t=elapsed-e.at;
+ if(t>=.58||simFloor()!==e.floor||INTRO.active||railRide||ACT.trip||policeTrip||travel.fall||Math.hypot(x-e.origin[0],z-e.origin[1])>2.2||fieldMotionPreference.matches||actionHP(actors[0])<=0){finisherFX.focus=null;return null;}
+ const dx=e.p[0]-eye[0],dy=e.p[1]-eye[1],dz=e.p[2]-eye[2],aim=Math.atan2(dx,-dz),tilt=Math.atan2(dy,Math.hypot(dx,dz));
+ const delta=Math.atan2(Math.sin(aim-yaw),Math.cos(aim-yaw));if(Math.abs(delta)>1.35)return null;
+ const u=t<.095?ease(t/.095):t<.23?1:1-ease((t-.23)/.35);
+ return {eye,yaw:aim,pitch:tilt,weight:u,finish:true};
+}
+function finisherMesh(){
+ if(!finisherFX.events.length)return;
+ const floor=simFloor();
+ for(let i=finisherFX.events.length-1;i>=0;i--){
+  const e=finisherFX.events[i],t=elapsed-e.at,u=t/.52;
+  if(u>=1||e.floor!==floor){finisherFX.events.splice(i,1);continue;}
+  if(u<0)continue;const [X,Y,Z]=e.p,fade=1-u,k=e.reduced?.55:1,c=hex(0xffce64),white=hex(0xfff7df);
+  const r=(.20+1.22*ease(u))*k,thick=.060*fade*k;
+  // A second vertical wave faces the player camera; readable even on sand.
+  const rx=Math.cos(yaw),rz=Math.sin(yaw),rr=(.12+.88*ease(u))*k,band=.043*fade*k;
+  for(let j=0;j<16;j++){
+   const a=j*Math.PI/8,b=a+.29,pt=(a,r)=>[X+rx*Math.cos(a)*r,Y+Math.sin(a)*r,Z+rz*Math.cos(a)*r];
+   quad(pt(a,rr),pt(b,rr),pt(b,rr+band),pt(a,rr+band),j%2?white:c);
+  }
+  for(let j=0;j<12;j++){
+   const a=j*Math.PI/6+e.seed,b=a+.32;
+   const pt=(a,r)=>[X+Math.cos(a)*r,Y-.23+u*.08,Z+Math.sin(a)*r];
+   quad(pt(a,r),pt(b,r),pt(b,r+thick),pt(a,r+thick),c);
+  }
+  // Long tapered shards and a bright star at the actual impact, not the player.
+  if(u<.82)for(let j=0;j<(e.reduced?6:12);j++){
+   const a=e.seed+j*2.39996,d=[Math.cos(a),.18+.68*Math.sin(j*1.83+e.seed),Math.sin(a)],dist=(.06+1.55*ease(u))*k;
+   const L=(.18+.60*(1-Math.abs(u-.19)))*fade*k,w=.093*fade*k;
+   const P=[X+d[0]*dist,Y+d[1]*dist,Z+d[2]*dist],Q=[P[0]+d[0]*L,P[1]+d[1]*L,P[2]+d[2]*L];
+   quad([P[0]-d[2]*w,P[1],P[2]+d[0]*w],[P[0],P[1]+w,P[2]],Q,Q,j%4===0?hex(0xe98f34):j%3?c:white);
+  }
+  if(u<.22){const a=.09+.24*fade*k;bx(X-a/2,Y-a/2,Z-a/2,a,a,a,0xfff5c9);}
+ }
+}
 function combatImpact(attacker,victim,vector=null,sourcePos=null,fatal=false,knockScale=1){
  const visualAt=attacker?.id==="player"&&victim.id!=="player"&&!fatal&&heroImpactAt!==null?heroImpactAt:elapsed;if(victim.id==="player")combatFlash("hurt");else if(attacker?.id==="player")combatFlash("hit",visualAt);if(victim.id==="player"||attacker?.id==="player")hitShake(victim,attacker,1,visualAt);
  const from=sourcePos??(attacker?personPos(attacker):null);
  if(!vector&&from&&Math.hypot(personPos(victim)[0]-from[0],personPos(victim)[1]-from[1])<.001&&attacker){const face=attacker.id==="player"?yaw:(attacker.face??0);vector=[Math.sin(face),-Math.cos(face)];}
+ if(fatal&&attacker?.id==="player"&&victim.id!=="player")finisherImpact(victim);
  queueHitPush(victim,from,vector,fatal,knockScale);
 }
 function gameDamage(a,b,amount,kind,impactVector=null,knockScale=1,damageKind="physical"){
@@ -15138,7 +15187,7 @@ function dynamicMesh(cameraEye=null,cameraPV=null){
  const actorEnd=verts.length,playerGround=actGround();
  if(travel.swim){const surface=waterAtPlayer(x,z,true)?.y??surfaceHeight(x,z);for(let k=0;k<3;k++){const q=(travel.phase*.22+k*.34)%1,r=.28+q*.80;for(let i=0;i<16;i++){const A=i*Math.PI/8,B=(i+1)*Math.PI/8,pt=(t,d)=>[x+Math.cos(t)*d,surface+.035,z+Math.sin(t)*d];quad(pt(A,r),pt(B,r),pt(B,r+.025),pt(A,r+.025),hex(0xbadbd6));}}}
  if(residentFloor(actors[0])===1)for(const q of policePatients.values())if(elapsed>=q.arrive&&Math.hypot(x-q.post.care[0],z-q.post.care[1])<42){const [u,v]=q.post.care,H=q.post.h;bx(u-.28,H+.14,v-.6,.56,.30,1.2,0xa8b8b1);bx(u-.15,H+.18,v-.87,.30,.26,.26,0xd6b59d);}
- hatMesh();copyRoomActors();plazaActors();deliveryActors();linenActors();residentTaskMesh();actionMesh();
+ hatMesh();copyRoomActors();plazaActors();deliveryActors();linenActors();residentTaskMesh();actionMesh();finisherMesh();
  if(ACT.trip?.kind==="lift"){
   bx(555.6,playerGround-.14,686.4,2.8,.14,3.1,0x778784);
   bx(555.6,playerGround,686.4,.10,2.7,3.1,0x60777b);
@@ -15547,7 +15596,7 @@ function paint(){
  weatherHud();miniMapTick();playerVisuals();portraitUpdate();retireHitWobbles();const d=Math.min(devicePixelRatio||1,1.55),w=Math.max(1,Math.floor(canvas.clientWidth*d)),h=Math.max(1,Math.floor(canvas.clientHeight*d));
  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}
  const dark=nightLighting();gl.useProgram(prog);enemyDitherMode(prog,false);weatherUniforms(prog);gl.clearColor(...(fixedCaveInside()?[.06,.085,.105]:weatherSky()),1);gl.uniform1f(nightU,fixedCaveInside()?.30:dark);gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
- knotUpdate();grandUpdate();lake04Update();finalUpdate();const jitter=cameraShakeOffset(),baseEye=pose().map((v,i)=>v+jitter[i]),cardShot=streetCamera(),knotShot=knotCamera(),grandShot=grandCamera(),clueShot=lake04Camera(),endShot=finalCamera(),shot=grandShot||knotShot||cardShot||clueShot||endShot||fortuneViewCamera();document.body.classList.toggle("card-scene",!!cardShot);document.body.classList.toggle("knot-scene",!!knotShot||!!grandShot);const eye=shot?baseEye.map((v,i)=>v+(shot.eye[i]-v)*shot.weight):baseEye;
+ knotUpdate();grandUpdate();lake04Update();finalUpdate();const jitter=cameraShakeOffset(),baseEye=pose().map((v,i)=>v+jitter[i]),cardShot=streetCamera(),knotShot=knotCamera(),grandShot=grandCamera(),clueShot=lake04Camera(),endShot=finalCamera(),shot=grandShot||knotShot||cardShot||clueShot||endShot||fortuneViewCamera()||finisherCamera(baseEye);document.body.classList.toggle("card-scene",!!cardShot);document.body.classList.toggle("knot-scene",!!knotShot||!!grandShot);const eye=shot?baseEye.map((v,i)=>v+(shot.eye[i]-v)*shot.weight):baseEye;
  updateOcclusion(eye);if(grandShot||clueShot||endShot||shot?.fortune)occlusion.enabled=false;setOcclusionUniforms(prog,occlusion.enabled?1:0);const pv=shot?camera(w/h,eye,yaw+Math.atan2(Math.sin(shot.yaw-yaw),Math.cos(shot.yaw-yaw))*shot.weight,pitch+(shot.pitch-pitch)*shot.weight):camera(w/h,eye);gl.uniformMatrix4fv(un,false,pv);gl.uniform3f(eyeU,...eye);paintSigns(pv,eye,w,h);paintTalkMarker(pv,eye,w,h);paintStoryMarker(pv);paintHostileHUD(pv);fieldBattlePaint(pv);questClearTick(shot);
  if(!fixedCaveInside())artSkyPaint(pv,eye);
  if(dirty)staticScene();
