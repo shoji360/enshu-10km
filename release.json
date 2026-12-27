@@ -1,0 +1,25 @@
+{
+  "source_game_sha256": "b1bf7a774d39bd827682331095d05384e7771c4d190d0114c3cc568e0c5f21e1",
+  "index_sha256": "78e1f1137db195a4c54c243302ba137ce0a9623727521651514f3bacbedb9d43",
+  "textures": 5073,
+  "texture_files_by_directory": {
+    "textures": 4659,
+    "monster-textures": 30,
+    "part-textures": 9,
+    "tree-textures": 40,
+    "zako-textures": 35,
+    "pharma-textures": 60,
+    "visual-textures": 17,
+    "fashion-textures": 60,
+    "monster80-textures": 139,
+    "wave1-5-textures": 3,
+    "wave1-5-wheel-textures": 3,
+    "wave1-6-garden-textures": 3,
+    "wave1-6-castle-textures": 3,
+    "wave1-7-textures": 3,
+    "wave1-8-textures": 3,
+    "wave1-9-textures": 3,
+    "wave1-11-textures": 3
+  },
+  "format": "static-github-pages-v1"
+}
