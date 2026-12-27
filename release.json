@@ -1,6 +1,6 @@
 {
-  "source_game_sha256": "3e2c8f0b94949727e61a819805f66bef087ae129b8cb63490968d930dd71e268",
-  "index_sha256": "b08c7cdc8d36923b794e1f5fa19126864ec216419d84b90bf77c5a091c6b288e",
+  "source_game_sha256": "de952f940366a0d884e5b4fa3657657fd9f6ae0edf3e69bfeb0040e9333ef223",
+  "index_sha256": "734bbef102ac986e26f4d5f99f99d9c59983503c2f50ca6e111b15904bcd997f",
   "textures": 5073,
   "texture_files_by_directory": {
     "textures": 4659,
@@ -22,7 +22,9 @@
     "wave1-11-textures": 3
   },
   "format": "static-github-pages-v1",
-  "guide_sha256": "ba724ec130c2b688132f717cced4db632e43a36b60385df0146d5d4d63ac7273",
+  "guide_sha256": "5317f0e49f32c2ae84a0631faf8fa103fe23d8f86404e04f21fc6b3efafc05b7",
   "guide_sections": 13,
-  "release_label": "公開開発版 2026-12-27・元ビルド 3e2c8f0b"
+  "release_label": "公開開発版 2026-12-27・元ビルド de952f94",
+  "gallery_sha256": "c1898ec7c98878e7cf44dc9a7ae300ced34a146d992cd531346ea7c3bcac670a",
+  "gallery_art_count": 46
 }
