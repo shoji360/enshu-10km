@@ -115,7 +115,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド 1f58baf7</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド da4d0fd2</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -184,7 +184,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド 1f58baf7</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド da4d0fd2</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -1270,10 +1270,21 @@ function meleeTrail(a,m,face,q){
  else add(point(0,.40,0),point(0,d*1.15,0));
  while(actionFlashes.length>24)actionFlashes.shift();
 }
+function heroMeleeApproach(a,m,face,rows){
+ if(a.id!=="player"||m.type==="sweep"||travel.swim||travel.fall||railRide||ACT.trip||policeTrip||mallMode?.stair||INTRO.active||importantPose())return null;
+ const hostile=o=>o&&((o.kind==="monster"&&o.active&&(!o.zako||o.hp>0&&o.calm<=elapsed))||(o.kind==="npc"&&!o.rescued&&actionRecovered(o)&&(fieldBattle.has(o)||relation(o,a)==="open"||o.dungeonEnemy)));
+ if(rows.length&&!hostile(rows[0].o))return null;
+ const ox=x,oz=z,base=playerDrawGround(),options=rows.length?[rows[0].o]:[...ZAKO.active,...MON.active,...NPCS].filter(o=>{if(Math.hypot(o.x-x,o.z-z)>m.reach+.65||!residentSameFloor(o))return false;return hostile(o);});
+ const picks=options.map(o=>{const [A,B]=personPos(o),d=Math.hypot(A-x,B-z),ang=Math.atan2(A-x,z-B),delta=Math.abs(Math.atan2(Math.sin(ang-face),Math.cos(ang-face)));return {o,A,B,d,ang,delta};}).filter(r=>r.d>.15&&r.d<=m.reach+.65&&r.delta<=Math.PI*.30&&meleeLine(a,r.o,r.A,r.B)).sort((p,q)=>p.d+p.delta*.45-q.d-q.delta*.45);
+ for(const r of picks){let move=Math.min(m.type==="thrust"?.68:.53,Math.max(0,r.d-(m.type==="thrust"?1.12:.90))),stepN=Math.max(1,Math.ceil(move/.055)),moved=0;
+  for(let i=0;i<stepN;i++){const A=x+Math.sin(r.ang)*move/stepN,B=z-Math.cos(r.ang)*move/stepN;if(!hitPushFree(a,A,B)||!mallMode&&!actUpper()&&!policeLevel&&(waterAtPlayer(A,B)||Math.abs(surfaceHeight(A,B)-base)>.23))break;x=A;z=B;moved+=move/stepN;}
+  const hit=meleeCandidate(a,r.o,m,r.ang);if(hit){return {rows:[hit],face:r.ang,moved,origin:[ox,oz]};}x=ox;z=oz;
+ }return null;
+}
 function meleeStrike(a,q,prepaid=false,preferred=null){
  if(!q||!actionRecovered(a)||a.id==="player"&&motionRolling()||!prepaid&&!combatPay(a,q,"melee"))return null;
  const m=meleeNext(a,q,true);let face=a.id==="player"?yaw:preferred?Math.atan2(personPos(preferred)[0]-a.x,a.z-personPos(preferred)[1]):a.face;
- let rows=meleeTargets(a,m,face,preferred),assist=false;const hits=[];
+ let rows=meleeTargets(a,m,face,preferred),assist=false;const hits=[];const approach=heroMeleeApproach(a,m,face,rows);if(approach){rows=approach.rows;face=approach.face;assist=true;}
  // OMO-262: only a verified recent attacker at arm's reach, only after a normal miss.
  // No camera snap, no extra reach, no hits through walls, no redirect from a deliberate frontal hit.
  if(a.id==="player"&&!rows.length){
@@ -1294,7 +1305,7 @@ function meleeStrike(a,q,prepaid=false,preferred=null){
   if(hit)hits.push(o.name);
  }
  meleeTrail(a,m,face,q);
- const v=actionVitals(a);v.lastMelee={...m,hits,at:elapsed,assist,face};if(a.id==="player"){action=1;const o=rows[0]?.o;if(o?.smithDummy){actTell("試し斬り： "+q.name+" · 威力 "+m.power+" · 振り "+q.cooldown.toFixed(3)+"秒");return v.lastMelee;}actTell(m.label+" "+m.index+"/2："+(hits.length?hits.slice(0,3).join("・")+(hits.length>3?" ほか":"")+" に命中 ("+hits.length+")"+(o?.body?.maxHP?" · 耐久 "+Math.ceil(o.body.hp)+"/"+o.body.maxHP:""):"空振り"));}else a.gesture=.35;
+ const v=actionVitals(a);v.lastMelee={...m,hits,at:elapsed,assist,face,advance:approach?.moved||0};if(a.id==="player"){action=1;const o=rows[0]?.o;if(o?.smithDummy){actTell("試し斬り： "+q.name+" · 威力 "+m.power+" · 振り "+q.cooldown.toFixed(3)+"秒");return v.lastMelee;}actTell(m.label+" "+m.index+"/2："+(hits.length?hits.slice(0,3).join("・")+(hits.length>3?" ほか":"")+" に命中 ("+hits.length+")"+(o?.body?.maxHP?" · 耐久 "+Math.ceil(o.body.hp)+"/"+o.body.maxHP:""):"空振り"));}else a.gesture=.35;
  return v.lastMelee;
 }
 function combatMelee(a,o,low=false,prepaid=false){if(low)return false;return !!meleeStrike(a,combatSelected(a,"melee"),prepaid,o)?.hits.length;}
@@ -13735,6 +13746,7 @@ function portraitUpdate(){
 }
 function charHeld(q,arm,player,g,magic=false,gem=null){
  if(!q||q.sku==="start-hands"||q.sku==="start-sling")return;
+ if(arm.socket){const at=verts.length;charHeld(q,{hand:[0,0,0],tilt:0,turn:0},player,g,magic,gem);const {origin,U,V,W}=arm.socket;for(let i=at;i<verts.length;i+=6){const X=verts[i],Y=verts[i+1],Z=verts[i+2];for(let j=0;j<3;j++)verts[i+j]=origin[j]+X*U[j]+Y*V[j]+Z*W[j];}return;}
  const H=arm.hand,tilt=arm.tilt??0,turn=arm.turn??0,c=q.color??0xaa8d64,axis=charNorm([Math.sin(turn)*.45,Math.cos(tilt),-Math.sin(tilt)]),P=d=>H.map((v,i)=>v+axis[i]*d);
  if(magic){charTube(P(-.41),P(.56),.029,.023,q.sku==="staff_silver"||q.sku==="staff_far"?0xb9cbd0:0x9e7951,6);charTube(P(.42),P(.59),.045,.052,0xd5b987,6);charGem(P(.66),q.sku==="staff_crystal"?.103:.078,magicColors[gem?.element]??0xa9d4fa);return;}
  if(q.household){
@@ -13995,7 +14007,7 @@ function ps1Atlas(palette={skin:0xefba98,body:0x8374b1,eye:0x609887,original:tru
  return entry;
 }
 function ps1Hero(a,player=true,skipBase=false){
- const p=charProfile(a,player);TownVariant.attach(a,p,player);const palette=ps1Palette(p,player),rig=charRig(a,player),start=verts.length,parts={},stats={},B=(rig.moving?Math.abs(Math.sin(rig.phase))* .045:Math.sin(elapsed*2)*.012)-.21*(player&&window.restaurantSeat?1:(sharedLunchPose(a)?.seat??(a.grandSeat||0)));
+ const p=charProfile(a,player);TownVariant.attach(a,p,player);const palette=ps1Palette(p,player),rig=skipBase&&player?student400Rig(charRig(a,player),a):charRig(a,player),start=verts.length,parts={},stats={},B=(rig.moving?Math.abs(Math.sin(rig.phase))* .045:Math.sin(elapsed*2)*.012)-.21*(player&&window.restaurantSeat?1:(sharedLunchPose(a)?.seat??(a.grandSeat||0)));
  if(p.crowdFace){palette.faceKind=p.crowdFace.eye;palette.frames=p.crowdFace.glasses;palette.key+=":crowd:"+palette.faceKind+":"+Number(palette.frames)}
  const gray=PS1_GRAY||window.ps1GrayOverride,skin=palette.skin,hair=player?0x5b3928:p.hair,top=palette.body,leg=player&&!p.bottomFashion&&!p.garment?.some(o=>o.armorSlot==="legs")?0x3e5670:p.legs,shoe=player&&!p.garment?.some(o=>o.armorSlot==="feet")?0x5c454b:p.shoes,sole=0xc8aa8d;
  const H=(c,f=1)=>player?c:charTint(hair,f),S=(c,f=1)=>player?c:charTint(skin,f);
@@ -14197,9 +14209,67 @@ function student400Accessories(p,rig,bob){
  tris=(verts.length-at)/18;return tris;
 }
 
+const heroRigAdd=(a,b)=>a.map((v,i)=>v+b[i]),heroRigSub=(a,b)=>a.map((v,i)=>v-b[i]),heroRigMul=(a,k)=>a.map(v=>v*k),heroRigDot=(a,b)=>a.reduce((n,v,i)=>n+v*b[i],0),heroRigMix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t),heroRigNorm=a=>heroRigMul(a,1/(Math.hypot(...a)||1)),heroRigCross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+function heroRigBetween(A,B){const a=heroRigNorm(A),b=heroRigNorm(B),dot=heroRigDot(a,b);if(dot<-.99999){const n=heroRigNorm(heroRigCross(a,Math.abs(a[1])<.8?[0,1,0]:[0,0,1]));return p=>heroRigSub(heroRigMul(n,2*heroRigDot(n,p)),p);}const v=heroRigCross(a,b);return p=>{const c=heroRigCross(v,p);return heroRigAdd(p,heroRigAdd(c,heroRigMul(heroRigCross(v,c),1/(1+dot))));};}
+const HERO_BIND={upper:.212,lower:.232,hand:.057,shoulderY:1.19,shoulderX:.174};
+const HERO_ARM_RINGS=[
+ {sign:-1,rings:[[150,151,152,153,170,171,172,173],[154,155,156,157],[158,159,160,161],[162,163,164,165],[166,167,168,169],[174,175,176,177],[178,179,180,181,182,183,184,185]],t:[0,.46,1,1,.0,0,1],bone:[0,0,0,1,2,2,3]},
+ {sign:1,rings:[[142,143,144,145,146,147,148,149],[138,139,140,141],[134,135,136,137],[130,131,132,133],[195,196,197,198],[191,192,193,194,199,200,201,202]],t:[0,.75,.55,0,0,1],bone:[0,0,1,2,2,3]}
+];
+// Authored collar/torso/face remain unchanged. The bent-left sleeve and hand are straightened into the common T rest.
+// Per-ring blend is shared by all vertices on a joint; no detached sleeve seam or independently animated item.
+const heroBindByVertex=new Map(),heroBindDebug={};
+{const b=student400Data.meshes.find(m=>m.name==="Body");for(const arm of HERO_ARM_RINGS){const centers=arm.rings.map(r=>r.reduce((p,i)=>heroRigAdd(p,[b.p[i][0],b.p[i][1],-b.p[i][2]]),[0,0,0]).map(v=>v/r.length));const sign=arm.sign,axis=[sign,0,0];
+ const distances=sign<0?[0,.105,.212,.212,.444,.444,.501]:[0,.159,.340,.444,.444,.501];
+ for(let k=0;k<arm.rings.length;k++){const c=centers[k],prev=centers[Math.max(0,k-1)],next=centers[Math.min(centers.length-1,k+1)],d=heroRigSub(next,prev),toT=heroRigBetween(d,axis);
+  for(const i of arm.rings[k]){const p=[b.p[i][0],b.p[i][1],-b.p[i][2]],off=toT(heroRigSub(p,c));heroBindByVertex.set(i,{side:sign,dist:distances[k],off});}
+ }
+ heroBindDebug[sign]={centers,rest:[sign*HERO_BIND.shoulderX,HERO_BIND.shoulderY,0],axis};
+}}
+// Four key poses per attack, separate axes, recoil and recovery. Sockets are computed from the same solved wrist as the skin.
+const HERO_ATTACK={
+ sweep:{hand:[[.45,1.05,.16],[.20,1.12,-.44],[-.25,.98,-.24]],axis:[[.83,.12,.54],[.04,.12,-1],[-1,.03,-.13]],twist:[-.28,.08,.34]},
+ vertical:{hand:[[.24,1.55,.035],[.19,1.19,-.43],[.24,.79,-.35]],axis:[[.06,.95,.32],[0,.23,-1],[.03,-.68,-.75]],twist:[-.10,0,.045]},
+ thrust:{hand:[[.29,.94,.08],[.17,1.13,-.49],[.19,1.11,-.44]],axis:[[.04,.07,-1],[0,.025,-1],[0,.01,-1]],twist:[-.16,.10,.10]}
+};
+function heroRigSocket(H,E,axis){const V=heroRigNorm(axis),d=heroRigSub(H,E);let W=heroRigSub(d,heroRigMul(V,heroRigDot(d,V)));if(Math.hypot(...W)<.03)W=heroRigCross([1,0,0],V);if(Math.hypot(...W)<.03)W=heroRigCross([0,0,1],V);W=heroRigNorm(W);const U=heroRigNorm(heroRigCross(V,W));return {origin:H,U,V,W};}
+function student400Rig(rig,a){
+ const bob=rig.moving?Math.abs(Math.sin(rig.phase))*.035:0,g=rig.gg,attack=g.kind==="melee"&&g.result!=="blocked"&&g.t<1&&!fieldGuarding()&&!rig.roll&&!rig.swim,clip=HERO_ATTACK[g.meleeStyle]||HERO_ATTACK.sweep,poseTime=attack?g.t:1;
+ const ease=t=>clamp(t,0,1)**2*(3-2*clamp(t,0,1)),track=(base,seq,t)=>{const times=[0,.12,.29,.57,1],v=[base,...seq,base];let i=0;while(i<3&&t>times[i+1])i++;return heroRigMix(v[i],v[i+1],ease((t-times[i])/(times[i+1]-times[i])));};
+ const scalar=(base,seq,t)=>track([base],seq.map(v=>[v]),t)[0],twist=attack?scalar(0,clip.twist,poseTime):0;
+ function torso(P,weight=1){const k=twist*weight,c=Math.cos(k),s=Math.sin(k);return [P[0]*c-P[2]*s,P[1],P[0]*s+P[2]*c];}
+ const out=[],solved=[];
+ for(const [i,arm] of rig.arms.entries()){const sign=i===0?-1:1,S=torso([sign*HERO_BIND.shoulderX,HERO_BIND.shoulderY+bob,0]),L=HERO_BIND.upper,F=HERO_BIND.lower,H=HERO_BIND.hand;
+  let target=[sign*.253,.70+bob+(rig.moving?Math.abs(Math.sin(rig.phase))*.025:0),-.065+(rig.moving?sign*Math.sin(rig.phase)*.12:0)],axis=[sign*.08,.82,-.56];
+  if(rig.dash&&!attack){target=[sign*.28,.91+bob,sign*Math.sin(rig.phase)*.19-.05];axis=[sign*.06,.91,-.40];}
+  if(attack&&sign===1){let hands=clip.hand.map(P=>[P[0],P[1]+bob,P[2]]),axes=clip.axis;if(g.bare){axes=[[0,.1,-1],[0,.1,-1],[0,.1,-1]];}target=track(target,hands,poseTime);axis=track(axis,axes,poseTime);}
+  else if(attack&&sign===-1){target=track(target,[[-.31,1.03+bob,-.28],[-.34,.96+bob,.08],[-.33,.85+bob,.16]],poseTime);}
+  if(fieldGuarding()){target=[sign*.20,1.16+bob,-.33];axis=[sign*.53,.80,-.12];}
+  else if(!attack&&(g.kind==="ranged"||rig.casting)&&sign===-1){target=heroRigMix(target,[-.19,1.22+bob,-.42],rig.casting?1:g.wave);axis=heroRigMix(axis,[0,.07,-1],rig.casting?1:g.wave);}
+  else if(!attack&&(g.kind==="interact"&&sign===1||rig.jump||rig.roll||rig.swim||rig.hurt>.05||importantPose())){target=[arm.hand[0],arm.hand[1]+.115,arm.hand[2]];axis=[Math.sin(arm.turn||0)*.45,Math.cos(arm.tilt||0),-Math.sin(arm.tilt||0)];}
+  target=torso(target);axis=heroRigNorm(torso(axis));const vec=heroRigSub(target,S),D=clamp(Math.hypot(...vec),.12,L+F+H-.009),dir=heroRigNorm(vec);let Wri=heroRigAdd(S,heroRigMul(dir,Math.max(.08,D-H))),dist=Math.hypot(...heroRigSub(Wri,S)),unit=heroRigNorm(heroRigSub(Wri,S));
+  const pole=torso([sign*.70,-.55,.40]),poleProj=heroRigSub(pole,heroRigMul(unit,heroRigDot(pole,unit))),bend=heroRigNorm(poleProj),along=(L*L-F*F+dist*dist)/(2*dist),height=Math.sqrt(Math.max(0,L*L-along*along)),E=heroRigAdd(S,heroRigAdd(heroRigMul(unit,along),heroRigMul(bend,height)));
+  let grip=heroRigAdd(Wri,heroRigMul(heroRigNorm(heroRigSub(Wri,E)),H)),socket=heroRigSocket(grip,E,axis);
+  const handAxis=heroRigNorm(heroRigSub(socket.W,heroRigMul(socket.V,heroRigDot(socket.W,socket.V))));
+  // Hand is rigid, and the shaft crosses its palm, never its wrist or elbow.
+  grip=heroRigAdd(Wri,heroRigMul(handAxis,H));socket=heroRigSocket(grip,E,axis);
+  const a0=heroRigNorm(heroRigSub(E,S)),a1=heroRigNorm(heroRigSub(Wri,E)),mid=heroRigNorm(heroRigAdd(a0,a1)),taxis=[sign,0,0],handRot=heroRigBetween(taxis,handAxis);
+  solved.push({S,E,W:Wri,G:grip,a0,a1,mid,handAxis,rot0:heroRigBetween(taxis,a0),rot1:heroRigBetween(taxis,a1),rotMid:heroRigBetween(taxis,mid),rotHand:handRot,sign});
+  out.push({...arm,shoulder:S,elbow:E,hand:grip,wrist:Wri,socket});
+ }
+ return {...rig,arms:out,studentRig:{bob,twist,torso,solved,attack,style:g.meleeStyle||null}};
+}
+function heroTPose(){return {solved:[-1,1].map(sign=>{const S=[sign*HERO_BIND.shoulderX,HERO_BIND.shoulderY,0],a0=[sign,0,0],E=heroRigAdd(S,heroRigMul(a0,HERO_BIND.upper)),W=heroRigAdd(E,heroRigMul(a0,HERO_BIND.lower)),G=heroRigAdd(W,heroRigMul(a0,HERO_BIND.hand)),id=p=>p;return {S,E,W,G,a0,a1:a0,mid:a0,handAxis:a0,rot0:id,rot1:id,rotMid:id,rotHand:id,sign};})};}
+function heroSkinPoint(bind,rig){const R=rig.solved[bind.side<0?0:1],u=bind.dist,L=HERO_BIND.upper,F=HERO_BIND.lower;let C,f;if(u<L-.001){C=heroRigAdd(R.S,heroRigMul(R.a0,u));f=R.rot0;}else if(u<=L+.001){C=R.E;f=R.rotMid;}else if(u<L+F-.001){C=heroRigAdd(R.E,heroRigMul(R.a1,u-L));f=R.rot1;}else{C=heroRigAdd(R.W,heroRigMul(R.handAxis,u-L-F));f=R.rotHand;}return heroRigAdd(C,f(bind.off));}
+const student400Bind=new Array(1200),heroBindFrames=[...new Set([...heroBindByVertex.values()].map(b=>b.side+":"+b.dist))].map(key=>{const [side,dist]=key.split(":").map(Number);return {key,side,dist,index:0};});
+for(let i=0;i<heroBindFrames.length;i++)heroBindFrames[i].index=i;
+const heroBindFrameByKey=new Map(heroBindFrames.map(b=>[b.key,b.index]));
+for(const b of heroBindByVertex.values())b.frame=heroBindFrameByKey.get(b.side+":"+b.dist);
+function heroSkinMatrices(R){return heroBindFrames.map(b=>{const O=heroSkinPoint({...b,off:[0,0,0]},R),U=heroRigSub(heroSkinPoint({...b,off:[1,0,0]},R),O),V=heroRigSub(heroSkinPoint({...b,off:[0,1,0]},R),O),W=heroRigSub(heroSkinPoint({...b,off:[0,0,1]},R),O);return [O,U,V,W];});}
+
 const student400Static=new Float32Array(400*27),student400Local=new Float32Array(400*27),student400World=new Float32Array(400*27),student400Kind=new Uint8Array(1200),student400Blink=new Uint8Array(1200);
 {let n=0;for(const m of student400Data.meshes)for(const i of m.indices){const [X,Y,Z]=m.p[i],u=m.uv[i],col=m.color[i],k=m.components[i],head=m.name!=="Body";let group=head?1:[218,246].includes(k)?2:[234,270].includes(k)?3:[145,198].includes(k)?4:[169,181,189].includes(k)?5:0;
- const o=n*9;student400Static.set([X,Y+(head?student400Data.headPivot[1]:0),-Z,u[0],u[1],1,...col],o);student400Kind[n]=group;student400Blink[n]=m.name==="Eyes"?1:0;student400GearRegion[n]=head?0:[11,99,145,169].includes(k)?1:[218,234].includes(k)?2:[246,270].includes(k)?3:0;n++;}if(n!==1200)throw Error("student400 vertex count");student400Local.set(student400Static);student400World.set(student400Static);}
+ const o=n*9;student400Static.set([X,Y+(head?student400Data.headPivot[1]:0),-Z,u[0],u[1],1,...col],o);student400Kind[n]=group;student400Bind[n]=head?null:k===189?{hide:true,side:-1}:heroBindByVertex.get(i)||null;student400Blink[n]=m.name==="Eyes"?1:0;student400GearRegion[n]=head?0:[11,99,145,169].includes(k)?1:[218,234].includes(k)?2:[246,270].includes(k)?3:0;n++;}if(n!==1200)throw Error("student400 vertex count");student400Local.set(student400Static);student400World.set(student400Static);}
 const student400Image=new Image();student400Image.onload=()=>{student400Ready=true};student400Image.src="./student400-atlas.png";
 const student400PortraitCache=new Map();
 function student400Portrait(canvas){
@@ -14223,13 +14293,19 @@ function student400Portrait(canvas){
 }
 function student400Player(a){
  const old=ps1Hero(a,true,true),rig=old.rig,at=old.start;student400RefreshGear(old.profile);old.parts={};old.ps1=false;old.importStudent=true;
- const phase=rig.phase,wave=Math.sin(phase),bob=rig.moving?Math.abs(wave)*.035:0,walk=rig.moving?(rig.dash?.46:.25):0,arm=-walk*wave*.8;
- const angles=[0,rig.moving?Math.sin(phase*2)*.025:0,-walk*wave,walk*wave,fieldGuarding()?1.18:arm+(rig.gg.kind==="melee"?rig.gg.wave*.9:0),fieldGuarding()?1.18:-arm+(rig.gg.kind==="ranged"?rig.gg.wave*.6:0)],C=angles.map(Math.cos),S=angles.map(Math.sin),pivots=[0,1.278,.727,.727,1.16,1.16],blink=Math.floor(elapsed*2)%13===11&&elapsed%1<.13;
- for(let n=0,i=0;n<1200;n++,i+=9){const k=student400Kind[n],y=student400Static[i+1]-pivots[k],z=student400Static[i+2];student400Local[i+1]=pivots[k]+y*C[k]-z*S[k]+bob;student400Local[i+2]=y*S[k]+z*C[k];student400Local[i+3]=student400Static[i+3]+(blink&&student400Blink[n]?.375:0);}
+ const phase=rig.phase,wave=Math.sin(phase),R=rig.studentRig,bob=R.bob,walk=rig.moving?(rig.dash?.46:.25):0;
+ const lunge=R.attack?(actionVitals(a).lastMelee?.advance||0)*Math.sin(Math.PI*clamp(rig.gg.t/.75,0,1)):0,angles=[0,rig.moving?Math.sin(phase*2)*.025:0,-walk*wave+lunge*.42,walk*wave-lunge*.60,0,0],C=angles.map(Math.cos),S=angles.map(Math.sin),pivots=[0,1.278,.727,.727,1.16,1.16],blink=Math.floor(elapsed*2)%13===11&&elapsed%1<.13;
+ const frames=heroSkinMatrices(R);
+ for(let n=0,i=0;n<1200;n++,i+=9){const k=student400Kind[n],b=student400Bind[n],y=student400Static[i+1]-pivots[k],z=student400Static[i+2];let X,Y,Z;
+  if(b?.hide){[X,Y,Z]=R.solved[0].G;}else if(b){const [O,U,V,W]=frames[b.frame],[u,v,w]=b.off;X=O[0]+U[0]*u+V[0]*v+W[0]*w;Y=O[1]+U[1]*u+V[1]*v+W[1]*w;Z=O[2]+U[2]*u+V[2]*v+W[2]*w;}
+  else{X=student400Static[i];Y=pivots[k]+y*C[k]-z*S[k]+bob;Z=y*S[k]+z*C[k];if(R.twist&&(k===0||k===1)){const a=R.twist*(k===1?.55:clamp((Y-.72)/.45,0,1)),c=Math.cos(a),s=Math.sin(a),xx=X*c-Z*s;Z=X*s+Z*c;X=xx;}}
+  student400Local[i]=X;student400Local[i+1]=Y;student400Local[i+2]=Z;student400Local[i+3]=student400Static[i+3]+(blink&&student400Blink[n]?.375:0);
+ }
  const gearAccessoryTris=student400Accessories(old.profile,rig,bob);old.end=verts.length;student400Count=1200;ps1Stats={...ps1Stats,baseTris:400,triangles:400+(verts.length-at)/18,importedStudent:true,legacyBaseTris:0,gearAccessoryTris,gear:student400GearStats};ps1ActorStats.set(a.id,{...ps1Stats,palette:'student400',race:'人間'});return old;
 }
+function heroLungeOffset(){const q=actionVitals(actors[0]).lastMelee,t=clamp((elapsed-(q?.at??-99))/.16,0,1),d=fieldMotionPreference.matches||actionVitals(actors[0]).gestureUI?.kind!=="melee"||Math.abs((actionVitals(actors[0]).gestureUI?.at??-99)-(q?.at??-99))>.001?0:-(q?.advance||0)*(1-t)*(1-t);return [Math.sin(q?.face||0)*d,-Math.cos(q?.face||0)*d];}
 function student400Capture(renderFacing,selfGround,selfJump,selfFall,selfWobble){
- const c=Math.cos(renderFacing),s=Math.sin(renderFacing),fc=Math.cos(selfFall),fs=Math.sin(selfFall),lift=Math.abs(fs)*.16,rx=(window.restaurantSeat?.renderX??x)+selfWobble[0],rz=(window.restaurantSeat?.renderZ??z)+selfWobble[2],ry=selfGround+selfJump+selfWobble[1],scale=crouched&&!travel.swim?.72:1;
+ const [lx,lz]=heroLungeOffset(),c=Math.cos(renderFacing),s=Math.sin(renderFacing),fc=Math.cos(selfFall),fs=Math.sin(selfFall),lift=Math.abs(fs)*.16,rx=(window.restaurantSeat?.renderX??x)+selfWobble[0]+lx,rz=(window.restaurantSeat?.renderZ??z)+selfWobble[2]+lz,ry=selfGround+selfJump+selfWobble[1],scale=crouched&&!travel.swim?.72:1;
  const swim=travel.swim,fall=travel.fall,rolling=!swim&&!fall&&motionRolling(),phase=travel.phase,wave=Math.sin(phase),sprint=playerMotion().sprinting?.64:0,cs=Math.cos(sprint),ss=Math.sin(sprint),t=rolling?clamp((elapsed-playerMotion().rollAt)/.48,0,1):0,tuck=Math.sin(Math.PI*t),rc=Math.cos(t*Math.PI*2),rs=Math.sin(t*Math.PI*2),sc=Math.cos(.90)*.48,sn=Math.sin(.90),fcos=Math.cos(.20),fsin=Math.sin(.20);
  for(let i=0;i<student400Count*9;i+=9){let a=student400Local[i],v=student400Local[i+1]*scale,w=student400Local[i+2],Y=v;
   if(swim){const limb=v<.57?Math.sin(phase+(a<0?0:Math.PI))*.10:Math.abs(a)>.19?wave*(a<0?.20:-.20):0;v=.15+Y*sc+w*.60+limb;w=-(Y-.75)*sn+w*.42;}
@@ -14737,9 +14813,17 @@ function charCapture(a,model){
   if(mesh.length)textureActorParts.push({id,mesh,actor:a.id,distance:a.id==="player"?-1:Math.hypot(a.x-x,a.z-z)});
  }
 }
-let swingTrail=[],wetFilm=[];
+let swingTrail=[],wetFilm=[],heroTrail=[];
 function characterSwingFX(rig){
- const g=rig.gg;if(g.kind!=="melee"||g.result==="blocked"||g.t<.10||g.t>.99)return;
+ const g=rig.gg;
+ if(rig.studentRig){const W=rig.arms[1].socket,q=combatSelected(actors[0],"melee"),stamp=actionVitals(actors[0]).gestureUI?.at;
+  if(!rig.studentRig.attack||g.t>.74||g.t<.13){heroTrail=[];return;}
+  const c=Math.cos(facing),sn=Math.sin(facing),H=playerDrawGround()+motionJumpHeight(),[lx,lz]=heroLungeOffset(),world=P=>{const [a,b,d]=motionPose(P[0],P[1]*(crouched?.72:1),P[2]);return [x+lx+a*c-d*sn,H+b,z+lz+a*sn+d*c];};
+  const length=g.bare?.12:q?.style==="thrust"?.96:q?.style==="slash"?.65:.72,A=world(heroRigAdd(W.origin,heroRigMul(W.V,g.bare?0:length*.62))),B=world(heroRigAdd(W.origin,heroRigMul(W.V,length)));
+  if(heroTrail.length&&heroTrail[0].stamp!==stamp)heroTrail=[];if(!heroTrail.length||elapsed-heroTrail.at(-1).t>.013)heroTrail.push({A,B,t:elapsed,stamp});heroTrail=heroTrail.filter(p=>elapsed-p.t<.14).slice(-8);
+  for(let i=1;i<heroTrail.length;i++){const p=heroTrail[i-1],n=heroTrail[i],a=clamp(1-(elapsed-p.t)/.14,0,1)*.70,b=clamp(1-(elapsed-n.t)/.14,0,1)*.70;for(const [P,k] of [[p.A,0],[p.B,a],[n.B,b],[p.A,0],[n.B,b],[n.A,0]])swingTrail.push(...P,k,0,0);}return;
+ }
+ if(g.kind!=="melee"||g.result==="blocked"||g.t<.10||g.t>.99)return;
  const H=playerDrawGround()+motionJumpHeight(),a=facing,c=Math.cos(a),sn=Math.sin(a),q=combatSelected(actors[0],"melee"),r=g.bare?1.43:Math.min(1.72,Math.max(.85,(q.reach||1.4)*.72)),fade=1-clamp((g.t-.62)/.37,0,1);
  const local=(u,v,w)=>[x+u*c-w*sn,H+v,z+u*sn+w*c],emit=(P,Q,R,a,b,d)=>swingTrail.push(...P,a,0,0,...Q,b,0,0,...R,d,0,0),strip=(a,b,c,d,A,B,C,D)=>{emit(a,b,c,A,B,C);emit(a,c,d,A,C,D);};
  if(g.meleeStyle==="thrust"){const k=fade*.65;for(const side of [-1,1])strip(local(side*.025,1.10,-.50),local(side*.075,1.10,-r),local(side*.026,1.12,-r),local(side*.012,1.12,-.50),0,k,0,0);return;}
@@ -14814,7 +14898,7 @@ function dynamicMesh(cameraEye=null,cameraPV=null){
   }
  }
  const reveal=importantPose(),turnTo=reveal?Math.atan2(ce[0]-x,z-ce[2]):facing,renderFacing=window.restaurantSeat?.renderYaw??(reveal?facing+Math.atan2(Math.sin(turnTo-facing),Math.cos(turnTo-facing))*reveal.w:facing),c=Math.cos(renderFacing),s=Math.sin(renderFacing),selfWobble=wobbleOffset(actors[0]),selfGround=playerDrawGround(),selfJump=motionJumpHeight(),selfFall=fallAngle(actors[0]),selfFC=Math.cos(selfFall),selfFS=Math.sin(selfFall),selfLift=Math.abs(selfFS)*.16;
- for(let k=j;k<actorEnd;k+=6){const [a,v,w]=motionPose(verts[k],verts[k+1]*(crouched&&!travel.swim?.72:1),verts[k+2]),h=v*selfFC+w*selfFS+selfLift,b=w*selfFC-v*selfFS;verts[k]=(window.restaurantSeat?.renderX??x)+a*c-b*s+selfWobble[0];verts[k+1]=selfGround+h+selfJump+selfWobble[1];verts[k+2]=(window.restaurantSeat?.renderZ??z)+a*s+b*c+selfWobble[2];}
+ const [heroLX,heroLZ]=playerModel.importStudent?heroLungeOffset():[0,0];for(let k=j;k<actorEnd;k+=6){const [a,v,w]=motionPose(verts[k],verts[k+1]*(crouched&&!travel.swim?.72:1),verts[k+2]),h=v*selfFC+w*selfFS+selfLift,b=w*selfFC-v*selfFS;verts[k]=(window.restaurantSeat?.renderX??x)+a*c-b*s+selfWobble[0]+heroLX;verts[k+1]=selfGround+h+selfJump+selfWobble[1];verts[k+2]=(window.restaurantSeat?.renderZ??z)+a*s+b*c+selfWobble[2]+heroLZ;}
  if(playerModel.importStudent)student400Capture(renderFacing,selfGround,selfJump,selfFall,selfWobble);charCapture(actors[0],playerModel);characterSwingFX(playerModel.rig);
  for(const a of NPCS){
   if(a.rescued||!drawableBox(a.bounds)||!residentSameFloor(a))continue;
