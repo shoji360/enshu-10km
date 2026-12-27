@@ -115,7 +115,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド cc0f21ce</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド 0b9f8f39</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -184,7 +184,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド cc0f21ce</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド 0b9f8f39</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -2869,7 +2869,7 @@ function storyEntryGuide(){
  if(x>.15&&x<W-.15&&z>.15&&z<D-.45)STORY.doorInside=true;
  else if(x<-.05||x>W+.05||z<-.05||z>D+.35)STORY.doorInside=false;
  const inside=STORY.doorInside,inward=["shelve","nagi","bento"].includes(STORY.phase),outward=["report","deliver"].includes(STORY.phase);
- if(inward&&!inside)return{pos:STORY.phase==="shelve"?stockDoorTarget(true):[8.26,12],label:"入口 · 店内へ",text:({shelve:"品出し棚へ",nagi:"凪に弁当箱の話を聞く",bento:"凪の弁当箱を預かる"})[STORY.phase]+"（コンビニ入口から店内へ）",inward:true};
+ if(inward&&!inside)return{pos:stockDoorTarget(true),label:"入口 · 店内へ",text:({shelve:"品出し棚へ",nagi:"凪に弁当箱の話を聞く",bento:"凪の弁当箱を預かる"})[STORY.phase]+"（コンビニ入口から店内へ）",inward:true};
  if(outward&&inside)return{pos:STORY.phase==="report"?stockDoorTarget(false):[8.26,12],label:"出口",text:STORY.phase==="report"?"出口から荷台のしず江へ空箱を返そう":"コンビニの出口",inward:false};
  return storyClassGuide();
 }
@@ -3467,14 +3467,14 @@ function storyTip(){
  if(KNOT_SCENE.step===3)return "凪の手元を見守る";
  if(knotSeatGuideActive())return "結び直した布片を祖父の席へ";
  if(waterSceneActive())return "水門を調べる";
- if(STORY.stamp)return chapterGuide()[0];const p=STORY.phase;if(p==="report"&&storyEntryGuide())return "出口から空箱を返しに行く";
+ if(STORY.stamp)return chapterGuide()[0];const p=STORY.phase;if(p==="report"&&storyEntryGuide())return "出口から空箱を返しに行く";if(p==="nagi"&&storyEntryGuide())return "青緑の開口部から入店して凪に話す";if(p==="bento"&&storyEntryGuide())return "青緑の開口部から弁当箱を預かる";
  const labels={register:"遠州用事ギルドに登録しよう",boards:"掲示板の3枚を読もう",stock:"店長しず江に品出しを聞く",box:"納品の箱を預かる",shelve:"店内の品出し棚へ",report:"空の箱を店長へ返す",nagi:"店員の凪に話す",bento:"レジ下の弁当箱を預かる",deliver:"夜間教室・祖父の席へ届ける",water:"水門を調べる",stamp:"ギルドのユイに報告する",done:"第1章・最初のスタンプ取得。自由行動"};
  return labels[p]||"今日の用事";
 }
 function storyWaypoint(){
  if(GRAND_SCENE.active)return null;if(LAKE04.letter)return finalGuide()?.pos||null;if(grandSearchGuide())return lake04Guide()?.pos||null;if(knotPending())return null;const knot=knotGuide();if(knot)return knot.pos;
  if(STORY.stamp){const [,o,legacy]=chapterGuide();if(legacy)return questWaypoint(legacy);if(!o)return null;if(o.kind==="npc")return [o.x,o.z];const c=objectMid(o);return[c[0],c[2]];}
- if(waterSceneActive())return waterSceneGuide()?.pos||null;const p=STORY.phase;if(p==="report"||p==="shelve"){const e=storyEntryGuide();if(e&&!e.classroom)return e.pos.slice();}
+ if(waterSceneActive())return waterSceneGuide()?.pos||null;const p=STORY.phase;if(["report","shelve","nagi","bento"].includes(p)){const e=storyEntryGuide();if(e&&!e.classroom)return e.pos.slice();}
  const q={register:storyNPC("yui"),boards:questArea["story-board-"+[0,1,2].find(i=>!(STORY.cards&(1<<i)))],stock:storyNPC("shizue"),box:questArea["story-stockbox"],shelve:questArea["story-shelf-"+STORY.stocked],report:storyNPC("shizue"),nagi:storyNPC("nagi"),bento:questArea.bento,deliver:questArea.desk,water:questArea.bell,stamp:storyNPC("yui")}[p];
  if(!q)return null;return q.kind==="npc"?[q.x,q.z]:(()=>{const c=objectMid(q);return[c[0],c[2]];})();
 }
@@ -4113,7 +4113,7 @@ function street(){
   const top=[X+.02*Math.sin(j),hh+.08,Z+.03*Math.cos(j)],bottom=[X,.13,Z];for(let i=0;i<8;i++){const k=(i+1)%8;quad(low[i],low[k],mid[k],mid[i],col(c,.76+.09*Math.cos(i)));quad(mid[i],mid[k],high[k],high[i],col(c,.96+.08*Math.cos(i)));quad(high[i],high[k],top,top,col(c,1.10));}
  }aabb(active,from,0,zz,to,.94,zz+.51);});
  }
- for(const [a,b] of [[-6,13.2],[-7,20.8],[-18,23.0],[20,25],[34,24],[17,36.4],[29.06,36.55],[39,38.4],[-5,36.9],[-20,34],[-22,46],[30,14],[35,7],[43,12],[-29,20],[17,45],[30,47],[-27,31],[34,-8],[-11,-8],[5,-11]])streetTree(a,b,.69+rnd()*.6);
+ for(const [a,b] of [[-6,13.2],[-7,20.8],[-18,23.0],[20,25],[34,24],[17,36.4],[29.06,36.55],[39,38.4],[-5,36.9],[-20,34],[-22,46],[30,14],[35,7],[50.8,27.2],[-29,20],[17,45],[30,47],[-27,31],[34,-8],[-11,-8],[5,-11]])streetTree(a,b,.69+rnd()*.6);
  for(const [a,b] of [[-5.73,25.5],[21.14,35.75],[10.44,36.95]]){
   group("fixture","歩道の灯り",()=>{bx(a,0,b,.15,3.75,.15,0x5d756e,true);bx(a-.38,3.52,b,.90,.17,.26,0xb2b697);bx(a-.26,3.49,b-.01,.56,.04,.22,0xe9df9a);});
  }
@@ -5640,12 +5640,54 @@ function neighborhoodBuild(){
  function fixture(name,a,b,w,d,h,color,mat="wood"){
   return group("fixture",name,()=>bx(a,0,b,w,h,d,color,true),{materialKey:mat,anchored:true});
  }
+ // Original low-poly displays. One readable silhouette per existing SKU; no inventory changes.
+ function shopGearDisplay(sku,a,b,y,w,h,d,c,staff=false){
+  const P=(u,v,z=0)=>[a+.06+w*.88*u,y+.035+Math.max(.23,h*.96)*v,b+.04+d*(.78-.49*v)+z];
+  function poly(points,color,t=.025){
+   const A=points.map(q=>P(...q)),B=points.map(q=>P(q[0],q[1],t)),C=hex(color);
+   for(let i=1;i+1<A.length;i++){const p=A[0],q=A[i],r=A[i+1];verts.push(...p,...col(C,.82),...q,...col(C,.82),...r,...col(C,.82));const u=B[0],v=B[i],w=B[i+1];verts.push(...u,...C,...w,...C,...v,...C);}
+   for(let i=0;i<A.length;i++){const j=(i+1)%A.length;quad(A[i],B[i],B[j],A[j],col(C,.62+(i%3)*.07));}
+  }
+  function rail(A,B,width,color,t=.023){
+   const dx=B[0]-A[0],dv=B[1]-A[1],L=Math.hypot(dx,dv)||1,U=-dv/L*width/2,V=dx/L*width/2;
+   poly([[A[0]+U,A[1]+V],[B[0]+U,B[1]+V],[B[0]-U,B[1]-V],[A[0]-U,A[1]-V]],color,t);
+  }
+  const metal=0xc1cbd1,wood=0x7b5138,cream=0xffdfa1,shade=0x4c3d55;
+  if(staff||sku.startsWith("staff_")){
+   rail([.12,.12],[.78,.79],.075,c,.045);rail([.10,.09],[.23,.22],.12,wood,.05);
+   poly([[.72,.75],[.78,.97],[.91,.92],[.95,.79],[.83,.69]],0x8bd6d5,.062);rail([.67,.67],[.87,.81],.08,cream,.042);
+  }else if(sku.includes("_bow")){
+   const pts=[[.12,.10],[.59,.18],[.84,.40],[.84,.62],[.59,.83],[.12,.90]];
+   for(let i=0;i<pts.length-1;i++)rail(pts[i],pts[i+1],i===2?.13:.085,c,.045);
+   rail([.12,.10],[.12,.90],.026,cream,.010);rail([.79,.44],[.79,.58],.17,wood,.055);
+   if(sku.includes("holo")){rail([.30,.13],[.42,.20],.06,0x79dbec);rail([.30,.87],[.42,.80],.06,0x79dbec);}
+  }else if(sku.includes("sword")||sku.includes("blade")||sku.includes("spear")||sku.includes("lance")){
+   const T=sku.includes("spear")||sku.includes("lance"),tip=sku.includes("blade")?0xcba179:metal;
+   rail([.10,.12],[.47,.42],T?.065:.094,wood,.045);
+   if(T){rail([.42,.40],[.76,.76],.06,c,.04);poly([[.65,.70],[.74,.90],[.94,.96],[.83,.76]],tip,.045);}
+   else {poly([[.35,.39],[.44,.25],[.84,.70],[.96,.96],[.72,.86]],tip,.038);rail([.24,.42],[.48,.19],.065,cream,.054);rail([.39,.37],[.84,.85],.025,c,.054);}
+  }else if(sku.includes("axe")){
+   rail([.14,.10],[.73,.78],.09,wood,.045);poly([[.49,.56],[.59,.87],[.88,.90],[.95,.65],[.72,.48]],metal,.055);rail([.72,.48],[.88,.90],.045,c,.052);
+  }else if(sku.includes("hammer")||sku.includes("oar")){
+   rail([.14,.12],[.70,.74],.105,wood,.055);poly([[.52,.63],[.66,.52],[.95,.75],[.79,.96]],c,.09);
+  }else if(sku.includes("umbrella")){
+   rail([.15,.13],[.84,.88],.09,c,.045);rail([.13,.13],[.06,.25],.07,shade,.044);rail([.06,.25],[.12,.33],.065,shade,.044);
+   poly([[.30,.26],[.55,.25],[.85,.86],[.66,.69]],0x6e768f,.032);
+  }else if(sku.includes("slingshot")){
+   rail([.51,.08],[.51,.48],.15,wood,.06);rail([.51,.42],[.24,.85],.09,c,.04);rail([.51,.42],[.78,.85],.09,c,.04);rail([.24,.85],[.78,.85],.025,cream,.018);
+  }else if(sku.includes("gun")){
+   // Stylized toy silhouettes only, not mechanical models.
+   poly([[.11,.47],[.84,.47],[.93,.66],[.37,.79],[.15,.71]],c,.07);poly([[.36,.47],[.47,.14],[.61,.19],[.57,.49]],shade,.05);rail([.18,.67],[.75,.67],.04,cream,.055);
+  }else{poly([[.1,.25],[.85,.25],[.92,.46],[.62,.68],[.14,.58]],c,.07);}
+  // The original tabletop cell remains the pick/collision/physics bound.
+  if(active)aabb(active,a,y,b,a+w,y+Math.max(h,.28),b+d);
+ }
  function merch(p,sku,name,price,mat,color,a,b,y,w,h,d,shape="box",shelf=null){
   return group("product",name,()=>{
    if(shape==="armor"){bx(a+.12,y,b+.06,w-.24,h*.82,d-.12,color);bx(a,y+h*.64,b+.06,w*.22,h*.21,d-.12,color);bx(a+w*.78,y+h*.64,b+.06,w*.22,h*.21,d-.12,color);}
    else if(shape==="round"){lpP1Taper(a,y,b,w,h*.49,d,color,.54,1,0,true);lpP1Taper(a,y+h*.49,b,w,h*.51,d,color,1,.57,0,true);}
-   else if(shape==="fantasy-tool"){bx(a+.12,y,b+.08,w-.24,h*.50,d-.16,color);bx(a+.40,y+h*.5,b+.10,.15,h*.8,d-.20,0x997c5d);bx(a+.05,y+h*.95,b+.1,w-.10,.13,d-.20,color);}
-   else if(shape==="staff"){bx(a+w*.43,y,b+.11,.09,h-.12,.09,color);bx(a+w*.31,y+h-.20,b+.02,.33,.17,.28,0xbcaa87);bx(a+w*.41,y+h-.15,b+.10,.12,.12,.10,0x5d5369);}
+   else if(shape==="fantasy-tool"){shopGearDisplay(sku,a,b,y,w,h,d,color);}
+   else if(shape==="staff"){shopGearDisplay(sku,a,b,y,w,h,d,color,true);}
    else if(shape==="jewel"){
     const cx=a+w*.5,cz=b+d*.5;bx(a+.025,y,b+.025,w-.05,.045,d-.05,0x827b83);bx(cx-.075,y+.045,cz-.075,.15,.07,.15,0xc8b578);
     const tip=[cx,y+h,cz],base=[[cx-.075,y+.105,cz-.075],[cx+.075,y+.105,cz-.075],[cx+.075,y+.105,cz+.075],[cx-.075,y+.105,cz+.075]];
@@ -5668,6 +5710,7 @@ function neighborhoodBuild(){
   for(let i=2;i<w-1;i+=3)if(Math.abs(i-w/2)>2.4)bx(a+i,.86,front+.01,1.65,1.18,.065,0x7b969c);
   urbanRoofs.push([a,b,a+w,front]);
   landmark(p.name,mid,2.95,front+.22,1,"store");
+  if(p.kind==="tools"){const priceSign=(text,X,Y,Z,face)=>{landmark(text,X,Y,Z,face,"store");const q=streetSigns.at(-1);q.maxFont=21;Object.assign(q.e.style,{background:"#fff0ca",color:"#52371f",border:"2px solid #9b7952",whiteSpace:"nowrap"});};priceSign("木剣 480円 · 手斧 680円",mid,2.28,front+.20,1);priceSign("鉄骨傘 850円 · 練習弓 1200円",mid,1.92,front+.20,1);priceSign("木剣 480円 ／ 森の練習弓 1200円",mid,2.35,front-.27,-1);}
   const reg=group("register",p.name+"のレジ",()=>{
    bx(a+w-4.8,0,front-4.6,3.4,.91,.85,0xa18969,true);
    bx(a+w-4.85,.91,front-4.65,3.5,.10,.95,0xc2b89b);
@@ -13127,6 +13170,72 @@ function rollReadDust(){
  }
 }
 let homeExitPrompt=null;
+// One contextual doorway, evaluated only near movement/time changes. No quest route.
+let shopExitCache=null,shopExitPrompt=null,shopExitWalk=null;
+function shopExitProbe(force=false){
+ const f=simFloor(),m=mallMode?.m??null;
+ if(!force&&shopExitCache&&shopExitCache.f===f&&shopExitCache.m===m&&Math.hypot(x-shopExitCache.x,z-shopExitCache.z)<.40&&elapsed>=shopExitCache.t&&elapsed-shopExitCache.t<.32)return shopExitCache.q;
+ let q=null;
+ const finish=v=>(shopExitCache={x,z,t:elapsed,f,m,q:v},v);
+ if(INTRO.active||homeRoomInside()||fixedCaveInside()||ACT.trip||policeTrip||railRide||!actionRecovered(actors[0]))return finish(null);
+ function door(id,name,A,B,dx,dz,Y,mall=false){
+  return {id,name,A,B,dx,dz,Y,mall,d:Math.hypot(x-A,z-B)};
+ }
+ if(mallMode){
+  const p=mallStoreAt(x,z);
+  if(p?.front&&p.e&&!mallMode.stair){
+   const [A,B]=mallWorld(p.e,...p.front),dx=-p.side*p.e.vx,dz=-p.side*p.e.vz;
+   q=door(p.id,p.label,A,B,dx,dz,p.h,true);
+  }
+  return finish(q);
+ }
+ if(f!==1)return finish(null);
+ const rest=restaurantInside(),superShop=superAt(x,z),p=rest||(superShop&&z<superShop.z+superShop.d?superShop:null)||retailAt(x,z)||staffChainAt(x,z)||branchAt(x,z);
+ if(p){
+  if(rest&&Number.isFinite(p.k)&&p.localW&&p.localD){const [A,B]=restaurantBranchPoint(p,p.localW/2,p.localD),[dx,dz]=restaurantBranchNormal(p);q=door(p.id,p.name,A,B,dx,dz,p.h??actGround());}
+  else{const w=p.w??W,d=p.d??D,F=p.z+d,Y=p.h??actGround(),doors=p.doors?.length?p.doors:[p.x+w*.5];
+   if(z<F+.03){for(const A of doors){const a=door(p.id,p.name,A,F,0,1,Y);if(!q||a.d<q.d)q=a;}}
+  }
+ }else if(x>0&&x<W&&z>0&&z<D+.04){q=door("initial-shop","はまかぜストア",8.26,D,0,1,actGround());}
+ else if(scienceAt(x,z)){q=door(techShop.id,techShop.name,techShop.gate[0],techShop.z+techShop.d,0,1,techShop.h);}
+ return finish(q);
+}
+function shopExitReady(q){if(!q||q.d>1.9)return false;const dx=q.A-x,dz=q.B-z;return dx*Math.sin(yaw)-dz*Math.cos(yaw)>-.12||q.d<.25;}
+function shopExitPromptPaint(){
+ const q=shopExitProbe(),show=q&&!document.querySelector("dialog[open]")&&!(q.id==="initial-shop"&&STORY.phase==="report"&&STORY.stocked===3&&!STORY.stamp);
+ if(!show){if(shopExitPrompt&&!shopExitPrompt.hidden)shopExitPrompt.hidden=true;return;}
+ if(!shopExitPrompt){const e=document.createElement("div");e.id="shopExitPrompt";e.style.cssText="position:fixed;left:50%;transform:translateX(-50%);bottom:82px;padding:5px 12px;border:1px solid #a4955a;background:#fff0ca;color:#433524;border-radius:7px;z-index:14;pointer-events:none;font-weight:700;font-size:13px";document.body.append(e);shopExitPrompt=e;}
+ const bearing=Math.atan2(q.A-x,z-q.B),rel=Math.atan2(Math.sin(bearing-yaw),Math.cos(bearing-yaw)),arrow=Math.abs(rel)<.55?"↑":Math.abs(rel)>2.55?"↓":rel>0?"→":"←";
+ const t=shopExitReady(q)?"E · 店の出口（黄色い印）":arrow+" 出口 · "+Math.ceil(q.d)+"m · 黄色い床印";
+ if(shopExitPrompt.textContent!==t)shopExitPrompt.textContent=t;if(shopExitPrompt.hidden)shopExitPrompt.hidden=false;
+}
+function shopExitDraw(){
+ const q=shopExitProbe();if(!q||q.d>28)return;
+ const {A,B,Y,dx,dz}=q,H=Y+.035,U=dz,V=-dx;
+ const P=(s,t,h=0)=>[A+U*s+dx*t,H+h,B+V*s+dz*t];
+ const C=hex(0xe6c655),D=hex(0x5b5144);
+ // Yellow door threshold plus an arrow in the direction of the actual opening.
+ quad(P(-.78,-.30),P(.78,-.30),P(.78,-.07),P(-.78,-.07),C);
+ quad(P(-.155,-1.20),P(.155,-1.20),P(.155,-.78),P(-.155,-.78),C);
+ const a=P(-.48,-.85),b=P(.48,-.85),c=P(0,-.36);verts.push(...a,...C,...b,...C,...c,...C);
+ for(const t of [-.70,.70]){quad(P(t-.06,-.12,.05),P(t+.06,-.12,.05),P(t+.06,-.12,.53),P(t-.06,-.12,.53),C);}
+}
+function shopExitCan(q,A,B){return q.mall?mallCanWalk(A,B):!playerBlocked(A,B);}
+function shopExitInteract(){
+ const q=shopExitProbe(true);if(!shopExitReady(q)||q.id==="initial-shop"&&STORY.phase==="report"&&STORY.stocked===3&&!STORY.stamp)return false;
+ const path=[[q.A-q.dx*.44,q.B-q.dz*.44],[q.A+q.dx*1.12,q.B+q.dz*1.12]];let from=[x,z];
+ for(const p of path){const d=Math.hypot(p[0]-from[0],p[1]-from[1]),n=Math.max(1,Math.ceil(d/.09));for(let i=1;i<=n;i++){const t=i/n,A=from[0]+(p[0]-from[0])*t,B=from[1]+(p[1]-from[1])*t;if(!shopExitCan(q,A,B)){actTell("出口の通路を空けて、黄色い印まで歩こう。");return true;}}from=p;}
+ shopExitWalk={q,path,index:0,f:simFloor(),m:mallMode?.m??null};keys.clear();actTell("店の外へ出る。");return true;
+}
+function shopExitStep(dt){
+ const r=shopExitWalk;if(!r)return false;const q=r.q;
+ if(keys.size||simFloor()!==r.f||(mallMode?.m??null)!==r.m||Math.hypot(x-q.A,z-q.B)>3.3||worldModalTop()||!actionRecovered(actors[0])){shopExitWalk=null;return false;}
+ const p=r.path[r.index];if(!p){shopExitWalk=null;walk=0;shopExitCache=null;checkBasket();return false;}
+ const dx=p[0]-x,dz=p[1]-z,d=Math.hypot(dx,dz),n=Math.min(d,3.7*dt);
+ if(d<.035){r.index++;return true;}
+ const A=x+dx/d*n,B=z+dz/d*n;if(!shopExitCan(q,A,B)){shopExitWalk=null;actTell("出口をふさぐ物がある。");return false;}
+ x=A;z=B;facing=Math.atan2(dx,-dz);walk+=dt*10;elapsed+=dt;checkBasket();return true;
+}
 function homeExitPromptPaint(){
  const show=homeRoomInside()&&!document.querySelector("dialog[open]");
  if(!show){if(homeExitPrompt&&!homeExitPrompt.hidden)homeExitPrompt.hidden=true;return;}
@@ -13134,7 +13243,7 @@ function homeExitPromptPaint(){
  const text=homeExitNear()?"E · 自宅を出る":"出口 · 南の黄色い床印へ";if(homeExitPrompt.textContent!==text)homeExitPrompt.textContent=text;homeExitPrompt.hidden=false;
 }
 function playerVisuals(){
- homeExitPromptPaint();hitFlashDraw();
+ homeExitPromptPaint();shopExitPromptPaint();hitFlashDraw();
  const m=playerMotion(),v=actionVitals(actors[0]),g=v.gestureUI;
  document.body.classList.toggle("sprinting",m.sprinting&&!document.querySelector("dialog[open]")&&v.hp>0);
  const p=$("actionPulse");if(g?.kind==="melee"&&["hit","miss"].includes(g.result)){const age=elapsed-g.at,contact=heroMotionAt({...g,type:g.meleeStyle});p.classList.toggle("show",age>=contact&&age<contact+.42&&!document.querySelector("dialog[open]"));}else if(!g||elapsed-g.at>.70)p.classList.remove("show");
@@ -13505,7 +13614,7 @@ function motionPose(u,v,w){
 }
 
 function step(dt){
- if(homeExitStep(dt)||stockExitStep(dt))return;
+ if(homeExitStep(dt)||stockExitStep(dt)||shopExitStep(dt))return;
  if(kiteState.active)kiteTick(dt);if(spaReady&&!spaContains(x,z))spaReady=false;
  if(questClearActive||keys.size&&worldModalTop())keys.clear();
  if(importantReveal&&["KeyW","KeyA","KeyS","KeyD","ArrowUp","ArrowDown","ArrowLeft","ArrowRight"].some(k=>keys.has(k)))importantClear();
@@ -15236,7 +15345,7 @@ function rainVisualStroke(a,y,b,pv,w,h,wind,eye){
 }
 
 function dynamicMesh(cameraEye=null,cameraPV=null){
- student400Count=0;beastBatchCount=0;beastActorStats.clear();textureActorParts=[];ps1Mesh=[];ps1Batches.clear();ps1ActorStats.clear();swingTrail=[];wetFilm=[];const save=verts;verts=[];
+ student400Count=0;beastBatchCount=0;beastActorStats.clear();textureActorParts=[];ps1Mesh=[];ps1Batches.clear();ps1ActorStats.clear();swingTrail=[];wetFilm=[];const save=verts;verts=[];shopExitDraw();
  for(const o of propObjects())if(o.broken&&o.env.ash&&drawableBox(bodyBounds(o))&&(o.mallFloor??1)===simFloor()){
   const b=o.body,X=b.base[0]+b.px,Z=b.base[2]+b.pz,H=b.base[1],r=Math.min(1.1,Math.max(.12,b.halfX,b.halfZ)),c=b.props.fixture==="vehicle"?0x74818a:o.material==="wood"?0x8d7259:0x8d9284;
   for(let i=0;i<6;i++){const t=i*2.4,w=.12+r*.25;bx(X+Math.cos(t)*r*.60-w/2,H+.025,Z+Math.sin(t)*r*.60-w/2,w,.09+r*.10,w*.8,c);}
@@ -15797,7 +15906,7 @@ function bearingObjective(){
  const g=LAKE04.letter?finalGuide():grandSearchGuide()?lake04Guide():knotGuide()||waterSceneGuide();
  if(g)return {...g,y:g.object?fallBox(g.object)[1]:g.person?residentGround(g.person):surfaceHeight(...g.pos),floor:1};
  const p=storyWaypoint();if(!p)return null;
- const phase=STORY.phase;if(!STORY.stamp&&["shelve","report"].includes(phase)){const door=storyEntryGuide();if(door&&!door.classroom)return {pos:door.pos,label:door.inward?"コンビニ入口":"コンビニ出口",y:surfaceHeight(...door.pos),floor:1,storeDoor:true,storeExit:!door.inward};}
+ const phase=STORY.phase;if(!STORY.stamp&&["shelve","report","nagi","bento"].includes(phase)){const door=storyEntryGuide();if(door&&!door.classroom)return {pos:door.pos,label:door.inward?"コンビニ入口":"コンビニ出口",y:surfaceHeight(...door.pos),floor:1,storeDoor:true,storeExit:!door.inward};}
  const labels={register:"ギルド受付・ユイ",boards:"ギルド掲示板",stock:"しず江",box:"納品箱",shelve:"品出し棚",report:"しず江",nagi:"凪",bento:"祖父の弁当箱",deliver:"祖父の席",stamp:"ユイ"};
  const label=STORY.stamp?chapterGuide()[0]:labels[phase]||storyTip();
  return {pos:p,label,y:surfaceHeight(...p),floor:1};
@@ -15832,7 +15941,7 @@ function paintStoryMarker(m){
  if(!g){e.hidden=true;return;}
  const [a,c]=g.pos,dx=a-x,dz=c-z,d=Math.hypot(dx,dz),f=dx*Math.sin(yaw)-dz*Math.cos(yaw),r=dx*Math.cos(yaw)+dz*Math.sin(yaw);
  const arrow=["↑","↗","→","↘","↓","↙","←","↖"][(Math.round(Math.atan2(r,f)/(Math.PI/4))+8)%8];
- if(g.storeDoor){const name=g.storeExit?"コンビニ出口":"品出し棚 "+(STORY.stocked+1)+"/3",can=g.storeExit&&!!stockExitPath(),text=arrow+" "+name+" · "+(d<10?d.toFixed(1):Math.round(d))+"m · 青緑の開口部から"+(g.storeExit?"退店":"入店")+(can?" E / WASD":" WASD");if(key){storyPictureMarker(e,key,"door",text,arrow+" "+name+" · 青緑の"+(g.storeExit?"出口":"入口")+(can?" · 外へ E":" · 歩く"));storyPicturePin(m,g,key);}else{if(e.textContent!==text)e.textContent=text;e.hidden=false;}return;}
+ if(g.storeDoor){const name=g.storeExit?"コンビニ出口":STORY.phase==="nagi"?"凪に会う · コンビニ入口":STORY.phase==="bento"?"弁当箱 · コンビニ入口":"品出し棚 "+(STORY.stocked+1)+"/3",can=g.storeExit&&!!stockExitPath(),text=arrow+" "+name+" · "+(d<10?d.toFixed(1):Math.round(d))+"m · 青緑の開口部から"+(g.storeExit?"退店":"入店")+(can?" E / WASD":" WASD");if(key){storyPictureMarker(e,key,"door",text,arrow+" "+name+" · 青緑の"+(g.storeExit?"出口":"入口")+(can?" · 外へ E":" · 歩く"));storyPicturePin(m,g,key);}else{if(e.textContent!==text)e.textContent=text;e.hidden=false;}return;}
  if(!g.tutorial&&!g.ritsu&&!STORY.stamp&&STORY.phase==="report"){const t=storyTalkTarget(),text=t?.id==="shizue"?"荷台のしず江 · 空箱を返す E":arrow+" 荷台のしず江 · "+(d<10?d.toFixed(1):Math.round(d))+"m · 近づく";if(key){storyPictureMarker(e,key,"box",text,text);storyPicturePin(m,g,key);}else{if(e.textContent!==text)e.textContent=text;e.hidden=false;}return;}
  // The three public cards have a proximity action, not a camera-angle action.
  if(!g.tutorial&&!g.ritsu&&!STORY.stamp&&STORY.phase==="boards"){
@@ -18354,6 +18463,7 @@ function restaurantBuild(){
   fixture(p.name+"・注文カウンター",()=>{bx(counterX,Y,Z+1.0,Math.min(W-4,7),1.05,1.0,b.trim,true);bx(counterX+.2,Y+1.05,Z+1.15,.6,.25,.35,0x536366);for(let n=0;n<3;n++)bx(counterX+1.2+n*.7,Y+1.05,Z+1.18,.30,.19,.48,p.id==="gohachi"?0xd6b894:p.id==="mochi"?0xdba74e:0xaab3b0);},{anchored:true});
   // An entrance-side menu can be reached without walking into the hall.
   p.entry=fixture(p.name+"・入口注文",()=>{bx(C-1.8,Y,Z+D+.35,.12,1.7,.7,b.trim,true);bx(C-1.76,Y+.8,Z+D+.25,.18,.75,.90,0xf5e4c3);},{anchored:true,restaurant:{site:p.id,mode:"quick"}});
+  if(p.id==="sukitto"){landmark("お品書き・注文 E",C-1.72,Y+1.74,Z+D+.72,1,"store");const q=streetSigns.at(-1);q.maxFont=18;Object.assign(q.e.style,{background:"#fff0ca",color:"#51351f",border:"2px solid #c68b2c"});}
   const n=p.id==="sawaraka"?6:p.id==="sukitto"?3:4;
   p.chairs=[];
   for(let i=0;i<n;i++){
@@ -18479,8 +18589,9 @@ restaurantDialog.addEventListener("close",()=>{if(restaurantDialog.open)return;s
 function restaurantInside(){return restaurantLocal(x,z).find(p=>x>p.x+.27&&x<p.x+p.w-.27&&z>p.z+.27&&z<p.z+p.d-.27);}
 function restaurantPreferred(direct,f){
  if(f!==1||policeLevel||policeTrip||ACT.trip||!actionRecovered(actors[0]))return null;
- const p=restaurantInside();if(!p)return null;
+ const p=restaurantInside();
  if(direct?.restaurant&&restaurantNear(direct))return direct;
+ if(!p){const q=restaurantSites.find(p=>p.id==="sukitto"),o=q?.entry;if(q&&o&&z>=q.z+q.d-.22&&z<=q.z+q.d+2.1&&Math.abs(x-(q.x+q.w*.5))<=2.25&&restaurantNear(o)&&(!direct||direct.kind==="fixture"||direct.kind==="tree"))return o;return null;}
  const marked=p.sharedLunchSeat;if(sharedLunchApproachReach(p,marked)&&direct?.kind!=="monster"&&!(direct?.kind==="npc"&&Math.hypot((direct.x??Infinity)-x,(direct.z??Infinity)-z)<1.50))return marked;
  if(direct&&direct.kind!=="fixture"&&direct.kind!=="shelf"&&direct.kind!=="tree")return null;
  let best=null,score=Infinity;
@@ -20805,7 +20916,7 @@ function tutSetup(){
  for(const [a,b,label] of [[4,30.8,"湖畔の洞窟 ↑ 北・食料と回復"],[100,101.7,"ソラの捜索・行き方 E"],[100,99.1,"ソラの捜索・行き方 E"],[20,-22,"湖畔の森 ↑ 北"],[20,-53.6,"生垣の手前を左 ←"],[-1,-57,"湖岸北へ ↑"],[-1,-103,"湖畔の森 ↑"],[10,-180,"月銀堂の湖側 ↖"],[6,-230,"湖側を北へ ↑"],[6,-275,"青いリボンの岩場 ↖"],[-8,-281.5,"岩場の手前を左 ←"],[-25,-283.5,"洞窟へ北 ↑"],[-25,-294,"ランタンのある洞窟 ↑"]]){
   landmark(label,a,surfaceHeight(a,b)+1.5,b,1,"shop");const q=streetSigns.at(-1);q.fixedCaveInfoSign=a===4&&b===30.8?"lake":a===100?"diner":null;q.fixedCaveGuide=!q.fixedCaveInfoSign;q.maxFont=19;Object.assign(q.e.style,{background:"#d9bd5e",color:"#3a3924"});
  }
- const oldInteract=playerInteractAction;playerInteractAction=function(...args){if(homeExitInteract())return;if(fixedCaveInteract())return;if(tutRescue())return;const k=tutNear();if(k&&actionRecovered(actors[0])&&tutInteract(k))return;return oldInteract(...args);};$("use").onclick=playerInteractAction;
+ const oldInteract=playerInteractAction;playerInteractAction=function(...args){if(homeExitInteract())return;if(stockExitPath()&&stockExitStart())return;if(shopExitInteract())return;if(fixedCaveInteract())return;if(tutRescue())return;const k=tutNear();if(k&&actionRecovered(actors[0])&&tutInteract(k))return;return oldInteract(...args);};$("use").onclick=playerInteractAction;
  const oldArr=residentUpdateArrays;residentUpdateArrays=function(...args){const r=oldArr(...args);tutTeacherSync();return r;};
  const oldGoal=bearingObjective;bearingObjective=function(){return fixedCaveInside()?null:fixedCaveGoal()||tutGoal()||oldGoal();};
  const loc=localeAt;localeAt=function(A,B){if(fixedCaveInside())return "湖畔の洞窟・B"+(6-mallMode.f);if(A>-42&&A<-8&&B<-309&&B>-370)return "佐鳴湖公園・森の地下洞窟";if(Math.hypot(A-70,B+218)<22)return "浜松医療センター・中庭（架空）";return loc(A,B);};
