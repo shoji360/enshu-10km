@@ -115,7 +115,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド 47f0ede0</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド 1df1aa68</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -184,7 +184,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド 47f0ede0</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド 1df1aa68</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -13423,9 +13423,9 @@ function actEdgeTravel(A,B){
 const HERO_ROLL_KEYS=[
  [0,0,0,0,0,0,0,0,0,0],
  [.13,.66,0,.14,.15,.09,.12,0,.08,.35],
- [.29,1.33,.15,.22,.30,.20,.26,.09,.16,1],
- [.48,1.47,1.42,.26,.47,.30,.34,.12,.18,1],
- [.67,1.26,2.58,.24,.43,.24,.34,.15,.12,1],
+ [.29,1.43,.15,.27,.38,.23,.28,.09,.16,1],
+ [.48,1.56,1.42,.30,.62,.34,.36,.12,.18,1],
+ [.67,1.34,2.58,.30,.57,.28,.36,.15,.12,1],
  [.84,.48,3.12,.21,.25,.13,.24,.10,.10,.55],
  [1,0,Math.PI,.15,.18,.06,.10,0,.07,0]
 ];
@@ -13457,11 +13457,11 @@ function rollGrip(r,sign){
  return {target:[.253+.18*fold,.70+.32*fold,-.065-.22*fold-.12*late],axis};
 }
 function rollPrepare(R,at){
- if(!R||R.prepared)return;let body=Infinity,gear=Infinity,part=null,left=null;const y=(a,b,c)=>rollRaw(a,b,c,R)[1];
- for(let i=0,n=0;i<student400Count*9;i+=9,n++){const v=y(student400Local[i],student400Local[i+1],student400Local[i+2]);if(v<body){body=v;part=student400Kind[n];}
-  if(student400Bind[n]?.side===-1&&student400Bind[n].dist>=HERO_BIND.upper+HERO_BIND.lower-.012&&(!left||v<left.y))left={y:v,raw:rollRaw(student400Local[i],student400Local[i+1],student400Local[i+2],R)};
+ if(!R||R.prepared)return;let body=Infinity,gear=Infinity,part=null,left=null,bodyContact=null,gearContact=null;
+ for(let i=0,n=0;i<student400Count*9;i+=9,n++){const raw=rollRaw(student400Local[i],student400Local[i+1],student400Local[i+2],R),v=raw[1];if(v<body){body=v;part=student400Kind[n];bodyContact=raw;}
+  if(student400Bind[n]?.side===-1&&student400Bind[n].dist>=HERO_BIND.upper+HERO_BIND.lower-.012&&(!left||v<left.y))left={y:v,raw};
  }
- for(let i=at;i<verts.length;i+=6)gear=Math.min(gear,y(verts[i],verts[i+1],verts[i+2]));
+ for(let i=at;i<verts.length;i+=6){const raw=rollRaw(verts[i],verts[i+1],verts[i+2],R);if(raw[1]<gear){gear=raw[1];gearContact=raw;}}R.supportLocal=gear<body?gearContact:bodyContact;
  R.height=.026-Math.min(body,gear);R.bodyMin=body+R.height;R.gearMin=gear+R.height;R.supportPart=part;R.prepared=true;
  const m=playerMotion(),p=R.t,c=Math.cos(m.rollFacing??facing),sn=Math.sin(m.rollFacing??facing);
  if(left&&p>=.20&&p<=.37&&left.y+R.height<.11){
@@ -14586,7 +14586,7 @@ function student400Rig(rig,a){
  // Each leg has a continuous anchored low-poly deformation, not a sliding whole body.
  function leg(P,side){if(roll){
    const t=roll.t,fold=rollEase(clamp(t/.24,0,1))*(1-rollEase(clamp((t-.70)/.28,0,1))),left=side<0,
-    a=fold*(left?1.30:.98),b=fold*(left?-1.30:-1.07),hip=[side*.153,.727,0],top=torso(hip,0),knee=[top[0],top[1]-.355*Math.cos(a),top[2]-.355*Math.sin(a)],dx=P[0]-hip[0],Y=P[1],Z=P[2],
+    a=fold*(left?1.47:1.23),b=fold*(left?-1.53:-1.30),hip=[side*.153,.727,0],top=torso(hip,0),knee=[top[0],top[1]-.355*Math.cos(a),top[2]-.355*Math.sin(a)],dx=P[0]-hip[0],Y=P[1],Z=P[2],
     rot=(u,v,k)=>[u*Math.cos(k)-v*Math.sin(k),u*Math.sin(k)+v*Math.cos(k)];
    const center=Y>=.372?top:knee,q=rot(Y-(Y>=.372?.727:.372),Z,Y>=.372?a:b);
    return [center[0]+dx*(1-.30*fold)+side*(-.045*fold),center[1]+q[0],center[2]+q[1]];
@@ -15495,7 +15495,14 @@ function setOcclusionUniforms(program,mode,keepAvatar=true){
 const wetFilmBuffer=gl.createBuffer(),wetFilmU=gl.getUniformLocation(prog,"wetFilmAlpha");
 const charShadowBuffer=gl.createBuffer(),charShadowU=gl.getUniformLocation(prog,"shadowAlpha"),swingBuffer=gl.createBuffer(),swingU=gl.getUniformLocation(prog,"swingAlpha");
 function charShadowMesh(){const o=[];function oval(X,Z,H,rx,rz,floor,angle=0,alpha=1){const c=Math.cos(angle),s=Math.sin(angle),P=(t,r)=>{const u=Math.cos(t)*rx*r,v=Math.sin(t)*rz*r,A=X+u*c-v*s,B=Z+u*s+v*c,ground=floor===1?surfaceHeight(A,B):H;return[A,Math.max(H-.10,ground)+.045,B,alpha*(r<.60?1:0),0,0];};const center=P(0,0),inside=[],outside=[];for(let i=0;i<=16;i++){const t=i*Math.PI/8;inside.push(P(t,.54));outside.push(P(t,1));}for(let i=0;i<16;i++)o.push(...center,...inside[i],...inside[i+1],...inside[i],...outside[i],...outside[i+1],...inside[i],...outside[i+1],...inside[i+1]);}
- if(!travel.swim&&!travel.fall){const h=playerDrawGround(),j=motionJumpHeight(),r=.43+j*.10;const seat=window.restaurantSeat?.o?.restaurant?.sharedLunchSeat?window.restaurantSeat:null;oval(seat?.renderX??x,seat?.renderZ??z,h,r,walk?.53+j*.1:.43+j*.1,simFloor(),seat?.renderYaw??facing,1-j*.38);}
+ if(!travel.swim&&!travel.fall){const h=playerDrawGround(),j=motionJumpHeight(),r=.43+j*.10;const seat=window.restaurantSeat?.o?.restaurant?.sharedLunchSeat?window.restaurantSeat:null;const R=heroRollFrame();
+ if(R?.prepared&&R.supportLocal&&R.t>.10&&R.t<.90){
+  const a=playerMotion().rollFacing??facing,c=Math.cos(a),s=Math.sin(a),u=R.supportLocal[0]+(R.shiftX||0),v=R.supportLocal[2]+(R.shiftZ||0),A=x+u*c-v*s,B=z+u*s+v*c;
+  // The contact shadow follows the low surface of the actual animated mesh,
+  // not the frozen standing-foot center; the softer body footprint follows the roll.
+  oval(x+.55*(A-x),z+.55*(B-z),h,.58,.38,simFloor(),a+Math.atan2(R.su,R.cu),.64);
+  oval(A,B,h,.28,.19,simFloor(),a+Math.atan2(R.su,R.cu),.90);
+ }else oval(seat?.renderX??x,seat?.renderZ??z,h,r,walk?.53+j*.1:.43+j*.1,simFloor(),seat?.renderYaw??facing,1-j*.38);}
  for(const a of NPCS)if(!a.rescued&&drawableBox(a.bounds)&&residentSameFloor(a)&&Math.hypot(a.x-x,a.z-z)<24){const h=residentGround(a),u=charVisualWidth(a),down=actionVitals(a).hp<=0;const seat=sharedLunchPose(a);oval(seat?.x??a.x,seat?.z??a.z,h,.38*u,down?.72:(a.limb?.49:.36)*u,residentFloor(a),seat?.yaw??a.face,.85);}
  return o;}
 let hostileHUD=null,downHUD=null;
