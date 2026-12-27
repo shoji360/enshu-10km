@@ -65,6 +65,7 @@ body:not(.debug-ui) .tag>div#survivalHud{display:grid!important}
  #combatFlash{position:fixed;inset:0;pointer-events:none;z-index:2;opacity:0;background:#ff202b;will-change:opacity}
  #combatFlash[data-kind="hit"]{background:#fff}
  #combatFlash[data-kind="hurt"]{background:#ff202b}
+ #combatFlash[data-kind="guard"]{background:#8bdef3}
  #actionPulse{position:fixed;top:calc(50% + 48px);left:50%;transform:translate(-50%,-50%);z-index:4;pointer-events:none;opacity:0;transition:opacity .12s;color:#fff5d9;font-size:12px;letter-spacing:.09em;font-weight:700;text-shadow:0 1px 4px #182527;background:#17272ac4;border-radius:4px;padding:4px 9px;white-space:nowrap}
  #actionPulse.show{opacity:1}#actionPulse[data-result="hit"]{color:#ffdb97}#actionPulse[data-result="blocked"]{color:#bbcdce}
  @media(prefers-reduced-motion:reduce){body.sprinting #speedFx svg{animation:none}#speedFx,#actionPulse{transition:none}}
@@ -114,7 +115,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド b7a617d5</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド 1638a96e</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -183,7 +184,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド b7a617d5</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド 1638a96e</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -1276,14 +1277,15 @@ function meleeStrike(a,q,prepaid=false,preferred=null){
  // OMO-262: only a verified recent attacker at arm's reach, only after a normal miss.
  // No camera snap, no extra reach, no hits through walls, no redirect from a deliberate frontal hit.
  if(a.id==="player"&&!rows.length){
-  const enemy=lastHostileStrike?.actor,age=elapsed-(lastHostileStrike?.at??-999);
-  if(enemy?.active&&enemy.zako&&enemy.hp>0&&enemy.calm<=elapsed&&age>=0&&age<=5&&residentSameFloor(enemy)&&monDist(enemy)<=1.5){
+  const rewarded=[...fieldBattle].find(([q,c])=>c.state==="recover"&&c.reward&&elapsed<c.until&&fieldBattleValid(q)&&Math.hypot(q.x-x,q.z-z)<=1.5)?.[0];
+  const enemy=rewarded||lastHostileStrike?.actor,age=rewarded?0:elapsed-(lastHostileStrike?.at??-999);
+  if((rewarded||enemy?.active&&enemy.zako&&enemy.hp>0&&enemy.calm<=elapsed)&&age>=0&&age<=5&&residentSameFloor(enemy)&&Math.hypot(enemy.x-x,enemy.z-z)<=1.5){
    const targetFace=Math.atan2(enemy.x-x,z-enemy.z),hit=meleeCandidate(a,enemy,m,targetFace);
    if(hit){rows=[hit];face=targetFace;assist=true;}
   }
  }
  if(a.id==="player")facing=face;else a.face=face;
- for(const row of rows){const o=row.o,dx=row.dir[0],dz=row.dir[1],power=toolWeatherPower(q,a,o,m.power);let hit=false;
+ for(const row of rows){const o=row.o,dx=row.dir[0],dz=row.dir[1];let power=toolWeatherPower(q,a,o,m.power);if(a.id==="player"&&(o.zako||o.kind==="npc"))power=fieldBattleMelee(o,power);let hit=false;
   if(q.sku==="weapon_arc_lance"){const P=o.kind==="npc"||o.kind==="monster"||o.id==="player"?magicMid(o):elementCenter(o);robotOverload(o,1);electricSpread(residentFloor(a),P[0],P[2],.7,a);}
   if(o.kind==="monster"){if(o.zako)hit=zakoHurt(o,power,a.id==="player"?"player":"npc",a,m.knock);else{monAlert(o,45);hitShake(o,a);queueHitPush(o,personPos(a),null,false,m.knock);hit=true;}}
   else if(o.kind==="npc"||o.id==="player")hit=gameDamage(a,o,power,q.sku==="start-hands"?"punch":"tool",[dx,dz],m.knock);
@@ -1628,7 +1630,7 @@ function rangedObjectAim(range){
  return candidates.sort((a,b)=>a[0]-b[0])[0]?.[1]||null;
 }
 function playerMagic(){
- const me=actors[0],spell=spellFor(me);if(combatSelected(me,"ranged")?.style!=="magic"){actTell("Qで杖を遠距離枠に装備しよう。");return false;}
+ if(fieldGuarding())return false;const me=actors[0],spell=spellFor(me);if(combatSelected(me,"ranged")?.style!=="magic"){actTell("Qで杖を遠距離枠に装備しよう。");return false;}
  if(!spell){actTell("杖と宝石を装備しよう。Qの魔法欄で宝石をはめる。");return false;}
  const ok=magicCast(me);if(!ok)actTell("魔法が使えない。MP・触媒・詠唱・再使用を確認。");return ok;
 }
@@ -1980,6 +1982,132 @@ function combatFlash(kind){
  Object.assign(hitFlash,{kind,at:elapsed,last:elapsed,duration:red?.28:.18,peak:red?(reduced?.13:.32):(reduced?.08:.18)});
  $("combatFlash").dataset.kind=kind;hitFlashDraw();
 }
+
+// Field encounters use the same three visual verbs as the independent B1 experiment.
+// Only player-facing ordinary ground fights are scheduled here; NPC ecosystem,
+// police, tutorials, dungeon interiors, physics damage and existing quests stay on their original paths.
+const fieldBattle=new Map(),fieldBattleHistory=[],fieldLearn={charge:0,quick:0,heavy:0};
+let fieldGuardKeys=new Set(),fieldGuardAt=-99,fieldCueSerial=0,fieldCueUI=null,fieldCueLow="",fieldCameraBlend=0;
+const fieldAngles=a=>Math.atan2(a.x-x,z-a.z);
+const fieldActorAlive=a=>a?.zako?a.active&&a.hp>0&&a.calm<=elapsed&&!a.tutorialEnemy&&!a.wrKind:!!a&&a.kind==="npc"&&!a.rescued&&!a.dungeonEnemy&&!a.groups?.includes("police")&&actionRecovered(a)&&NPCS.includes(a);
+function fieldBattleZone(){return !INTRO.active&&!mallMode&&!actUpper()&&!ACT.trip&&!railRide&&!policeLevel&&!policeTrip&&!travel.swim&&!travel.fall&&residentFloor(actors[0])===1&&!storyClassShelter(x,z)&&actionRecovered(actors[0]);}
+function fieldBattleValid(a){return fieldBattleZone()&&fieldActorAlive(a)&&residentSameFloor(a)&&!(a.overloadUntil>elapsed);}
+function fieldBattleLog(a,c,result,extra={}){
+ const expected=c.kind==="quick"?"Ctrl":c.kind==="heavy"?"C":"Z",correct=result==="interrupt"&&c.kind==="charge"||result==="guard"&&c.kind==="quick"||result==="dodge"&&c.kind==="heavy";
+ const row={t:Math.round(elapsed*1000)/1000,id:a.id,kind:c.kind,branch:c.branch??null,cue:c.id,result,correct,safe:correct||result==="miss"||result==="defeated"||result==="guard-other"||result==="dodge"||result==="guard",neutral:result==="feint"||result==="cancelled",expected,...extra};
+ fieldBattleHistory.push(row);if(fieldBattleHistory.length>160)fieldBattleHistory.shift();if(correct&&((result==="interrupt"&&c.kind==="charge")||(result==="guard"&&c.kind==="quick")||(result==="dodge"&&c.kind==="heavy")))fieldLearn[c.kind]++;
+ return row;
+}
+function fieldBattleReset(){fieldBattle.clear();fieldBattleHistory.length=0;fieldGuardKeys.clear();fieldGuardAt=-99;fieldCueSerial=0;fieldLearn.charge=fieldLearn.quick=fieldLearn.heavy=0;fieldCameraBlend=0;if(fieldCueUI){fieldCueUI.replaceChildren();fieldCueUI.hidden=true;}fieldCueLow="";}
+function fieldThreatNear(){
+ if(!fieldBattleZone())return false;
+ for(const [a,c] of fieldBattle)if(fieldBattleValid(a)&&Math.hypot(a.x-x,a.z-z)<4)return true;
+ return ZAKO.active.some(a=>fieldActorAlive(a)&&a.engaged&&a.combatTargetId==="player"&&residentSameFloor(a)&&Math.hypot(a.x-x,a.z-z)<3.4)||NPCS.some(a=>a.target?.id==="player"&&a.current==="confront"&&fieldActorAlive(a)&&residentSameFloor(a)&&Math.hypot(a.x-x,a.z-z)<3.4);
+}
+function fieldGuarding(){return fieldGuardKeys.size>0&&fieldBattleZone()&&!motionRolling()&&actionVitals(actors[0]).stamina>1;}
+function fieldGuardPress(key){if(!fieldThreatNear())return false;if(!fieldGuardKeys.size)fieldGuardAt=elapsed;fieldGuardKeys.add(key);if(crouched)crouch();const v=actionVitals(actors[0]);v.gestureUI=null;return true;}
+function fieldGuardRelease(key){fieldGuardKeys.delete(key);}
+function fieldBattleBegin(a,weapon=null){
+ if(!fieldBattleValid(a))return false;
+ if(fieldBattle.has(a))return true;
+ if([...fieldBattle.values()].filter(c=>c.state==="windup").length>=2)return true;
+ let seq=a.fieldAttackSeq??0;a.fieldAttackSeq=seq+1;
+ const r=a.record||{},shape=r.shape||"human",kind=weapon?(weapon.style==="thrust"||seq%3===2&&weapon.power>=8?"heavy":seq%2===0?"charge":"quick"):["boar","bear","robot","crab","scorpion","mantis"].includes(shape)||r.tier>=3?"heavy":seq%2===0?"charge":"quick";
+ if(weapon&&!combatPay(a,weapon,"melee"))return true;
+ const m=weapon?meleeNext(a,weapon,true):null,base=weapon?m.power:r.attack;
+ const g={id:++fieldCueSerial,kind,state:"windup",start:elapsed,until:elapsed+(kind==="heavy"?1.02:kind==="quick"?.45:.76),face:Math.atan2(x-a.x,a.z-z),branch:kind==="heavy"?(seq%2===0?"sweep":"thrust"):null,feint:kind==="heavy"&&seq%3===1,subphase:0,combo:kind==="quick"?2:1,base,weapon,m,reward:false,hpBefore:actionVitals(actors[0]).hp};
+ a.face=g.face;a.lastHit=elapsed;fieldBattle.set(a,g);return true;
+}
+function fieldBattleRecover(a,c,result,extra={},reward=false){
+ fieldBattleLog(a,c,result,extra);c.state="recover";c.start=elapsed;c.until=elapsed+(reward?1.10:.72);c.reward=reward;c.outcome=result;
+ if(reward){const v=actionVitals(actors[0]);v.meleeAt=-99;v.shot=-99;const age=elapsed-playerMotion().rollAt;if(age>=0&&age<.48)playerMotion().rollAt=elapsed-.425;}
+}
+function fieldBattleCleanHit(a,c,damage,guard=false,perfect=false){
+ const me=actors[0],v=actionVitals(me),before=v.hp;
+ if(damage>0){
+  if(a.zako){const hurt=environmentHurt(me,damage*pharmaScale(a,"attack")*pharmaScale(me,"guard"),a.name,[a.x,a.z],a);
+   if(hurt){lastHostileStrike={actor:a,at:elapsed};zakoLog("attack-actor",{species:a.record.id,group:a.group,target:"player",targetName:me.name});if(!guard&&ZAKO_COLLECT.has(a.record.num))zakoNestCollect(a,me);}
+   if(hurt&&!guard&&(["bee","snake","spider","scorpion","centipede"].includes(a.record.shape)||a.record.num==="025"))pharmaEffects(me).slow=elapsed+3;
+  }else{a.gesture=.32;gameDamage(a,me,damage,c.weapon?.sku==="start-hands"?"punch":"tool",[Math.sin(c.face),-Math.cos(c.face)],c.m?.knock??1);}
+ }
+ if(guard){clearHitPush(me);playerKnockX=playerKnockZ=0;playerHitBearing.notice=null;message="";v.hurt=perfect?-99:v.hurt;hitFlash.kind="guard";hitFlash.at=hitFlash.last=elapsed;hitFlash.duration=.16;hitFlash.peak=.19;$("combatFlash").dataset.kind="guard";hitFlashDraw();}
+ return before-v.hp;
+}
+function fieldBattleResolve(a,c){
+ const me=actors[0],v=actionVitals(me),dx=x-a.x,dz=z-a.z,d=Math.hypot(dx,dz),angle=Math.abs(Math.atan2(Math.sin(Math.atan2(dx,-dz)-c.face),Math.cos(Math.atan2(dx,-dz)-c.face)));
+ const reach=c.kind==="heavy"?(c.branch==="thrust"?2.10:1.72):c.kind==="quick"?1.48:1.45,range=c.weapon?Math.max(reach,c.m.reach):reach,half=c.kind==="heavy"?(c.branch==="thrust"?.42:1.25):1.25;
+ const inRange=d<=range&&angle<=half&&seesLineForCity(a.x,a.z,x,z);
+ let result="miss",reward=false,perfect=false,hurt=0;
+ const rollAge=elapsed-playerMotion().rollAt,dodge=rollAge>=0&&rollAge<.30&&(motionEvading()||!inRange);
+ if(dodge){result="dodge";perfect=rollAge<=.21;if(perfect)v.stamina=Math.min(growthMax(v,"st"),v.stamina+10);reward=c.kind==="heavy";}
+ else if(inRange){
+  const front=Math.cos(fieldAngles(a)-yaw)>-.12,guard=fieldGuarding()&&front,raw=c.base*(c.kind==="quick"?.5:1);
+  if(guard&&motionSpend(c.kind==="quick"?8:c.kind==="heavy"?25:13)){
+   perfect=elapsed-fieldGuardAt<=.22;const n=perfect?0:Math.max(1,Math.round(raw*(c.kind==="heavy"?.58:.20)));
+   hurt=fieldBattleCleanHit(a,c,n,true,perfect);result=c.kind==="quick"?"guard":"guard-other";reward=c.kind==="quick";
+  }else{hurt=fieldBattleCleanHit(a,c,raw);result="hit";}
+ }
+ // Two separate tells; holding Ctrl across them is enough. Only the second opens full counter.
+ if(c.kind==="quick"&&c.combo>1&&v.hp>0){fieldBattleLog(a,c,result,{perfect,damage:hurt,held:fieldGuarding()});c.combo--;c.id=++fieldCueSerial;c.start=elapsed;c.until=elapsed+.25;c.hpBefore=v.hp;c.face=Math.atan2(x-a.x,a.z-z);a.face=c.face;c.rewardCarry=reward;return;}
+ fieldBattleRecover(a,c,result,{perfect,damage:hurt,held:fieldGuarding()},reward||result!=="hit"&&!!c.rewardCarry);
+}
+function fieldBattleTick(){
+ if(fieldBattle.size||fieldCameraBlend>0.001){const want=fieldBattle.size?1:0;fieldCameraBlend+=(want-fieldCameraBlend)*.22;if(fieldCameraBlend<.001)fieldCameraBlend=0;}
+ if(!fieldBattle.size&&!fieldGuardKeys.size)return;
+ if(!fieldBattleZone()||document.querySelector("dialog[open]")){if(!fieldBattleZone())fieldBattle.clear();fieldGuardKeys.clear();return;}
+ for(const [a,c] of fieldBattle){
+  if(!fieldBattleValid(a)||Math.hypot(a.x-x,a.z-z)>8){if(c.state==="windup")fieldBattleLog(a,c,a.zako&&!a.active||!a.zako&&!actionRecovered(a)?"defeated":"cancelled");fieldBattle.delete(a);continue;}
+  if(c.state==="recover"){if(elapsed>=c.until)fieldBattle.delete(a);continue;}
+  if(c.feint&&c.subphase===0&&c.until-elapsed<=.42){fieldBattleLog(a,c,"feint");c.subphase=1;c.start=elapsed;c.until=elapsed+.25;continue;}
+  if(elapsed<c.until)continue;
+  if(c.subphase===1){c.subphase=2;c.branch="thrust";c.id=++fieldCueSerial;c.start=elapsed;c.until=elapsed+.66;c.face=Math.atan2(x-a.x,a.z-z);a.face=c.face;continue;}
+  fieldBattleResolve(a,c);
+ }
+ if(fieldGuardKeys.size&&!fieldBattle.size&&!fieldThreatNear())fieldGuardKeys.clear();
+}
+function fieldBattleMelee(a,power){
+ const c=fieldBattle.get(a);if(!c)return power;
+ if(c.state==="windup"&&c.kind==="charge"&&c.until-elapsed>.045){fieldBattleRecover(a,c,"interrupt",{damage:0},false);return power*1.15;}
+ if(c.state==="recover"&&elapsed<c.until){if(c.reward){c.reward=false;fieldBattleLog(a,c,"counter",{bonus:2.25});return power*2.25;}return power*1.3;}
+ return power;
+}
+function fieldBattlePose(a){
+ const c=fieldBattle.get(a);if(!c)return 0;
+ const phase=clamp((elapsed-c.start)/Math.max(.01,c.until-c.start),0,1);
+ if(c.state==="recover")return -.35*Math.sin((1-phase)*Math.PI*.5);
+ if(c.subphase===1)return -.16;
+ return c.kind==="charge"?-.55*phase:c.kind==="quick"?.18*Math.sin(phase*Math.PI*4):.64*phase;
+}
+function fieldBattleGround(){
+ for(const [a,c] of fieldBattle){if(c.state!=="windup"||c.kind!=="heavy"||c.subphase===1)continue;const r=c.branch==="thrust"?2.10:1.72,half=c.branch==="thrust"?.42:1.25,col=hex(c.until-elapsed<.13?0xffd1b0:0xe66c59);
+ const P=(ang,d)=>{const X=a.x+Math.sin(ang)*d,Z=a.z-Math.cos(ang)*d;return[X,surfaceHeight(X,Z)+.037,Z]};
+ for(let j=0;j<12;j++){const u=c.face-half+2*half*j/12,v=c.face-half+2*half*(j+1)/12;quad(P(u,r-.075),P(u,r),P(v,r),P(v,r-.075),col);}
+ for(const u of [c.face-half,c.face+half])quad(P(u-.015,.22),P(u+.015,.22),P(u+.015,r),P(u-.015,r),col);
+ }
+}
+function fieldBattlePaint(m){
+ if(!fieldBattle.size&&!fieldGuardKeys.size){if(fieldCueUI&&!fieldCueUI.hidden){fieldCueUI.replaceChildren();fieldCueUI.hidden=true;}if(fieldCueLow==="受ける Ctrl"){fieldCueLow="";$("low").textContent=crouched?"立つ Ctrl":"しゃがむ Ctrl";}return;}
+ if(!fieldCueUI){fieldCueUI=document.createElement("div");fieldCueUI.id="fieldBattleCues";fieldCueUI.setAttribute("aria-label","戦闘の予備動作");fieldCueUI.style.cssText="position:fixed;inset:0;pointer-events:none;z-index:12";document.body.append(fieldCueUI);}
+ const used=new Set(),visible=!document.querySelector("dialog[open]")&&fieldBattleZone();
+ if(visible)for(const [a,c] of fieldBattle){
+  if(hostileHUD&&!hostileHUD.hidden&&zakoFeedback.actor===a)hostileHUD.hidden=true;
+  const b=a.zako?zakoBox(a):npcBounds(a),X=a.x,Y=b[4]+.18,Z=a.z,W=X*m[3]+Y*m[7]+Z*m[11]+m[15],px=W>.02?(X*m[0]+Y*m[4]+Z*m[8]+m[12])/W:99,py=W>.02?(X*m[1]+Y*m[5]+Z*m[9]+m[13])/W:99;
+  let left=clamp(.5+.5*px,.10,.90)*100,top=clamp(.5-.5*py,.26,.80)*100;
+  if(W<=.02||Math.abs(px)>1.1){const d=fieldAngles(a)-yaw;left=50+Math.sin(d)*40;top=47;}
+  let el=c.el;if(!el){el=c.el=document.createElement("div");el.style.cssText="position:absolute;transform:translate(-50%,-100%);width:70px;height:72px;filter:drop-shadow(0 2px 2px #191b22);text-align:center;font:bold 12px system-ui;color:white";fieldCueUI.append(el);}else if(!el.isConnected)fieldCueUI.append(el);used.add(el);
+  const kind=c.state==="recover"?(c.outcome==="hit"?"lost":"success"):c.subphase===1?"feint":c.kind==="heavy"?(c.branch==="thrust"?"thrust":"heavy"):c.kind;
+  const ink=kind==="quick"?"#80d9ff":kind==="charge"||kind==="success"?"#ffcb58":kind==="lost"?"#aaaaa2":"#ff8174";
+  const paths={quick:'M29 4L50 14 46 33 29 51 12 33 8 14Z',charge:'M29 3L34 20 53 12 41 29 54 43 35 38 29 55 22 38 4 43 16 29 4 12 23 20Z',heavy:'M29 5a24 24 0 1 0 0 48 24 24 0 1 0 0-48',thrust:'M29 2L48 29 29 56 10 29Z',feint:'M29 5a24 24 0 1 0 0 48 24 24 0 1 0 0-48',success:'M29 3L35 21 53 29 35 35 29 54 23 35 5 29 23 21Z',lost:'M17 17L41 41M41 17L17 41'};
+  const key=c.state==="windup"&&c.subphase!==1&&fieldLearn[c.kind]<2?(c.kind==="quick"?"Ctrl":c.kind==="heavy"?"C":"Z"):"",signature=kind+key;
+  if(el.dataset.sig!==signature){el.dataset.sig=signature;el.innerHTML='<svg viewBox="0 0 58 58" width="54" height="54"><path d="'+paths[kind]+'" stroke="'+ink+'" stroke-width="3" fill="#1a252bbb" '+(kind==="feint"?'stroke-dasharray="5 6"':'')+'/></svg><span style="position:absolute;top:18px;left:0;right:0;color:#fff">'+key+'</span><div style="height:18px;width:2px;margin:-4px auto 0;background:'+ink+'"></div><div style="margin:0 auto;width:36px;height:4px;background:#1a232c;border-radius:3px"><i style="display:block;height:100%;background:#d78a75;border-radius:3px"></i></div>';}
+  const hp=a.zako?a.hp:actionVitals(a).hp,max=a.zako?a.max:actionVitals(a).max;el.lastElementChild.firstElementChild.style.width=clamp(hp/max,0,1)*100+"%";el.style.left=left+"%";el.style.top=top+"%";el.style.opacity=c.state==="recover"?String(clamp((c.until-elapsed)/.30,.15,1)):c.subphase===1?String(clamp((c.until-elapsed)/.25,.1,1)):"1";
+  el.style.filter=c.state==="windup"&&c.subphase!==1&&c.until-elapsed<=.13?"brightness(1.8) drop-shadow(0 0 6px #fff)":"drop-shadow(0 2px 2px #191b22)";
+ }
+ for(const el of [...fieldCueUI.children])if(!used.has(el))el.remove();
+ fieldCueUI.hidden=!used.size;
+ const low=fieldGuardKeys.size||fieldBattle.size?"受ける Ctrl":crouched?"立つ Ctrl":"しゃがむ Ctrl";if(fieldCueLow!==low){fieldCueLow=low;$("low").textContent=low;}
+}
+
 function hitPushFree(a,X,Z){
  if(a.id==="player"){
   if(railRide||ACT.trip||policeTrip||mallMode?.stair)return false;
@@ -2090,7 +2218,7 @@ function toolAim(){
  return list.sort((a,b)=>a[0]-b[0])[0]?.[1]||null;
 }
 function playerUseTool(){
- const me=actors[0],q=combatSelected(me,"ranged");
+ if(fieldGuarding())return;const me=actors[0],q=combatSelected(me,"ranged");
  if(!q||motionRolling()||!actionRecovered(me)){playerGesture("ranged","blocked","遠距離装備・状態確認");return;}
  if(q.style==="magic"){const hit=playerMagic();playerGesture("ranged",hit?"act":"blocked",hit?"魔法発動":"MP・触媒・再使用確認");return;}
  if(!combatPay(me,q,"ranged")){playerGesture("ranged","blocked","再使用・スタミナ確認");return;}
@@ -2107,7 +2235,7 @@ function playerSteal(){
  if(!actorTake(actors[0],activeTarget,true))actTell("盗む：近くの取得できる品を選んで。");
 }
 function actionMesh(){
- magicShotMesh();
+ magicShotMesh();fieldBattleGround();
  for(const a of [...NPCS,...ZAKO.active,...MON.active])if((a.overloadUntil??0)>elapsed&&robotIsAlive(a)&&residentFloor(a)===simFloor()&&Math.hypot(a.x-x,a.z-z)<28){const b=magicBox(a),h=b[4]+.10,t=elapsed*9;for(let j=0;j<3;j++){const u=a.x+Math.cos(t+j*2.1)*.34,v=a.z+Math.sin(t+j*2.1)*.34;bx(u,h+.07*Math.sin(t+j),v,.095,.095,.095,j===0?0xff6549:0xffdf70);}}
 
  for(let i=actionFlashes.length-1;i>=0;i--){
@@ -8990,6 +9118,7 @@ function zakoAI(dt){
   if(storyClassShelter(x,z)&&a.engaged){a.engaged=false;zakoLog("classroom-shelter",{species:r.id,group:a.group});}
   if(robotOverloadTick(a,dt))continue;
   if(a.calm>elapsed){a.engaged=false;continue;}
+  if(fieldBattle.has(a))continue;
   const prey=localMon.filter(q=>q.active&&r.prey.includes(q.record.id)&&Math.hypot(q.x-a.x,q.z-a.z)<25&&seesLineForCity(a.x,a.z,q.x,q.z)).sort((q,b)=>Math.hypot(q.x-a.x,q.z-a.z)-Math.hypot(b.x-a.x,b.z-a.z))[0];
   const predator=localMon.find(q=>q.active&&q.record.prey.includes(r.id)&&Math.hypot(q.x-a.x,q.z-a.z)<9);
   if(prey){const dd=Math.hypot(prey.x-a.x,prey.z-a.z);zakoMove(a,prey.x,prey.z,r.speed,dt);if(dd<1.3&&elapsed-a.lastHit>1.35){a.lastHit=elapsed;zakoHurt(prey,r.attack,"predation",a);}continue;}
@@ -9007,7 +9136,7 @@ function zakoAI(dt){
    a.engaged=true;a.combatTargetId=target.id;monsterMarkThreat(a,target);
    if(target.id==="player"&&dd<=8)zakoRankWarning(a,"engaged");
    if((r.shape==="bug"||r.shape==="squirrel")&&dd>1.3&&a.hp<r.hp*.5){zakoFleeFeedback(a,wasFleeing,"low-hp",target.id);zakoMove(a,a.x+(a.x-A),a.z+(a.z-B),r.speed,dt);}
-   else{if(r.shape==="bee"){if(dd>1.15)zakoMove(a,A,B,r.speed,dt);else if(dd<.82&&dd>.01)zakoMove(a,a.x+(a.x-A)/dd,a.z+(a.z-B)/dd,r.speed*.7,dt);}else if(dd>.87)zakoMove(a,A,B,r.speed,dt);if(dd<(r.shape==="bee"?1.36:1.15)&&elapsed-a.lastHit>2.3&&zakoCanImpact(a,target)){a.lastHit=elapsed;if(target.id==="player"&&motionEvading()){actTell("緊急回避！");continue;}
+   else{const field=target.id==="player"&&fieldBattleValid(a);if(field&&dd>1.28){zakoMove(a,A+(a.x-A)/dd*1.28,B+(a.z-B)/dd*1.28,r.speed,dt);}else if(!field){if(r.shape==="bee"){if(dd>1.15)zakoMove(a,A,B,r.speed,dt);else if(dd<.82&&dd>.01)zakoMove(a,a.x+(a.x-A)/dd,a.z+(a.z-B)/dd,r.speed*.7,dt);}else if(dd>.87)zakoMove(a,A,B,r.speed,dt);}if(dd<(field?1.46:r.shape==="bee"?1.36:1.15)&&elapsed-a.lastHit>2.3&&zakoCanImpact(a,target)){if(target.id==="player"&&fieldBattleBegin(a))continue;a.lastHit=elapsed;if(target.id==="player"&&motionEvading()){actTell("緊急回避！");continue;}
     const hurt=environmentHurt(target,r.attack*pharmaScale(a,"attack")*pharmaScale(target,"guard"),a.name,[a.x,a.z],a);
     if(hurt){if(target.id==="player")lastHostileStrike={actor:a,at:elapsed};zakoLog("attack-actor",{species:r.id,group:a.group,target:target.id,targetName:target.name});if(ZAKO_COLLECT.has(r.num))zakoNestCollect(a,target);}
     if(["bee","snake","spider","scorpion","centipede"].includes(r.shape)||r.num==="025")pharmaEffects(target).slow=elapsed+3;
@@ -9124,7 +9253,7 @@ function zakoMesh(cameraEye=null){
  if(!textureManifest.has("zako_"+q.num+"_head"))for(const j of [-1,1])box(j*S*.10,S*.44,-S*.59,S*.065,S*.065,S*.03,0xe7c667);
  }
  const w=wobbleOffset(a),cameraFade=zakoCameraFade(a,cameraEye,G),c=Math.cos(a.face),s=Math.sin(a.face);if(cameraFade)zakoCameraFades.push(a.id);
- for(let i=start;i<verts.length;i+=6){const X=verts[i],Z=verts[i+2];verts[i]=a.x+X*c-Z*s+w[0];verts[i+1]+=G+w[1];verts[i+2]=a.z+X*s+Z*c+w[2];if(cameraFade)verts[i+3]=-1-verts[i+3];}
+ const fieldPose=fieldBattle.size?fieldBattlePose(a):0;for(let i=start;i<verts.length;i+=6){const X=verts[i],Z=verts[i+2],pose=fieldPose,Y=verts[i+1],v=Y*(1+.14*pose),zz=Z+Y*-.32*pose;verts[i]=a.x+X*c-zz*s+w[0];verts[i+1]=G+v+w[1];verts[i+2]=a.z+X*s+zz*c+w[2];if(cameraFade)verts[i+3]=-1-verts[i+3];}
  if(textureEnabled)for(const part of parts){const id="zako_"+q.num+"_"+(part.id==="head"||part.id==="torso"?part.id:"kit_"+part.id);if(textureManifest.has(id))textureActorParts.push({id,coords:verts.slice(part.off,part.off+216),actor:a.id,distance:monDist(a),cameraFade});}
  box(a.x,G+Math.max(.45,S*.8),a.z,.13,.14,.09,0xc9775a);
  }
@@ -10045,6 +10174,7 @@ function npcStep(dt){
   a.gesture=Math.max(0,a.gesture-delta);
   if(hitPushes.has(a)){a.bounds=npcBounds(a);continue;}
   if(robotOverloadTick(a,delta))continue;
+  if(fieldBattle.has(a)){a.bounds=npcBounds(a);continue;}
   if(respAct(a,delta))continue;
   if(monsterNpcReact(a,delta))continue;
   const sense=a.record?5+a.record.senses*.07:8.5;
@@ -10069,6 +10199,7 @@ function npcStep(dt){
   }
   // When the adversary is actually seen, choose the same game actions available to the player.
   if(visible&&target&&spellFor(a)&&combatSelected(a,"ranged")?.style==="magic"&&elapsed-a.lastHit>2.45&&magicCast(a,null,target)){a.lastHit=elapsed;}else if(visible&&target&&distP(a,target)<1.23&&elapsed-a.lastHit>2.45){
+   if(target.id==="player"&&fieldBattleValid(a)){const weapon=combatSelected(a,"melee");if(weapon&&fieldBattleBegin(a,weapon)){a.bounds=npcBounds(a);continue;}}
    a.gesture=.32;a.lastHit=elapsed;
    const p=personPos(target),d=distP(a,target)||1;
    const selected=combatSelected(a,"melee");if(selected)meleeStrike(a,selected,false,target);
@@ -12594,6 +12725,7 @@ function actRender(a){
  }
 }
 function reset(){
+ fieldBattleReset();
  fortuneViewAt=-999;if(gameResetInProgress)stationNorthRouteRead=false;kiteStop("reset",false);spaReady=false;spaCleanUntil=0;
  importantClear();
  npcQuestBooting=true;fashionTrial=null;monsterThreats.clear();
@@ -12685,6 +12817,7 @@ function playerRoll(){const m=playerMotion();if(!motionCanStart()||motionRolling
 function motionMove(dt,f,s){
  const m=playerMotion(),shift=keys.has("ShiftLeft")||keys.has("ShiftRight"),v=actionVitals(actors[0]),cap=inventoryCarry();m.sprinting=false;
  if(!shift)m.locked=false;
+ if(fieldGuarding()){m.sprinting=false;return [f,s,2.28*cap.pace*growthFactor(actors[0],"speed")];}
  if(motionRolling()){const a=m.rollYaw-yaw;return [Math.cos(a),Math.sin(a),7.2*cap.pace];}
  if(shift&&(f||s)&&!crouched&&!ACT.trip&&!policeTrip&&!railRide&&!mallMode?.stair&&!m.locked&&v.stamina>0){
   const cost=18*dt*growthFactor(actors[0],"dashCost");if(motionSpend(cost)){m.sprinting=true;return [f,s,7.0*cap.pace*growthFactor(actors[0],"speed")];}m.locked=true;
@@ -12918,7 +13051,7 @@ function playerInteractAction(){
  if(message==="手を伸ばした。届く対象がない。"||message.includes("手を伸ばせる場所まで")||message.includes("近づいてE")){if(shellContains(x,z)&&shellP5DugAll()&&shellP5Pending()&&shellTrailHint()){actTell(shellP4DeskHint());$("actionPulse").classList.remove("show");return;}playerGesture("interact","miss","届かない");hud();}
 }
 function playerNearAction(){
- const me=actors[0],q=combatSelected(me,"melee");
+ if(fieldGuarding())return;const me=actors[0],q=combatSelected(me,"melee");
  if(!q||motionRolling()||!actionRecovered(me)||!combatPay(me,q,"melee")){playerGesture("melee","blocked","再使用・スタミナ確認");return;}
  playerGesture("melee","act",q.name);
  const m=meleeStrike(me,q,true);if(!m)return;
@@ -13065,19 +13198,19 @@ function cameraShellLimit(base,desired){
 function pose(){
  if(INTRO.active)return introPose();
  if(railRide?.phase==="ride")return [x-Math.sin(yaw)*7.5,actGround()+4.9,z+Math.cos(yaw)*7.5];
- let arm=2.34;
- const sy=Math.sin(yaw),cy=Math.cos(yaw),offset=.45+streetShoulder();
- for(let dist=.22;dist<=2.35;dist+=.12){const A=x-sy*dist+cy*offset,B=z+cy*dist+sy*offset;if(!withinDistrict(A,B)){arm=Math.max(.18,dist-.22);break;}}
+ let arm=2.34+.92*fieldCameraBlend;
+ const sy=Math.sin(yaw),cy=Math.cos(yaw),offset=.45+streetShoulder()+1.02*fieldCameraBlend;
+ for(let dist=.22;dist<=arm+.01;dist+=.12){const A=x-sy*dist+cy*offset,B=z+cy*dist+sy*offset;if(!withinDistrict(A,B)){arm=Math.max(.18,dist-.22);break;}}
  const A=x-sy*arm+cy*offset,B=z+cy*arm+sy*offset,base=playerDrawGround()+motionJumpHeight();
- let Y=(new URLSearchParams(location.search).has("modelpreview")?Math.min(y,1.20):travel.swim?1.22:mallMode?Math.min(y,1.27):y)+base-(motionRolling()?.35*Math.sin(Math.PI*(elapsed-playerMotion().rollAt)/.48):0)+.09-Math.sin(pitch)*arm;
+ let Y=(new URLSearchParams(location.search).has("modelpreview")?Math.min(y,1.20):travel.swim?1.22:mallMode?Math.min(y,1.27):y)+base-(motionRolling()?.35*Math.sin(Math.PI*(elapsed-playerMotion().rollAt)/.48):0)+.09-Math.sin(pitch)*arm+1.38*fieldCameraBlend;
  if(!travel.fall&&!travel.swim&&!mallMode&&!actUpper()&&!policeLevel&&!policeTrip&&!onLake(A,B))Y=Math.max(Y,surfaceHeight(A,B)+.37);
  const dest=[A,Y,B],anchor=[x,base+(travel.swim?1.05:Math.min(y,mallMode?1.27:1.54)),z],t=Math.min(cameraShellLimit(anchor,dest),streetRoomCameraLimit(anchor,dest),caveTourContains(x,z)?caveTourCameraArm(anchor,dest):1,tutCameraArm(anchor,dest));
  // Near the main shop shell, cut away the obstructing wall instead of forcing first person.
  if(t<.55&&x>-2.5&&x<W+2.5&&z>-2.5&&z<D+2.5&&!travel.swim&&!travel.fall)return dest;
  return t<1?dest.map((v,i)=>anchor[i]+(v-anchor[i])*t):dest;
 }
-function direction(){return [Math.sin(yaw)*Math.cos(pitch),Math.sin(pitch),-Math.cos(yaw)*Math.cos(pitch)];}
-function camera(aspect,eye,viewYaw=yaw,viewPitch=pitch){
+function direction(){const p=pitch-.34*fieldCameraBlend;return [Math.sin(yaw)*Math.cos(p),Math.sin(p),-Math.cos(yaw)*Math.cos(p)];}
+function camera(aspect,eye,viewYaw=yaw,viewPitch=pitch-.34*fieldCameraBlend){
  const sy=Math.sin(viewYaw),cy=Math.cos(viewYaw),cp=Math.cos(viewPitch),sp=Math.sin(viewPitch);
  const r=[cy,0,sy],u=[-sy*sp,cp,cy*sp],b=[-sy*cp,-sp,cy*cp];
  const dot=a=>a[0]*eye[0]+a[1]*eye[1]+a[2]*eye[2];
@@ -13426,6 +13559,7 @@ function charRig(a,player=false){
    const w=casting?.95:gg.wave;hand[1]+=.30*w;hand[2]-=.42*w;elbow[1]+=.08*w;elbow[2]-=.16*w;tilt=.9*w;
   }else if(gg.kind==="interact"&&sign===1){hand[1]+=.25*gg.wave;hand[2]-=.38*gg.wave;elbow[1]+=.10*gg.wave;elbow[2]-=.15*gg.wave;}
   if(dash&&gg.kind!=="melee"&&!casting){hand[0]=sign*(.27+.035*Math.abs(k));hand[1]=.91+bob+.14*Math.max(0,-k);hand[2]=-.11-.36*k;elbow[0]=sign*.28;elbow[1]=.82+bob;elbow[2]=-.04-.17*k+.14;}if(jump||fall){hand[0]+=sign*.14;hand[1]+=.25;hand[2]-=.12;elbow[0]+=sign*.10;elbow[1]+=.07; }if(land>.01){hand[1]+=.08*land;hand[2]-=.18*land;elbow[2]-=.05*land;}
+  if(player&&fieldGuarding()){hand[0]=sign*.17;hand[1]=1.12+bob;hand[2]=-.32;elbow[0]=sign*.28;elbow[1]=.92+bob;elbow[2]=-.12;}else if(!player&&fieldBattle.has(a)){const f=fieldBattlePose(a);hand[1]+=.28*Math.abs(f);hand[2]-=.35*f;elbow[1]+=.16*Math.abs(f);elbow[2]-=.15*f;}
   if(roll){hand[0]=sign*.18;hand[1]=1.0+bob;hand[2]=-.20;elbow[0]=sign*.25;elbow[1]=.92+bob;elbow[2]=-.09;}if(hurt>.01&&!swim&&!roll){hand[0]+=sign*.07*hurt;hand[1]+=.10*hurt;hand[2]+=.15*hurt;elbow[0]+=sign*.03*hurt;}
   if(swim){hand[0]=sign*(.24+Math.abs(Math.sin(travel.phase+sign*Math.PI*.5))*.16);hand[1]=.85+.35*Math.sin(travel.phase+sign*Math.PI*.5);hand[2]=-.18+.32*Math.cos(travel.phase+sign*Math.PI*.5);elbow[0]=(shoulder[0]+hand[0])*.5+sign*.13;elbow[1]=(shoulder[1]+hand[1])*.5;elbow[2]=(shoulder[2]+hand[2])*.5;}
   if(lunchPose&&sign===1){hand[1]=.72+(lunchPose.mode==="eat"?.45:.15)*lunchPose.wave;hand[2]=-.15-.24*lunchPose.wave;elbow[1]=.68+.09*lunchPose.wave;elbow[2]=-.16;}
@@ -14071,7 +14205,7 @@ function student400Portrait(canvas){
 function student400Player(a){
  const old=ps1Hero(a,true,true),rig=old.rig,at=old.start;student400RefreshGear(old.profile);old.parts={};old.ps1=false;old.importStudent=true;
  const phase=rig.phase,wave=Math.sin(phase),bob=rig.moving?Math.abs(wave)*.035:0,walk=rig.moving?(rig.dash?.46:.25):0,arm=-walk*wave*.8;
- const angles=[0,rig.moving?Math.sin(phase*2)*.025:0,-walk*wave,walk*wave,arm+(rig.gg.kind==="melee"?rig.gg.wave*.9:0),-arm+(rig.gg.kind==="ranged"?rig.gg.wave*.6:0)],C=angles.map(Math.cos),S=angles.map(Math.sin),pivots=[0,1.278,.727,.727,1.16,1.16],blink=Math.floor(elapsed*2)%13===11&&elapsed%1<.13;
+ const angles=[0,rig.moving?Math.sin(phase*2)*.025:0,-walk*wave,walk*wave,fieldGuarding()?1.18:arm+(rig.gg.kind==="melee"?rig.gg.wave*.9:0),fieldGuarding()?1.18:-arm+(rig.gg.kind==="ranged"?rig.gg.wave*.6:0)],C=angles.map(Math.cos),S=angles.map(Math.sin),pivots=[0,1.278,.727,.727,1.16,1.16],blink=Math.floor(elapsed*2)%13===11&&elapsed%1<.13;
  for(let n=0,i=0;n<1200;n++,i+=9){const k=student400Kind[n],y=student400Static[i+1]-pivots[k],z=student400Static[i+2];student400Local[i+1]=pivots[k]+y*C[k]-z*S[k]+bob;student400Local[i+2]=y*S[k]+z*C[k];student400Local[i+3]=student400Static[i+3]+(blink&&student400Blink[n]?.375:0);}
  const gearAccessoryTris=student400Accessories(old.profile,rig,bob);old.end=verts.length;student400Count=1200;ps1Stats={...ps1Stats,baseTris:400,triangles:400+(verts.length-at)/18,importedStudent:true,legacyBaseTris:0,gearAccessoryTris,gear:student400GearStats};ps1ActorStats.set(a.id,{...ps1Stats,palette:'student400',race:'人間'});return old;
 }
@@ -15047,7 +15181,7 @@ function paint(){
  if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;}
  const dark=nightLighting();gl.useProgram(prog);enemyDitherMode(prog,false);weatherUniforms(prog);gl.clearColor(...weatherSky(),1);gl.uniform1f(nightU,dark);gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
  knotUpdate();grandUpdate();lake04Update();finalUpdate();const jitter=cameraShakeOffset(),baseEye=pose().map((v,i)=>v+jitter[i]),cardShot=streetCamera(),knotShot=knotCamera(),grandShot=grandCamera(),clueShot=lake04Camera(),endShot=finalCamera(),shot=grandShot||knotShot||cardShot||clueShot||endShot||fortuneViewCamera();document.body.classList.toggle("card-scene",!!cardShot);document.body.classList.toggle("knot-scene",!!knotShot||!!grandShot);const eye=shot?baseEye.map((v,i)=>v+(shot.eye[i]-v)*shot.weight):baseEye;
- updateOcclusion(eye);if(grandShot||clueShot||endShot||shot?.fortune)occlusion.enabled=false;setOcclusionUniforms(prog,occlusion.enabled?1:0);const pv=shot?camera(w/h,eye,yaw+Math.atan2(Math.sin(shot.yaw-yaw),Math.cos(shot.yaw-yaw))*shot.weight,pitch+(shot.pitch-pitch)*shot.weight):camera(w/h,eye);gl.uniformMatrix4fv(un,false,pv);gl.uniform3f(eyeU,...eye);paintSigns(pv,eye,w,h);paintTalkMarker(pv,eye,w,h);paintStoryMarker(pv);paintHostileHUD(pv);questClearTick(shot);
+ updateOcclusion(eye);if(grandShot||clueShot||endShot||shot?.fortune)occlusion.enabled=false;setOcclusionUniforms(prog,occlusion.enabled?1:0);const pv=shot?camera(w/h,eye,yaw+Math.atan2(Math.sin(shot.yaw-yaw),Math.cos(shot.yaw-yaw))*shot.weight,pitch+(shot.pitch-pitch)*shot.weight):camera(w/h,eye);gl.uniformMatrix4fv(un,false,pv);gl.uniform3f(eyeU,...eye);paintSigns(pv,eye,w,h);paintTalkMarker(pv,eye,w,h);paintStoryMarker(pv);paintHostileHUD(pv);fieldBattlePaint(pv);questClearTick(shot);
  artSkyPaint(pv,eye);
  if(dirty)staticScene();
  setOcclusionUniforms(prog,occlusion.enabled?1:0,false);bind(vb);gl.drawArrays(gl.TRIANGLES,0,sceneCount);
@@ -15266,7 +15400,7 @@ function placeHud(locale=localeAt(x,z)){
  else if(ichinoExteriorAt(x,z))actualSub=ichinoExteriorLabel(x,z);
  const detail=(crouched?"しゃがみ · ":"")+actualSub;if($("place").textContent!==detail)$("place").textContent=detail;
 }
-function advanceFrame(dt){sharedLunchReservationWatch();noodleOfferWatch();dt=Math.min(.25,Math.max(0,dt));for(let left=dt;left>1e-6;){const sub=Math.min(left,1/30);left-=sub;const px=x,pz=z,ph=actGround(),transit=!!railRide||!!policeTrip||!!ACT.trip&&ACT.trip.kind==="lift";step(sub);weatherSync(sub);magicTick(sub);survivalTick(sub,px,pz,ph,transit);updateChunks();if(!$("socMenu").open&&!$("residentDialog").open&&!$("npcLedgerDialog")?.open&&!$("kobaiyaDialog")?.open){residentRefresh();npcStep(sub);streetStep(sub);monsterTick(sub);zakoTick(sub);}else if(NOODLE_QUEUE_P1.modal)noodleQueueP1ModalStep(sub);envClock+=sub;if(envClock>=.075){envStep(envClock);envClock=0;}}}
+function advanceFrame(dt){sharedLunchReservationWatch();noodleOfferWatch();dt=Math.min(.25,Math.max(0,dt));for(let left=dt;left>1e-6;){const sub=Math.min(left,1/30);left-=sub;const px=x,pz=z,ph=actGround(),transit=!!railRide||!!policeTrip||!!ACT.trip&&ACT.trip.kind==="lift";step(sub);weatherSync(sub);magicTick(sub);survivalTick(sub,px,pz,ph,transit);updateChunks();if(!$("socMenu").open&&!$("residentDialog").open&&!$("npcLedgerDialog")?.open&&!$("kobaiyaDialog")?.open){residentRefresh();npcStep(sub);streetStep(sub);monsterTick(sub);zakoTick(sub);fieldBattleTick();}else if(NOODLE_QUEUE_P1.modal)noodleQueueP1ModalStep(sub);envClock+=sub;if(envClock>=.075){envStep(envClock);envClock=0;}}}
 function tick(t){if(gameResetInProgress)return;if(INTRO.active){introUpdate(t);return;}const dt=Math.min(.25,Math.max(0,(t-(t0||t))/1000));t0=t;storyNavInTick=true;storyNavTickSerial++;try{advanceFrame(dt);goldForgeTick();if(forestRestSession)forestRestRefresh();if(homeBedSession)homeBedRefresh();storyNavScoped(()=>{residentTaskHud();envReport+=dt;if(envReport>.20){dailySync();hudEnv();worldBudget();actionHud();magicHud();envReport=0;}paint();activeTarget=forestRestRenderPick?forestRestRenderPick.raw:pick();const soft=forestRestRenderPick?forestRestRenderPick.chosen:interactHint(interactStructure(activeTarget)?null:activeTarget);$("aim").textContent=activeTarget?.forestRest?(soft===activeTarget?forestRestPromptLabel(activeTarget,soft):""):activeTarget?activeTarget.name+(activeTarget.body?.maxHP?" · 耐久 "+Math.ceil(activeTarget.body.hp)+"/"+activeTarget.body.maxHP:"")+(activeTarget.overloadUntil>elapsed?" · 暴走中":"")+(activeTarget.kind==="monster"?(activeTarget.zako?" · 敵対 HP "+Math.ceil(activeTarget.hp)+"/"+activeTarget.max:" · 観察 · "+({neutral:"平穏",wary:"警戒",hostile:"敵対",friendly:"交流"})[activeTarget.state]):"")+(activeTarget.env?.burning?" · 燃焼中":activeTarget.env?.wet>.32?" · 濡れ":"")+(activeTarget.kind==="product"?activeTarget.ownership==="found"?" · 拾う E":" · "+activeTarget.price+"円 · E":activeTarget.tree?" · Z 近距離（刃なら切る）":activeTarget.kind==="shelf"?" · Z 近距離":activeTarget.kind==="npc"?(actionVitals(activeTarget).hp<=0?" · 気絶中":" · 話す E"):activeTarget.kind==="monster"?" · "+monsterPromptAction(activeTarget):" · E"):"";if(interactStructure(activeTarget))$("aim").textContent="";if(soft&&soft!==activeTarget)$("aim").textContent=soft.forestRest?forestRestPromptLabel(soft,soft):soft.kind==="monster"?soft.name+" · "+monsterPromptAction(soft)+"（近く）":"E · "+soft.name+(soft.kind==="product"&&soft.price?" · "+soft.price+"円":"")+softReachLabel(soft);const rp=railPrompt();if(rp) $("aim").textContent=rp;const nearAct=actTarget();if(nearAct&&!rp)$("aim").textContent=nearAct.name+" · E";const rn=conversationTarget()||(!activeTarget?residentNear():null),rt=residentTaskNear(),rnReady=!!rn&&!!soft&&(soft===rn||soft===activeTarget&&soft.kind!=="monster"&&!soft.forestRest&&!(soft.kind==="product"&&FASHION_BY_SKU.has(soft.sku)&&fashionInside(soft.shopToken)));if(rnReady&&!nearAct&&!rp)$("aim").textContent=actionVitals(rn).hp<=0?rn.name+" · 気絶中":"話す： "+rn.name+(npcLedgerNPC(rn)&&!rn.record.legacy&&actionRecovered(rn)&&stance(rn,actors[0])==="idle"?" · E 会話・持ち物":" · E");else if(rn&&!soft&&!nearAct&&!rp) $("aim").textContent=rn.name+" · "+talkAimReason(rn);if(rt&&!nearAct&&!rp)$("aim").textContent=rt.name+" · E";const hat=hatTarget();let shellHint="";if(hat){const next=hat.id.startsWith("shell-museum-")&&!hat.shellReach?shellTrailHint(true):"";$("aim").textContent=hat.name+" · E"+(next?" ／ "+next:"");}else if(!nearAct&&!rp&&!rnReady&&!rt&&(shellHint=shellTrailHint(true)))$("aim").textContent=shellHint;else if(yunagiContains(x,z)&&(activeTarget?.yunagiHarvest||soft?.yunagiHarvest))$("aim").textContent="真珠苔の区画に近づき、正面を向こう";const sp=storyNear();if(sp)$("aim").textContent=(STORY.phase==="box"?"納品箱 · 預かる E":STORY.phase==="shelve"?"品出し棚 "+(STORY.stocked+1)+"/3 · 並べる E":sp.name+" · E");const dp=dailyNearby();if(dp&&(!activeTarget||activeTarget.daily||activeTarget.kind==="fixture"||activeTarget.kind==="landmark"))$("aim").textContent=dp.name+" · E";const storyGuide=storyNagiDefer(activeTarget)?null:storyTalkTarget();if(storyGuide)$("aim").textContent=storyGuide.id==="yui"&&STORY.phase==="register"?"遠州用事ギルド受付・ユイ · 話す E":storyGuide.name+" · 話す E";else if(storyNagiDefer(activeTarget))$("aim").textContent="凪の常連注文メモ · E";else if(storyNagiHint())$("aim").textContent="凪の近くへ · WASD";const marker=$("talkMarker");if(!marker.hidden){const n=storyGuide||conversationTarget(),aim=$("aim"),v=aim.textContent;if(!storyGuide&&!rnReady)marker.hidden=true;else if(n&&v.includes(n.name)&&v.includes("E"))aim.textContent="";else if(v)marker.hidden=true;}if(storyNagiDefer(activeTarget)){$("talkMarker").hidden=true;$("aim").textContent="凪の常連注文メモ · E";}if(((sp||storyRequiredProp()||STORY.phase==="boards")&&["boards","box","shelve"].includes(STORY.phase)||STORY.phase==="report"&&!STORY.stamp)&&!$("storyMarker").hidden){$("aim").textContent=STORY.phase==="boards"&&sp?.questId?.startsWith("story-board-")&&!$("storyMarker").textContent.startsWith("ギルド掲示板 ")?sp.name+" · 読む E":"";$("actionPulse").classList.remove("show");}const bento=storyBentoTarget();if(bento){$("aim").textContent=storyBentoDefer(activeTarget)?"明日まで待つ · E":"";$("actionPulse").classList.remove("show");$("talkMarker").hidden=true;}const seat=storyClassSeatTarget();if(seat){$("aim").textContent="祖父の席 · 届ける E";$("talkMarker").hidden=true;}else if(storyClassAisleGuide()){$("aim").textContent="机の間の通路へ · WASD";$("talkMarker").hidden=true;}const door=storyDoorAction();if(door){$("aim").textContent=door.classroom?"教室の入口から入る · WASD":door.inward?"開口部から入店 · WASD":"開口部から退店 · WASD";$("actionPulse").classList.remove("show");$("talkMarker").hidden=true;}else if(storyRegisterHint()&&!storyGuide&&!ritsuAimed(rn)){$("aim").textContent="遠州用事ギルド受付・ユイに近づく";$("actionPulse").classList.remove("show");}if(ritsu2PhotoNear()){$("aim").textContent="噴水の写真観察 · E";$("talkMarker").hidden=true;}if(!storyGuide&&!door&&!bento&&!seat&&ritsuAimed(rn)){$("aim").textContent=rn.name+" · 話す E";$("talkMarker").hidden=true;}const kob=kobApproach();if(kob&&!kobDialog?.open){$("aim").textContent=kobPrompt(kob);$("talkMarker").hidden=true;}else if(kobDialog?.open){$("aim").textContent="";$("talkMarker").hidden=true;}if(!kob&&!door&&!rp&&!nearAct&&!rt&&!hat&&!sp&&!dp&&!storyGuide&&!bento&&!seat){
  const special=soft?.stationNorthTransit||soft?.publicWaterFountain?soft:!soft&&(activeTarget?.stationNorthTransit||activeTarget?.publicWaterFountain)?activeTarget:null;
  if(special){const ready=soft===special&&(special.stationNorthTransit?stationNorthCanRead(special):publicWaterCanDrink(special));
@@ -15304,8 +15438,8 @@ function worldModalKey(e){
 }
 addEventListener("keydown",worldModalKey,true);addEventListener("keyup",worldModalKey,true);
 new MutationObserver(rows=>{if(rows.some(r=>r.target.tagName==="DIALOG"&&r.target.open)&&worldModalTop())worldModalClear();}).observe(document.body,{subtree:true,attributes:true,attributeFilter:["open"]});
-addEventListener("keydown",e=>{if(forestRestSession?.d.open){if(["KeyW","KeyA","KeyS","KeyD","ArrowUp","ArrowDown","ArrowLeft","ArrowRight","KeyC"].includes(e.code)){forestRestCancel("移動した");}else if(e.code==="Escape"){e.preventDefault();forestRestCancel("やめた");return;}else{if(accepted.has(e.code)&&e.code!=="Enter"&&e.code!=="Space")e.preventDefault();return;}}if(worldModalTop())return;if(questClearActive){e.preventDefault();if(!e.repeat&&(e.code==="KeyE"||e.code==="Escape"))questClearDismiss();return;}if(importantReveal&&e.code!=="ShiftLeft"&&e.code!=="ShiftRight")importantClear();if(INTRO.active){if($("introDialog").open)return;if(INTRO.stage==="wake"){e.preventDefault();return;}if(e.code==="KeyE"){e.preventDefault();if(!e.repeat)introAction();return;}if(e.code==="KeyQ"||e.code==="KeyJ"){e.preventDefault();if(!e.repeat){const p=introNear();if(p?.[0]==="coat"||p?.[0]==="journal")introAction();else introDialog("用事帳",INTRO.done.has("letter")?"ギルド受付でユイからカードを受け取る":"遠州十粁・さざなみの新居　（白紙）","閉じる",()=>{});}return;}if(!["KeyW","KeyA","KeyS","KeyD","ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(e.code))return;e.preventDefault();keys.add(e.code);return;}if($("gameResetConfirm").open)return;if($("fashionChoice")?.open)return;if($("monsterTalk").open)return;if($("residentDialog").open)return;if($("actLift").open)return;if($("atlasMenu").open){if(e.code==="KeyM")finishAtlasWarp();return;}if($("questMenu").open){if(e.code==="KeyJ")$("questMenu").close();return;}if($("socMenu").open){if(e.code==="KeyQ")$("socMenu").close();return;}if(!accepted.has(e.code))return;e.preventDefault();if(/^(Digit|Numpad)[123]$/.test(e.code)){if(!e.repeat)quickUse(Number(e.code.at(-1))-1);}else if(e.code==="KeyO"){if(!e.repeat)setDebugUI(!document.body.classList.contains("debug-ui"));}else if((e.code==="ControlLeft"||e.code==="ControlRight")){if(!e.repeat)crouch();}else if(e.code==="Space"){if(!e.repeat)playerJump();}else if(e.code==="KeyC"){if(!e.repeat)playerRoll();}else if(e.code==="KeyR"){if(!e.repeat){if(devTools&&e.shiftKey)reset();else returnShoppingBasket();}}else if(e.code==="KeyE"){if(!e.repeat)playerInteractAction();}else if(e.code==="KeyP"){if(!e.repeat)playerMagic();}else if(e.code==="KeyY"){if(!e.repeat)shockTool();}else if(e.code==="KeyX"){if(!e.repeat)playerUseTool();}else if(e.code==="KeyT"){if(!e.repeat)playerSteal();}else if(e.code==="KeyH"){if(!e.repeat){if(activeTarget?.tree)applyInteraction(activeTarget,{type:"cut"});else treeCut();}}else if(e.code==="KeyZ"){if(!e.repeat)playerNearAction();}else if(e.code==="KeyF"){if(!e.repeat)handImpulse(true);}else if(e.code==="KeyV"){if(!e.repeat)heatTool();}else if(e.code==="KeyB"){if(!e.repeat)waterTool();}else if(e.code==="KeyN"){if(!e.repeat)toggleFlood();}else if(e.code==="KeyK"){if(!e.repeat)toggleFan();}else if(e.code==="KeyL"){if(!e.repeat)toggleRain();}else if(e.code==="KeyQ"){if(!e.repeat)openSocial();}else if(e.code==="KeyJ"){if(!e.repeat)openQuests();}else if(e.code==="KeyM"){if(!e.repeat)openAtlas();}else keys.add(e.code);});
-addEventListener("keyup",e=>keys.delete(e.code));addEventListener("blur",()=>{keys.clear();drag=null;});
+addEventListener("keydown",e=>{if(forestRestSession?.d.open){if(["KeyW","KeyA","KeyS","KeyD","ArrowUp","ArrowDown","ArrowLeft","ArrowRight","KeyC"].includes(e.code)){forestRestCancel("移動した");}else if(e.code==="Escape"){e.preventDefault();forestRestCancel("やめた");return;}else{if(accepted.has(e.code)&&e.code!=="Enter"&&e.code!=="Space")e.preventDefault();return;}}if(worldModalTop())return;if(questClearActive){e.preventDefault();if(!e.repeat&&(e.code==="KeyE"||e.code==="Escape"))questClearDismiss();return;}if(importantReveal&&e.code!=="ShiftLeft"&&e.code!=="ShiftRight")importantClear();if(INTRO.active){if($("introDialog").open)return;if(INTRO.stage==="wake"){e.preventDefault();return;}if(e.code==="KeyE"){e.preventDefault();if(!e.repeat)introAction();return;}if(e.code==="KeyQ"||e.code==="KeyJ"){e.preventDefault();if(!e.repeat){const p=introNear();if(p?.[0]==="coat"||p?.[0]==="journal")introAction();else introDialog("用事帳",INTRO.done.has("letter")?"ギルド受付でユイからカードを受け取る":"遠州十粁・さざなみの新居　（白紙）","閉じる",()=>{});}return;}if(!["KeyW","KeyA","KeyS","KeyD","ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(e.code))return;e.preventDefault();keys.add(e.code);return;}if($("gameResetConfirm").open)return;if($("fashionChoice")?.open)return;if($("monsterTalk").open)return;if($("residentDialog").open)return;if($("actLift").open)return;if($("atlasMenu").open){if(e.code==="KeyM")finishAtlasWarp();return;}if($("questMenu").open){if(e.code==="KeyJ")$("questMenu").close();return;}if($("socMenu").open){if(e.code==="KeyQ")$("socMenu").close();return;}if(!accepted.has(e.code))return;e.preventDefault();if(/^(Digit|Numpad)[123]$/.test(e.code)){if(!e.repeat)quickUse(Number(e.code.at(-1))-1);}else if(e.code==="KeyO"){if(!e.repeat)setDebugUI(!document.body.classList.contains("debug-ui"));}else if((e.code==="ControlLeft"||e.code==="ControlRight")){if(!e.repeat&&!fieldGuardPress(e.code))crouch();}else if(e.code==="Space"){if(!e.repeat)playerJump();}else if(e.code==="KeyC"){if(!e.repeat)playerRoll();}else if(e.code==="KeyR"){if(!e.repeat){if(devTools&&e.shiftKey)reset();else returnShoppingBasket();}}else if(e.code==="KeyE"){if(!e.repeat)playerInteractAction();}else if(e.code==="KeyP"){if(!e.repeat)playerMagic();}else if(e.code==="KeyY"){if(!e.repeat)shockTool();}else if(e.code==="KeyX"){if(!e.repeat)playerUseTool();}else if(e.code==="KeyT"){if(!e.repeat)playerSteal();}else if(e.code==="KeyH"){if(!e.repeat){if(activeTarget?.tree)applyInteraction(activeTarget,{type:"cut"});else treeCut();}}else if(e.code==="KeyZ"){if(!e.repeat)playerNearAction();}else if(e.code==="KeyF"){if(!e.repeat)handImpulse(true);}else if(e.code==="KeyV"){if(!e.repeat)heatTool();}else if(e.code==="KeyB"){if(!e.repeat)waterTool();}else if(e.code==="KeyN"){if(!e.repeat)toggleFlood();}else if(e.code==="KeyK"){if(!e.repeat)toggleFan();}else if(e.code==="KeyL"){if(!e.repeat)toggleRain();}else if(e.code==="KeyQ"){if(!e.repeat)openSocial();}else if(e.code==="KeyJ"){if(!e.repeat)openQuests();}else if(e.code==="KeyM"){if(!e.repeat)openAtlas();}else keys.add(e.code);});
+addEventListener("keyup",e=>{keys.delete(e.code);fieldGuardRelease(e.code);});addEventListener("blur",()=>{keys.clear();fieldGuardKeys.clear();drag=null;});
 canvas.addEventListener("pointerdown",e=>{if(document.pointerLockElement===canvas)return;canvas.setPointerCapture(e.pointerId);drag={id:e.pointerId,x:e.clientX,y:e.clientY,total:0,mouse:e.pointerType==="mouse"};});
 canvas.addEventListener("pointermove",e=>{if(drag?.id!==e.pointerId||document.pointerLockElement===canvas)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;turn(dx,dy);drag.x=e.clientX;drag.y=e.clientY;drag.total+=Math.abs(dx)+Math.abs(dy);});
 canvas.addEventListener("pointerup",e=>{const click=drag?.id===e.pointerId&&drag.mouse&&drag.total<4;drag=null;if(click){try{const p=canvas.requestPointerLock?.();if(p?.catch)p.catch(()=>{});}catch{}}});
@@ -15318,7 +15452,7 @@ for(const b of document.querySelectorAll("[data-key]")){
 }
 {const b=document.createElement("button");b.id="woodcut";b.textContent="木こり・剣 H";b.onclick=()=>{if(activeTarget?.tree)applyInteraction(activeTarget,{type:"cut"});else treeCut();};$("hit").after(b);}
 const combatCompact=document.createElement("small");combatCompact.id="combatCompact";combatCompact.style.cssText="display:block;font-size:11px;white-space:normal";$("compactWallet").after(combatCompact);$("hit").textContent="近距離攻撃 Z";$("toolUse").textContent="遠距離攻撃 X";$("jump").onclick=playerJump;$("roll").onclick=playerRoll;
- $("low").onclick=crouch;$("reset").onclick=reset;$("use").onclick=playerInteractAction;$("hit").onclick=playerNearAction;$("toolUse").onclick=playerUseTool;$("magicUse").onclick=playerMagic;$("steal").onclick=playerSteal;$("push").onclick=()=>handImpulse(true);$("heat").onclick=heatTool;$("electric").onclick=shockTool;$("water").onclick=waterTool;$("flood").onclick=toggleFlood;$("fan").onclick=toggleFan;$("rain").onclick=toggleRain;$("socialOpen").onclick=openSocial;$("socClose").onclick=()=>$("socMenu").close();$("questOpen").onclick=openQuests;$("questClose").onclick=()=>$("questMenu").close();
+ {const b=$("low");let held=false;b.onpointerdown=e=>{if(fieldGuardPress("touch")){held=true;b.setPointerCapture(e.pointerId);e.preventDefault();}};b.onpointerup=b.onpointercancel=()=>fieldGuardRelease("touch");b.onclick=()=>{if(held){held=false;return;}crouch();};}$("reset").onclick=reset;$("use").onclick=playerInteractAction;$("hit").onclick=playerNearAction;$("toolUse").onclick=playerUseTool;$("magicUse").onclick=playerMagic;$("steal").onclick=playerSteal;$("push").onclick=()=>handImpulse(true);$("heat").onclick=heatTool;$("electric").onclick=shockTool;$("water").onclick=waterTool;$("flood").onclick=toggleFlood;$("fan").onclick=toggleFan;$("rain").onclick=toggleRain;$("socialOpen").onclick=openSocial;$("socClose").onclick=()=>$("socMenu").close();$("questOpen").onclick=openQuests;$("questClose").onclick=()=>$("questMenu").close();
 
 const mapCanvas=$("atlasView"),mapUI=mapCanvas.getContext("2d");let mapImage=null;
 const mapPx=a=>(a-MAP.min)*mapCanvas.width/MAP.size;
