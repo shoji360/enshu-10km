@@ -1,6 +1,6 @@
 {
   "source_game_sha256": "b1bf7a774d39bd827682331095d05384e7771c4d190d0114c3cc568e0c5f21e1",
-  "index_sha256": "78e1f1137db195a4c54c243302ba137ce0a9623727521651514f3bacbedb9d43",
+  "index_sha256": "7be1cee29f02bdbb38da86623f1e37d1f6c5384fa3eab7aad7b89ccfec62e56b",
   "textures": 5073,
   "texture_files_by_directory": {
     "textures": 4659,
@@ -21,5 +21,7 @@
     "wave1-9-textures": 3,
     "wave1-11-textures": 3
   },
-  "format": "static-github-pages-v1"
+  "format": "static-github-pages-v1",
+  "guide_sha256": "8cd22afaff745aebb4af65df4ed47ccf2eabab588aa7ab2fea38b3ae58bdf979",
+  "guide_sections": 13
 }
