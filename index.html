@@ -115,7 +115,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド 314b6c58</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-27・元ビルド a82f89a0</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -184,7 +184,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド 314b6c58</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-27・元ビルド a82f89a0</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -1718,7 +1718,7 @@ function survivalTick(dt,px,pz,ph,transit=false){
 }
 // Public drinking fountains, available free of charge on the ground floor.
 // Static scenery is inserted once; interaction uses the ordinary object picker.
-const publicWaterFountains=[],stationSightObjects=[];
+const publicWaterFountains=[],stationSightObjects=[],stationSouthSightObjects=[];
 let stationNorthRouteRead=false,stationNorthTransitObject=null,stationNorthWaterObject=null,stationNorthEntranceObject=null,stationNorthReturnHint=false;
 const stationNorthHintBox=document.createElement("div");stationNorthHintBox.id="stationNorthHint";stationNorthHintBox.hidden=true;stationNorthHintBox.setAttribute("role","status");stationNorthHintBox.style.cssText="position:fixed;z-index:32;left:50%;top:62%;transform:translateX(-50%);max-width:min(90vw,430px);white-space:normal;padding:5px 10px;border:1px solid #ba4939;border-radius:6px;background:#f7e6c9ed;color:#49332f;font-size:13px;text-align:center;pointer-events:none";document.body.append(stationNorthHintBox);
 function stationNorthReturnText(){
@@ -1737,12 +1737,13 @@ function stationNorthHintTick(target){
 function stationNorthLanding(){return !mallMode&&residentFloor(actors[0])===1&&x>=439&&x<=452&&z>=624&&z<=633;}
 function stationNorthPlaza(){return mallMode?.m?.id==="north-station"&&mallMode.f===0&&x>=439&&x<=452&&z>=604&&z<=618;}
 function stationSightZone(){return mallMode?.m?.id==="north-station"&&mallMode.f===0&&x>=423&&x<=466&&z>=605&&z<=618;}
-function stationSightCanRead(o){return !!o?.stationSight&&stationSightZone()&&actionRecovered(actors[0])&&!travel.fall&&!travel.swim&&residentFloor(actors[0])===1&&reach(fallBox(o))<2.20&&interactClear(o,fallBox(o),1);}
+function stationSouthSightZone(){return x>=438&&x<=452&&z>=710&&z<=723&&!mallMode&&residentFloor(actors[0])===1;}
+function stationSightCanRead(o){return !!o?.stationSight&&(o.stationSouthSight?stationSouthSightZone():stationSightZone())&&actionRecovered(actors[0])&&!travel.fall&&!travel.swim&&residentFloor(actors[0])===1&&reach(fallBox(o))<2.20&&interactClear(o,fallBox(o),1);}
 function stationSightRead(o){if(!stationSightCanRead(o))return false;actTell(o.reading);return true;}
 function stationNorthNearby(){
- if((!stationNorthLanding()&&!stationNorthPlaza()&&!stationSightZone())||!actionRecovered(actors[0])||travel.fall||travel.swim||policeLevel||policeTrip||ACT.trip||railRide||document.querySelector("dialog[open]"))return null;
+ if((!stationNorthLanding()&&!stationNorthPlaza()&&!stationSightZone()&&!stationSouthSightZone())||!actionRecovered(actors[0])||travel.fall||travel.swim||policeLevel||policeTrip||ACT.trip||railRide||document.querySelector("dialog[open]"))return null;
  let best=null,r=Infinity;
- const nearby=stationNorthLanding()?[stationNorthEntranceObject]:[stationNorthTransitObject,stationNorthWaterObject,...stationSightObjects];
+ const nearby=stationSouthSightZone()?stationSouthSightObjects:stationNorthLanding()?[stationNorthEntranceObject]:[stationNorthTransitObject,stationNorthWaterObject,...stationSightObjects];
  for(const o of nearby){
   if(!o)continue;const d=reach(fallBox(o));if(d>=r||d>=2.20)continue;
   if(o.stationSight?!stationSightCanRead(o):o.stationNorthTransit?!stationNorthCanRead(o):!publicWaterCanDrink(o))continue;best=o;r=d;
@@ -3628,7 +3629,7 @@ for(let i=0;i<13;i++)bx(7.38+i*.145,.023,10.71,.019,.003,.86,0x687c6c);
 group("fixture","ごみ箱",()=>{bx(.36,0,10.84,.55,.86,.62,0x8eaa94,true);bx(.4,.85,10.87,.48,.07,.53,0x536d63);});
 // Capture the unmodified original shop before its neighboring plot is built.
 const branchTemplate={static:verts.slice(),objects:objects.slice(),solids:solids.slice(),fluid:fluidSolid.slice(),elements:(staticEnv.get(1)||[]).slice()};
-const streetSigns=[];
+const streetSigns=[],stationSouthSigns=[];
 function landmark(name,x,y,z,face,kind){
  const e=document.createElement("div");e.className="worldsign "+kind;e.textContent=name;
  // OMO-437: Canonical brand remains 十粁マート; an explanatory 10km mark makes the rare glyph legible.
@@ -7233,6 +7234,49 @@ const southStation={id:"south-station",name:"はまかぜ駅南・噴水広場",
  const old=verts;
  cityHall(411,693,68,42,445,true,0xd4d7c8,0x72949d,true);
  verts=[];const h=4,top=19.4;
+ // The fictional station corridor: real wayfinding, glazed display panels, and ordinary waiting nooks.
+ // Pure wall decoration is shallow and leaves the existing 6m pedestrian opening untouched.
+ for(const [zz,normal] of [[693.34,1],[734.64,-1]]){
+  // Layered single-sided surface panels rather than six-face boxes.
+  // Each vertex only describes a visible face, so the underlying passage geometry is unchanged.
+  const face=(a,Y,w,H,color,lift=0)=>{const d=zz+normal*(.015+lift),p=[a,Y,d],q=[a+w,Y,d],r=[a+w,Y+H,d],t=[a,Y+H,d];if(normal===1)quad(p,q,r,t,hex(color));else quad(q,p,t,r,hex(color));};
+  for(const [A,B] of [[411.3,441.82],[448.18,478.7]]){
+   face(A,h+.03,B-A,.29,0x789496);face(A,h+3.55,B-A,.37,0x397c81);
+   for(let a=A+.55;a+4.8<B;a+=5.8){
+    face(a,h+.36,4.6,2.84,0xa5a8a0,.01);face(a+.14,h+.51,4.32,2.49,0x496b75,.02);
+    for(let j=0;j<3;j++){
+     face(a+.24+j*1.42,h+.64,1.32,2.17,j===1?0x769ba4:0x9cb8bc,.03);
+     face(a+.31+j*1.42,h+.83,1.16,.25,0xdbc9a1,.04);
+     face(a+.39+j*1.42,h+1.30,.56,.82,[0xdac58e,0xab624a,0x5c938e][(j+Math.floor(a))%3],.05);
+    }
+    face(a,h+3.04,4.6,.12,0xbf845b,.06);
+   }
+  }
+  const D=normal===1?zz:zz-.12;
+  bx(441.85,h+4.04,D,6.30,.30,.20,0xb67e51);
+  for(const a of [441.76,448.06])bx(a,h,D,.18,4.04,.19,0xb67e51);
+ }
+ for(const [a,b] of [[437.8,706.8],[449.6,706.8]])group("fixture","駅南通路の待合ベンチ",()=>{
+  bx(a,h,b,.18,.44,.48,0x687d7c,true);bx(a+2.22,h,b,.18,.44,.48,0x687d7c,true);
+  bx(a,h+.43,b,2.4,.13,.48,0xb89062,true);bx(a,h+.55,b+.38,2.4,.35,.10,0xb89062);
+ },{materialKey:"wood"});
+ // Existing destinations, not invented purchase counters. The reading is a real E action.
+ const southBoard=group("landmark","南口の駅案内",()=>{
+  bx(446.53,h,717.24,.12,1.38,.13,0x527879,true);
+  bx(447.14,h,717.24,.12,1.38,.13,0x527879,true);
+  bx(446.38,h+1.04,717.32,1.02,.76,.16,0x315f72,true);
+  bx(446.50,h+1.15,717.49,.78,.54,.025,0xe8e1bc);
+  bx(446.59,h+1.24,717.52,.60,.11,.025,0x3d91a0);
+  bx(446.59,h+1.43,717.52,.60,.11,.025,0xbb7b51);
+ },{anchored:true,stationSight:true,stationSouthSight:true,materialKey:"metal",reading:"南口広場・東側の青い水飲み場は無料。北側の駅ナカ・みやげ処ではお土産を買える。はまの塔へは南口広場から東へ。"});
+ stationSouthSightObjects.push(southBoard);
+ const stationSouthSign=(name,a,Y,b,face,color,maxFont=24)=>{landmark(name,a,Y,b,face,"store");const q=streetSigns.pop();q.maxFont=maxFont;q.labelLength=Array.from(name).reduce((n,c)=>n+(c.charCodeAt(0)>255?1:.58),0);Object.assign(q.e.style,{background:color,color:"#fff4df",border:"1px solid #e2cfac"});stationSouthSigns.push(q);};
+ stationSouthSign("はまかぜ駅  ↑ 北口・駅ナカ",445,h+3.81,693.67,1,"#356f78",34);
+ stationSouthSign("駅ナカ・みやげ処  ↑",435,h+2.95,693.67,1,"#98684c");
+ stationSouthSign("南口広場・水飲み場（無料） ↓",449.9,h+2.95,693.67,1,"#28657d");
+ stationSouthSign("南口広場・水飲み場（無料） ↑",445,h+3.81,734.27,-1,"#28657d",34);
+ stationSouthSign("駅案内",446.89,h+1.95,717.60,1,"#356f78",22);
+ 
  // Upper roof covers the existing east-west guideway; its ends remain open for the fictional trains.
  bx(410.6,top,695.1,68.8,.40,28.8,0xb9c5c2);
  for(const a of [411.25,478.40])for(const b of [697,724])bx(a,10.1,b,.34,9.3,.35,0xa8b7b6);
@@ -12900,7 +12944,7 @@ function playerMissFx(q,kind){
 function interactBox(o){return o.tree&&!o.fallen&&!o.tree.falling?treeAimBox(o):fallBox(o);}
 function interactStructure(o){return !!o&&o.kind==="fixture"&&!o.questId&&!o.daily&&!o.inventoryDrop&&(/^(床|壁|天井|屋根)$/.test(o.name)||/(?:の壁|の床石|の屋根|庇と屋根)$/.test(o.name));}
 function interactEligible(o,f){
- return !!o&&!interactStructure(o)&&!o.taken&&!o.rescued&&!o.env?.ash&&(!o.forestRest||forestRestSafe(o))&&(!o.stationNorthTransit||stationNorthCanRead(o))&&(!o.publicWaterFountain||publicWaterCanDrink(o))&&availableObject(o)&&(o.kind!=="monster"||o.active)&&(o.kind==="npc"||o.kind==="monster"?residentFloor(o):o.mallFloor??1)===f;
+ return !!o&&!interactStructure(o)&&!o.taken&&!o.rescued&&!o.env?.ash&&(!o.forestRest||forestRestSafe(o))&&(!o.stationNorthTransit||stationNorthCanRead(o))&&(!o.stationSouthSight||stationSightCanRead(o))&&(!o.publicWaterFountain||publicWaterCanDrink(o))&&availableObject(o)&&(o.kind!=="monster"||o.active)&&(o.kind==="npc"||o.kind==="monster"?residentFloor(o):o.mallFloor??1)===f;
 }
 function interactFront(b){
  const a=clamp(x,b[0],b[3]),c=clamp(z,b[2],b[5]),px=(b[0]+b[3])*.5,pz=(b[2]+b[5])*.5;
@@ -15377,8 +15421,25 @@ function paintSigns(m,eye,w,h){
  candidates.sort((a,b)=>Number(b.main)-Number(a.main)||a.d-b.d);const accepted=[];
  for(const q of candidates){const r=q.r,collision=accepted.some(t=>r.left<t.right+5&&r.right>t.left-5&&r.top<t.bottom+3&&r.bottom>t.top-3);
   if(collision){q.e.hidden=true;continue;}accepted.push(r);}
+ paintStationSouthSigns(m,eye,h,signBoxes,classroom,hud,accepted);
  paintCartRegisterSign(m,eye,signBoxes);
  paintZooGuideSign(m,eye,h,signBoxes,classroom,hud);paintYunagiSign(m,eye,h,signBoxes,classroom,hud);
+}
+// Five station placards are static and small. Project their bounds without forcing five layout reads.
+function paintStationSouthSigns(m,eye,h,boxes,classroom,hud,accepted){
+ if(classroom||INTRO.active||Math.abs(eye[0]-445)>56||eye[2]<658||eye[2]>772){for(const q of stationSouthSigns)if(!q.e.hidden)q.e.hidden=true;return;}
+ const W=innerWidth,H=innerHeight,D=Math.min(devicePixelRatio||1,1.55),used=accepted.slice();
+ for(const s of stationSouthSigns){
+  const e=s.e,d=Math.hypot(eye[0]-s.x,eye[2]-s.z),q=s.x*m[3]+s.y*m[7]+s.z*m[11]+m[15];
+  if(d>36||q<=.1||Math.sign(eye[2]-s.z)!==s.face){if(!e.hidden)e.hidden=true;continue;}
+  const X=(s.x*m[0]+s.y*m[4]+s.z*m[8]+m[12])/q,Y=(s.x*m[1]+s.y*m[5]+s.z*m[9]+m[13])/q;
+  if(Math.abs(X)>1.16||Math.abs(Y)>1.16||signRectBlocked(eye,[s.x,s.y,s.z],boxes)){if(!e.hidden)e.hidden=true;continue;}
+  const font=clamp(h/D*.25/q,9,s.maxFont),L=(X+1)*.5,WY=(1-Y)*.5,px=L*W,py=WY*H,hw=s.labelLength*font*.50+8,hh=font*.68+4,r={left:px-hw,right:px+hw,top:py-hh,bottom:py+hh};
+  if(used.some(t=>r.left<t.right+4&&r.right>t.left-4&&r.top<t.bottom+2&&r.bottom>t.top-2)){if(!e.hidden)e.hidden=true;continue;}
+  const over=r.left<hud.right&&r.right>hud.left&&r.top<hud.bottom&&r.bottom>hud.top;
+  const l=(L*100).toFixed(2)+"%",t=(WY*100).toFixed(2)+"%",f=font.toFixed(1)+"px",o=over?".20":d<2.5?".45":"1";
+  if(e.style.left!==l)e.style.left=l;if(e.style.top!==t)e.style.top=t;if(e.style.fontSize!==f)e.style.fontSize=f;if(e.style.opacity!==o)e.style.opacity=o;if(e.hidden)e.hidden=false;used.push(r);
+ }
 }
 // A single nearby authored sign; no DOM layout read for each sign on every frame.
 function paintZooGuideSign(m,eye,h,signBoxes,classroom,hud){
@@ -19930,7 +19991,7 @@ function publicWaterBuild(){
    const c=hex(0xe8f6f8),zz=Z+.221;
    quad([X,Y+.68,zz],[X+.07,Y+.58,zz],[X+.045,Y+.54,zz],[X-.045,Y+.54,zz],c);
    quad([X-.07,Y+.58,zz],[X,Y+.68,zz],[X+.045,Y+.54,zz],[X-.045,Y+.54,zz],c);
-   if(id==="stationNorth"||id==="sand"||id==="kite"){
+   if(id==="stationNorth"||id==="stationSouth"||id==="sand"||id==="kite"){
     // All four faces are readable from actual approach directions, within the original pedestal base bounds.
     const droplet=(u,v,nx,nz)=>{const P=(a,y)=>[X+nx*.222+u*a,Y+y,Z+nz*.222+v*a],colr=hex(0xf7f9e9);
      quad(P(0,.79),P(.14,.58),P(.09,.40),P(-.09,.40),colr);quad(P(-.14,.58),P(0,.79),P(.09,.40),P(-.09,.40),colr);
@@ -19942,7 +20003,7 @@ function publicWaterBuild(){
   publicWaterFountains.push({id,place,o,...found});
   if(id==="stationNorth")stationNorthWaterObject=o;
   landmark("水飲み場・無料",X,Y+1.56,Z,1,"shop");
-  streetSigns.at(-1).restaurantNormal=[found.approach[0]-X,found.approach[1]-Z];streetSigns.at(-1).e.style.background="#28657d";if(id==="stationNorth"){const q=streetSigns.at(-1);q.maxFont=22;Object.assign(q.e.style,{background:"#28657d",color:"#fff8dd",border:"1px solid #f7e6c9"});}
+  streetSigns.at(-1).restaurantNormal=[found.approach[0]-X,found.approach[1]-Z];streetSigns.at(-1).e.style.background="#28657d";if(id==="stationNorth"||id==="stationSouth"){const q=streetSigns.at(-1);q.maxFont=22;Object.assign(q.e.style,{background:"#28657d",color:"#fff8dd",border:"1px solid #f7e6c9"});}
  }
 }
 introBuild();buildPharmaHabitats();kobSetup();caseSetup();respSetup();tutSetup();smithBuild();wrSetup();restaurantBuild();restaurantRegisterBranches();fortuneBuild();castleGuideSigns();kiteBuild();spaBuild();zooBuild();gardenBuild();yunagiBuild();yunagiCampBuild();airMuseumBuild();wheelMuseumBuild();valleyGardenBuild();ridgeCastleBuild();caveTourBuild();pastryFactoryBuild();instrumentMuseumBuild();shellBuild();noodleP1Build();showP1Build();giftP1Build();restaurantInstall();publicWaterBuild();sharedLunchInstall();reset();storyCheckpointFinishBoot();playerGearRestore();showP1PosterSync();kobClockEvent(true);introStart();growthInit();if(cartBootReturnCount){const n=cartBootReturnCount;cartBootReturnCount=0;npcLedgerSave();cartBootFeedback={text:"再開時：未会計の商品"+n+"点は棚に戻しました。所持金と購入済みの品はそのままです。",prior:message,at:null};}
