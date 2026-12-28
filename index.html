@@ -115,7 +115,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド 3f185444</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド b3f1b882</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -184,7 +184,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド 3f185444</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド b3f1b882</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -1733,6 +1733,7 @@ const stationNorthDirectory=document.createElement("aside");stationNorthDirector
 const stationNorthDirectoryHeading=document.createElement("div");stationNorthDirectoryHeading.textContent="地下広場の案内";stationNorthDirectory.append(stationNorthDirectoryHeading);
 const stationNorthDirectoryRow=document.createElement("div");stationNorthDirectoryRow.style.cssText="display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:4px";
 for(const [label,color] of [["西　市民の木","#56764c"],["北　無料の水","#28657d"],["東　七灯ガス燈","#976e35"]]){const chip=document.createElement("span");chip.textContent=label;chip.style.cssText="padding:3px 6px;border-radius:3px;color:#fff8dd;background:"+color;stationNorthDirectoryRow.append(chip);}stationNorthDirectory.append(stationNorthDirectoryRow);document.body.append(stationNorthDirectory);
+const forestSenseCSS=document.createElement("style");forestSenseCSS.textContent="#forestSense[data-kind=blocked]{background:#58452bea!important;border-color:#e7bb6d!important;color:#fff2d4!important}#forestSense[data-kind=other]{background:#304b53ed!important;border-color:#a6d2d6!important}";document.head.append(forestSenseCSS);
 const stationNorthDirectoryCSS=document.createElement("style");stationNorthDirectoryCSS.textContent="@media(max-width:900px){#stationNorthDirectory{top:12px!important;left:280px!important;right:196px!important;transform:none!important;max-width:none!important;font-size:11px!important;}#stationNorthDirectory span{padding:2px 4px!important}}@media(max-width:700px){#stationNorthDirectory{top:96px!important;right:8px!important;left:auto!important;max-width:calc(100% - 260px)!important;}}";document.head.append(stationNorthDirectoryCSS);
 function stationNorthHintTick(target){
  const directoryHere=!INTRO.active&&!document.querySelector("dialog[open]")&&!travel.fall&&!travel.swim&&x>=439&&x<=452&&z>=604&&z<=633&&(stationNorthLanding()||stationNorthPlaza()||z>=618&&z<=630);
@@ -3839,7 +3840,8 @@ function forestEntryLayout(){
  const A=forestEntryTrailX(-1031),B=-1031,Y=surfaceHeight(A,B),old=verts;verts=[];
  for(const d of [-4,4]){const X=A+d,H=surfaceHeight(X,B);bx(X-.12,H,B-.12,.24,1.4,.24,0x665547);bx(X-.31,H+1.4,B-.31,.62,.24,.62,0x695342);bx(X-.21,H+1.11,B-.21,.42,.29,.42,0xe0ad68);}
  bx(A-2.8,Y+.05,B-.14,5.6,.12,.28,0xb69a67);districtMeshes.push({x:A,z:B,verts});verts=old;
- landmark("北の森・獣道入口　夕暮れから気配・19時から夜の魔物",A,Y+2.28,B,1,"");
+ landmark("北の森・獣道入口　夕暮れから気配・19時から夜の魔物",A,Y+2.28,B,1,"");streetSigns.at(-1).maxFont=20;
+ landmark("昼：祠の苗床・共同水場の用事",A,Y+1.66,B+.02,1,"shop");const work=streetSigns.at(-1);work.maxFont=18;work.forestDayCue=true;work.e.style.setProperty("background","#56764c","important");work.e.style.setProperty("color","#fff8dd","important");
  for(const Z of [-1055,-1090,-1130]){const X=forestEntryTrailX(Z),H=surfaceHeight(X,Z),old=verts;verts=[];for(const d of [-3.5,3.5]){const Q=X+d,G=surfaceHeight(Q,Z);bx(Q-.15,G,Z-.15,.30,.52,.30,0xb0a27c);}districtMeshes.push({x:X,z:Z,verts});verts=old;landmark("獣道",X,H+1.3,Z,1,"");}
  const endZ=-1170,endX=forestEntryTrailX(endZ),endH=surfaceHeight(endX,endZ),saved=verts;verts=[];
  for(const d of [-3.4,3.4]){const xx=endX+d,yy=surfaceHeight(xx,endZ);bx(xx-.1,yy,endZ-.1,.2,1.45,.2,0x775b40);bx(xx-.62,yy+1.1,endZ-.12,1.24,.42,.24,0xb69a67);}
@@ -4580,7 +4582,7 @@ function shrineVisibleTop(a,b,w,d,height){
  bx(248.9,h,-1051.75,.7,.78,.7,0x9b8768,true);
  bx(247.1,h+.43,-1051.25,2.1,.10,.57,0x9a8162,true);
  districtMeshes.push({x:244,z:-1057,verts});verts=old;
- landmark("森の古い祠と苗床",244,h+2.5,-1048,1,"");
+ landmark("古い祠・苗床の手入れ",244,h+2.5,-1048,1,"");streetSigns.at(-1).maxFont=21;
 }
 const inForestWater=(a,b)=>a>254&&a<281&&b>-1071&&b<-1050;
 const WATERWHEEL={met:false,blocked:true,gate:0,angle:0,speed:0,left:0,right:0,done:false};
@@ -4612,7 +4614,7 @@ const WATERWHEEL={met:false,blocked:true,gate:0,angle:0,speed:0,left:0,right:0,d
   bx(a-.80,y+4.25,b-.8,2.1,1.95,2.1,0x49694c);
  }
  districtMeshes.push({x:267,z:-1060,verts});verts=old;
- landmark("北の森　共同水場",263,h+2.4,-1050.3,1,"");
+ landmark("共同水場・配管工に相談",263,h+2.4,-1050.3,1,"");streetSigns.at(-1).maxFont=21;
 }
 const KITCHEN={name:"天流川べり共同台所",bounds:[23.8,51.25,30.55,57.6],gate:[28,50.65],walkin:[28,54.5]};
 const inKitchen=(a,b)=>a>KITCHEN.bounds[0]&&a<KITCHEN.bounds[2]&&b>KITCHEN.bounds[1]&&b<KITCHEN.bounds[3];
@@ -15791,26 +15793,30 @@ function paintZakoFeedback(){
  }
  if(e.textContent!==label)e.textContent=label;if(e.dataset.kind!==n.kind)e.dataset.kind=n.kind;if(e.hidden)e.hidden=false;
 }
-let forestSightAt=-99,forestSightX=0,forestSightZ=0,forestSightActor=null,forestSenseActor=null,forestSenseUI=null;
-function forestSensePaint(a,show){if(!show||!a?.active||a.calm>elapsed||monDist(a)>38||!residentSameFloor(a)||!fieldBattleZone()){if(forestSenseUI)forestSenseUI.hidden=true;return;}if(!forestSenseUI){forestSenseUI=document.createElement("div");forestSenseUI.id="forestSense";forestSenseUI.setAttribute("role","status");document.body.append(forestSenseUI);}const b=enemyRelativeBearing(a.x,a.z),t=(b.arrow||"◇")+" 森に気配 · "+(b.distance<5?"すぐ近く":"約 "+Math.max(5,Math.round(b.distance/5)*5)+"m");if(forestSenseUI.textContent!==t)forestSenseUI.textContent=t;forestSenseUI.hidden=false;}
+let forestSightAt=-99,forestSightX=0,forestSightZ=0,forestSightActor=null,forestSenseActor=null,forestSenseUI=null,forestSenseObstruction="";
+function forestSensePaint(a,show){if(!show||!a?.active||a.calm>elapsed||monDist(a)>38||!residentSameFloor(a)||!fieldBattleZone()){if(forestSenseUI)forestSenseUI.hidden=true;return;}if(!forestSenseUI){forestSenseUI=document.createElement("div");forestSenseUI.id="forestSense";forestSenseUI.setAttribute("role","status");document.body.append(forestSenseUI);}const b=enemyRelativeBearing(a.x,a.z),obstacle=b.distance<=15?forestSenseObstruction:"",other=!!(a.engaged&&a.combatTargetId&&a.combatTargetId!=="player"),kind=obstacle?"blocked":other?"other":"sense";
+ const why=obstacle||((other?"他者と交戦中":b.distance<=15?"視界の外":"")),dist=b.distance<5?"すぐ近く":"約 "+Math.max(5,Math.round(b.distance/5)*5)+"m";
+ const t=(b.arrow||"◇")+" 森に気配 · "+(why?why+" · ":"")+(obstacle?"直線 ":"")+dist+(obstacle&&other?" · 他者と交戦中":"");
+ if(forestSenseUI.textContent!==t)forestSenseUI.textContent=t;if(forestSenseUI.dataset.kind!==kind)forestSenseUI.dataset.kind=kind;forestSenseUI.hidden=false;}
 function forestSightProjection(a,m){
  const b=zakoBox(a),by=b[4]+.13,bx=a.x,bz=a.z,w=bx*m[3]+by*m[7]+bz*m[11]+m[15];
  if(w<=.1)return null;const px=(bx*m[0]+by*m[4]+bz*m[8]+m[12])/w,py=(bx*m[1]+by*m[5]+bz*m[9]+m[13])/w;
  return Math.abs(px)<.86&&Math.abs(py)<.84?{px,py}:null;
 }
-function forestSightingLine(a){
+function forestSightingObstruction(a){
  const E=pose(),b=zakoBox(a),T=[a.x,b[4]-.025,a.z],d=Math.hypot(T[0]-E[0],T[2]-E[2]),n=Math.max(2,Math.ceil(d/.42));
  for(let i=1;i<n;i++){
   const t=i/n,X=E[0]+(T[0]-E[0])*t,Y=E[1]+(T[1]-E[1])*t,Z=E[2]+(T[2]-E[2])*t;
-  if(Y<surfaceHeight(X,Z)+.035)return false;
-  const o=collisionObject(X,Z);if(o){if(o===tissue||!o.bounds)return false;const B=bodyBounds(o);if(!B||Y>=B[1]-.04&&Y<=B[4]+.04)return false;}
+  if(Y<surfaceHeight(X,Z)+.035)return "地形の向こう";
+  const o=collisionObject(X,Z);if(o){if(o===tissue||!o.bounds)return "壁の向こう";const B=bodyBounds(o);if(!B||Y>=B[1]-.04&&Y<=B[4]+.04)return o.tree?"木の向こう":(String(o.name||"").includes("壁")?"壁の向こう":"遮蔽物の向こう");}
  }
- return true;
+ return "";
 }
+function forestSightingLine(a){return !forestSightingObstruction(a);}
 function paintForestSighting(m,hp){
  // Local and observational only: no new spawns, changes to aggro, minimap markers, or wayfinding.
  if(hp<=0||residentFloor(actors[0])!==1||!(hatHours()>=17||hatHours()<6)){
-  forestSightActor=null;forestSightAt=-99;forestSenseActor=null;forestSensePaint(null,false);return false;
+  forestSightActor=null;forestSightAt=-99;forestSenseActor=null;forestSenseObstruction="";forestSensePaint(null,false);return false;
  }
  const eligible=a=>a?.active&&a.zako&&residentSameFloor(a)&&elapsed>=a.showAt&&monDist(a)<=15&&a.calm<=elapsed;
  let scanned=false;
@@ -15818,7 +15824,8 @@ function paintForestSighting(m,hp){
   // No repeat scan every frame when no target is present.
   if(elapsed<forestSightAt||elapsed-forestSightAt>=.20||Math.hypot(x-forestSightX,z-forestSightZ)>1){
    forestSightAt=elapsed;forestSightX=x;forestSightZ=z;forestSightActor=null;scanned=true;
-   let nearest=16,sense=38;forestSenseActor=null;const inForest=forestEntryArea(x,z);for(const a of ZAKO.active){const d=monDist(a);if(inForest&&a.active&&a.place==="forest"&&residentSameFloor(a)&&elapsed>=a.showAt&&a.calm<=elapsed&&d<sense){sense=d;forestSenseActor=a;}if(!eligible(a)||d>=nearest||!forestSightProjection(a,m)||!forestSightingLine(a))continue;nearest=d;forestSightActor=a;}
+   let nearest=16,sense=38;forestSenseActor=null;forestSenseObstruction="";const inForest=forestEntryArea(x,z);for(const a of ZAKO.active){const d=monDist(a);if(inForest&&a.active&&a.place==="forest"&&residentSameFloor(a)&&elapsed>=a.showAt&&a.calm<=elapsed&&d<sense){sense=d;forestSenseActor=a;}if(!eligible(a)||d>=nearest||!forestSightProjection(a,m)||!forestSightingLine(a))continue;nearest=d;forestSightActor=a;}
+   if(forestSenseActor&&sense<=15&&forestSenseActor!==forestSightActor)forestSenseObstruction=forestSightingObstruction(forestSenseActor);
   }else if(!eligible(forestSightActor))forestSightActor=null;
  }
  const a=forestSightActor,q=eligible(a)&&forestSightProjection(a,m),seen=q&&(scanned||forestSightingLine(a));forestSensePaint(forestSenseActor,!seen&&!fieldBattle.size&&forestEntryArea(x,z));if(!seen)return false;
@@ -15904,7 +15911,7 @@ function paintSigns(m,eye,w,h){
  for(const s of streetSigns){
   if(northDirectoryZone&&s.stationNorthTitle){s.e.hidden=true;continue;}
   if(northDirectoryZone&&s.stationNorthCue&&s.e.textContent.startsWith("階段下")){s.e.hidden=true;continue;}
-  if(s.toolInterior&&(x<s.toolInterior[0]||x>s.toolInterior[2]||z<s.toolInterior[1]||z>s.toolInterior[3]||residentFloor(actors[0])!==1)){s.e.hidden=true;continue;}if(s.homeExitSign&&!homeRoomInside()){s.e.hidden=true;continue;}if(s.fixedCaveOffer&&fixedCaveOpen()||s.fixedCaveGuide&&!fixedCaveOpen()){s.e.hidden=true;continue;}
+  if(s.toolInterior&&(x<s.toolInterior[0]||x>s.toolInterior[2]||z<s.toolInterior[1]||z>s.toolInterior[3]||residentFloor(actors[0])!==1)){s.e.hidden=true;continue;}if(s.forestDayCue&&(hatHours()>=17||hatHours()<6)){s.e.hidden=true;continue;}if(s.homeExitSign&&!homeRoomInside()){s.e.hidden=true;continue;}if(s.fixedCaveOffer&&fixedCaveOpen()||s.fixedCaveGuide&&!fixedCaveOpen()){s.e.hidden=true;continue;}
   if(s.fixedCaveOffer||s.fixedCaveInfoSign){
    const p=caveSignAction,ids=s.fixedCaveOffer?["fixed-cave-offer","fixed-cave-guild-report"]:s.fixedCaveInfoSign==="lake"?["fixed-cave-lake"]:["fixed-cave-diner","fixed-cave-diner-inside","fixed-cave-mother-report"];
    if(p&&ids.includes(p.id)){s.e.hidden=true;continue;}
