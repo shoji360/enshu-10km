@@ -115,7 +115,7 @@ html.intro-pending body:not(.intro-active) :is(.top,.foot,.aim,.cross,#miniPanel
  <div class="surv-row"><span>スタミナ</span><div class="surv-track" id="stTrack" role="progressbar" aria-label="スタミナ"><i id="stFill"></i></div><output id="stValue"></output></div>
  <div class="surv-row surv-small"><span>食べ物</span><div class="surv-track" id="foodTrack" role="progressbar" aria-label="食べ物"><i id="foodFill"></i></div><output id="foodValue"></output></div>
  <div class="surv-row surv-small"><span>飲み物</span><div class="surv-track" id="drinkTrack" role="progressbar" aria-label="飲み物"><i id="drinkFill"></i></div><output id="drinkValue"></output></div>
- <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド 263c20ba</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
+ <small id="survivalCondition"></small><small id="carryBadge"></small><small id="buffBadge"></small></div><div id="compactWallet"></div><div id="cartSummary" hidden></div><div id="storyGoal" hidden style="font-size:11px;color:#f4d582;max-width:260px"></div><div id="route">店から出て、横断歩道の先へ</div><div id="wallet"></div><div id="vitalBadge" style="color:#ffe8a6"></div><div id="magicBadge" style="color:#cbbdff"></div><div id="env"></div><div id="socialBadge"></div><div id="residentTaskBadge" style="font-size:11px;color:#f2d383"></div><div id="questBadge"></div><div id="budget"></div></div><div class="guideBox"><div style="font-size:10px;text-align:right;color:#544431">公開開発版 2026-12-28・元ビルド 3f185444</div><div class="guideActions"><span class="guideHint">WASD · E · Z/X · Q</span><button id="helpToggle" aria-expanded="false">操作</button><a href="./guide/" target="_blank" rel="noopener" style="color:inherit;display:inline-block;text-decoration:none;padding:4px 7px;background:#f7eccb;border-radius:5px;border:1px solid #aa9876">攻略</a><button id="debugToggle" aria-pressed="false">詳細 · O</button></div><div class="guide" id="guide">WASD：移動　ドラッグ：見回す<br>Shift：ダッシュ　Space：ジャンプ　C：回避　Ctrl：しゃがむ<br>E：インタラクト（話す・拾う・会計）<br>Z：近距離攻撃　X：遠距離攻撃<br>Q：持ち物・装備　1/2/3：登録アイテム　M：地図　J：用事帳<br>武器・杖の種類が世界への作用を決める。</div><button id="storyGuideStyle" aria-pressed="true" type="button">用事案内：絵（文字に切替）</button></div></div><div id="speedFx" aria-hidden="true"><svg viewBox="0 0 1000 600" preserveAspectRatio="none"><g fill="none" stroke-linecap="round">
  <path d="M0 15L170 115 M55 0L220 115 M245 0L350 124 M425 0L448 88 M575 0L552 88 M755 0L650 124 M945 0L780 115 M1000 15L830 115 M0 160L160 207 M0 290L106 292 M0 440L160 393 M0 585L170 485 M55 600L220 485 M245 600L350 476 M425 600L448 512 M575 600L552 512 M755 600L650 476 M945 600L780 485 M1000 585L830 485 M1000 440L840 393 M1000 290L894 292 M1000 160L840 207"/>
  <path class="speed-secondary" d="M0 83L103 139 M160 0L255 80 M340 0L390 81 M660 0L610 81 M840 0L745 80 M1000 83L897 139 M0 222L88 239 M1000 222L912 239 M0 378L88 361 M1000 378L912 361 M0 517L103 461 M160 600L255 520 M340 600L390 519 M660 600L610 519 M840 600L745 520 M1000 517L897 461"/>
  </g></svg></div><span class="cross">·</span><div id="combatFlash" aria-hidden="true"></div><div id="actionPulse" role="status" aria-live="polite"></div><div id="signs" aria-hidden="true"><div id="talkMarker" class="worldsign" hidden></div><div id="cartRegisterSign" hidden>会計レジ</div><div id="storyPin" hidden></div></div><div id="aim" class="aim"></div><div id="tutLocationGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(490px,76vw);padding:6px 11px;background:#f7edcf;color:#284d51;border:2px solid #6095a3;border-radius:7px;text-align:center;line-height:1.4;pointer-events:none;font-weight:600"></div><div id="sharedLunchGuide" role="status" hidden style="position:fixed;z-index:12;top:76px;left:50%;transform:translateX(-50%);max-width:min(440px,76vw);padding:5px 11px;background:#f7edcf;color:#32483b;border:2px solid #568877;border-radius:7px;text-align:center;pointer-events:none;font-weight:600;line-height:1.4"></div><div id="feedback" class="feedback" aria-live="polite"></div><div id="talkPortrait" hidden><div><canvas id="portraitSelf" width="128" height="128"></canvas><small>あなた</small></div><div><canvas id="portraitNpc" width="128" height="128"></canvas><small id="portraitName"></small></div></div>
@@ -184,7 +184,7 @@ dialog:is(#socMenu,#atlasMenu,#residentDialog,#npcLedgerDialog,#restaurantDialog
 #atlasSites :is([data-site],[data-area="station"]):is(:hover,:focus-visible){background:#783e31!important;color:#fff3db!important}
 #npcLedgerDialog :is(div,p)[style*="rgb(39, 49, 45)"],#kobaiyaDialog :is(div,p)[style*="rgb(39, 49, 45)"]{background:#e5ceb0!important;color:#49332f!important}
 </style>
-<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド 263c20ba</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
+<dialog id="profileChooser"><h1>遠州十粁</h1><p>公開開発版 2026-12-28・元ビルド 3f185444</p><p>公開版と開発版ではセーブ先が別です。同じブラウザでも、開発版の進行は公開版には表示されません。</p><p>遊ぶプロフィールを選んでください。セーブはこのブラウザ内で別々に保存されます。</p><p id="profileMessage" role="alert"></p><div id="profileRows"></div><button id="profileNew" type="button">＋ 新しく始める</button></dialog>
 <dialog id="profileEdit"><h2 id="profileEditTitle"></h2><input id="profileName" maxlength="40" placeholder="プロフィール名"><p id="profileEditError" role="alert"></p><button id="profileEditAccept" type="button">決定</button><button type="button" onclick="document.getElementById('profileEdit').close()">キャンセル</button></dialog>
 <dialog id="profileDelete"><h2>プロフィールを削除</h2><p id="profileDeleteText"></p><button id="profileDeleteAccept" type="button">削除する</button><button type="button" onclick="document.getElementById('profileDelete').close()">キャンセル</button></dialog>
 <div id="profileStatus" role="status" hidden></div><script type="text/plain" id="profileGameSource">
@@ -1729,7 +1729,16 @@ function stationNorthReturnText(){
  const relative=["前","右前","右","右後ろ","後ろ","左後ろ","左","左前"][sector],key=["W","W+D","D","S+D","S","S+A","A","W+A"][sector],remaining=Math.max(0,reach(b)-2.20);
  return "赤い路線案内："+relative+" "+(remaining<.5?"すぐ近く":"あと約"+Math.ceil(remaining)+"m")+"（"+key+"で近づく）";
 }
+const stationNorthDirectory=document.createElement("aside");stationNorthDirectory.id="stationNorthDirectory";stationNorthDirectory.hidden=true;stationNorthDirectory.setAttribute("aria-label","駅北の現地案内");stationNorthDirectory.style.cssText="position:fixed;z-index:31;left:50%;top:12px;transform:translateX(-50%);max-width:calc(100vw - 24px);padding:6px 9px;background:#f7e6c9ef;color:#49332f;border:1px solid #a58b70;border-radius:5px;text-align:center;font:600 12px system-ui;pointer-events:none;white-space:normal";
+const stationNorthDirectoryHeading=document.createElement("div");stationNorthDirectoryHeading.textContent="地下広場の案内";stationNorthDirectory.append(stationNorthDirectoryHeading);
+const stationNorthDirectoryRow=document.createElement("div");stationNorthDirectoryRow.style.cssText="display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin-top:4px";
+for(const [label,color] of [["西　市民の木","#56764c"],["北　無料の水","#28657d"],["東　七灯ガス燈","#976e35"]]){const chip=document.createElement("span");chip.textContent=label;chip.style.cssText="padding:3px 6px;border-radius:3px;color:#fff8dd;background:"+color;stationNorthDirectoryRow.append(chip);}stationNorthDirectory.append(stationNorthDirectoryRow);document.body.append(stationNorthDirectory);
+const stationNorthDirectoryCSS=document.createElement("style");stationNorthDirectoryCSS.textContent="@media(max-width:900px){#stationNorthDirectory{top:12px!important;left:280px!important;right:196px!important;transform:none!important;max-width:none!important;font-size:11px!important;}#stationNorthDirectory span{padding:2px 4px!important}}@media(max-width:700px){#stationNorthDirectory{top:96px!important;right:8px!important;left:auto!important;max-width:calc(100% - 260px)!important;}}";document.head.append(stationNorthDirectoryCSS);
 function stationNorthHintTick(target){
+ const directoryHere=!INTRO.active&&!document.querySelector("dialog[open]")&&!travel.fall&&!travel.swim&&x>=439&&x<=452&&z>=604&&z<=633&&(stationNorthLanding()||stationNorthPlaza()||z>=618&&z<=630);
+ const dirHead=mallMode?.m?.id==="north-station"&&mallMode.f===0?(z<614.9?"木・七灯：南へ戻り、赤い庇を過ぎて左右へ":"木・七灯：緑・金の案内札から南側の銘板へ"):"正面の階段中央を北へ";
+ if(directoryHere&&stationNorthDirectoryHeading.textContent!==dirHead)stationNorthDirectoryHeading.textContent=dirHead;
+ if(stationNorthDirectory.hidden===directoryHere)stationNorthDirectory.hidden=!directoryHere;
  const inZone=mallMode?.m?.id==="north-station"&&mallMode.f===0&&x>=438&&x<=454&&z>=602&&z<=620;
  if(!inZone||stationNorthRouteRead)stationNorthReturnHint=false;
  const t=stationNorthReturnHint&&!document.querySelector("dialog[open]")&&!travel.fall&&!travel.swim&&actionRecovered(actors[0])&&!target?.stationNorthTransit?stationNorthReturnText():"";
@@ -1772,15 +1781,15 @@ function stationNorthReadBoard(o){
  if(!stationNorthCanRead(o)){actTell("路線案内板に近づこう。");return false;}
  const fresh=!stationNorthRouteRead;stationNorthRouteRead=true;stationNorthReturnHint=false;stationNorthHintBox.hidden=true;
  if(fresh)npcLedgerSave();
- actTell(stationNorthRouteNote+(fresh?" Jの街のメモに記録した。":"（街のメモに記録済み）")+(o.stationNorthEntrance?" 北の階段をそのまま下りる。左の赤い庇がバス路線案内、青い床印の先の右手が無料の水。":" 青い床印の先、右手に無料の水飲み場。"));return true;
+ actTell(stationNorthRouteNote+(fresh?" Jの街のメモに記録した。":"（街のメモに記録済み）")+(o.stationNorthEntrance?" まず正面の広い階段の中央を北へ、最後まで下りる。地下広場で西は市民の木、北は青い庇の無料水、東は七灯。木と七灯は赤い庇の南から左右へ、南側の銘板を読む。赤い庇は路線案内。":" 青い床印の先、右手に無料の水飲み場。"));return true;
 }
 function publicWaterDrink(o){
  if(!publicWaterCanDrink(o)){actTell("水飲み場に近づこう。");return false;}
  const v=actionVitals(actors[0]),before=v.drink;
  v.drink=growthMax(v,"drink");survivalHud();
- const hint=o.publicWaterFountain==="stationNorth"&&!stationNorthRouteRead;
+ const northWater=o.publicWaterFountain==="stationNorth",hint=northWater&&!stationNorthRouteRead;
  if(hint)stationNorthReturnHint=true;
- actTell((before>=growthMax(v,"drink")-.05?"喉は潤っている。":"水を飲んだ。水分 全回復（無料）")+(hint?" 南の赤い庇。 "+stationNorthReturnText()+"。":""));if(hint)stationNorthHintTick(o);return true;
+ actTell((before>=growthMax(v,"drink")-.05?"喉は潤っている。":"水を飲んだ。水分 全回復（無料）")+(hint?" 南の赤い庇。 "+stationNorthReturnText()+"。":northWater?" 木・七灯へは南に戻り、赤い庇を過ぎたら西・東の色札へ。":""));if(hint)stationNorthHintTick(o);return true;
 }
 function survivalRestore(food,drink,hp=0){
  const v=actionVitals(actors[0]);v.food=clamp(v.food+food,0,growthMax(v,"food"));v.drink=clamp(v.drink+drink,0,growthMax(v,"drink"));v.hp=clamp(v.hp+hp,0,v.max);survivalHud();
@@ -6740,7 +6749,7 @@ const stationHub=(()=>{
  for(const side of [-1,1]){
   landmark("路線案内",443.23,1.82,613.34+side*.22,side,"shop");const q=streetSigns.at(-1);q.restaurantNormal=[0,side];q.maxFont=21;Object.assign(q.e.style,{background:"#ba4939",color:"#fff8dd",border:"1px solid #f7e6c9"});
  }
- landmark("はまかぜ駅北・輪の広場",445,6.50,622.30,1,"store");Object.assign(streetSigns.at(-1).e.style,{background:"#f7e6c9",color:"#49332f",border:"1px solid #895035"});
+ landmark("はまかぜ駅北・輪の広場",445,6.50,622.30,1,"store");streetSigns.at(-1).maxFont=19;streetSigns.at(-1).stationNorthTitle=true;Object.assign(streetSigns.at(-1).e.style,{background:"#f7e6c9",color:"#49332f",border:"1px solid #895035"});
  // Two recognizable station features in the ordinary arrival sightline:
  // ochre / vermilion canopies above the existing functional route board and drink station;
  // a miniature RED railway direction marker, never a fabricated second railway line.
@@ -6758,7 +6767,7 @@ const stationHub=(()=>{
  // Water icon is readable even when the bowl itself is below the camera. Flat plaques on opposing canopy edges.
  for(const [z,side] of [[608.83,1],[607.35,-1]]){const X=447,Y=1.77,C=hex(0xf7e6c9);bx(X-.23,Y-.19,z-.045,.46,.38,.09,0x28657d);const P=(x,y)=>[X+x,Y+y,z+side*.05];quad(P(0,.15),P(.14,-.02),P(.09,-.14),P(-.09,-.14),C);quad(P(-.14,-.02),P(0,.15),P(.09,-.14),P(-.09,-.14),C);}
  // Station wayfinding, not a generated quest route. Public signs match the existing safe pedestrian path.
- function stationWaySign(label,a,b,h){landmark(label,a,groundWorld(a,b)+h,b,1,"shop");const q=streetSigns.at(-1);q.restaurantNormal=[0,1];Object.assign(q.e.style,{background:"#28657d",color:"#fff8dd",border:"1px solid #f7e6c9",whiteSpace:"nowrap"});}
+ function stationWaySign(label,a,b,h){landmark(label,a,groundWorld(a,b)+h,b,1,"shop");const q=streetSigns.at(-1);q.restaurantNormal=[0,1];q.stationNorthCue=true;Object.assign(q.e.style,{whiteSpace:"nowrap"});q.e.style.setProperty("background","#28657d","important");q.e.style.setProperty("color","#fff8dd","important");q.e.style.setProperty("border","1px solid #f7e6c9","important");}
  // The existing entrance direction sign now has a readable physical face on the landing, 2–3 steps from M arrival.
  {const X=442.78,Z=627.42,Y=groundWorld(X+.55,Z),H=Y+1.22;
   stationNorthEntranceObject=group("landmark","駅北入口の路線案内",()=>{
@@ -6767,26 +6776,30 @@ const stationHub=(()=>{
    for(const side of [-1,1]){const z=side<0?Z-.029:Z+.18,P=(a,b)=>[X+a,H+b,z],C=hex(0xf7e6c9);quad(P(.075,-.285),P(1.265,-.285),P(1.265,.285),P(.075,.285),C);
     const R=hex(0xba4939),B=hex(0x28657d);quad(P(.14,.06),P(1.19,.06),P(1.19,.20),P(.14,.20),R);quad(P(.14,-.17),P(1.19,-.17),P(1.19,-.05),P(.14,-.05),B);}
   },{stationNorthTransit:true,stationNorthEntrance:true,materialKey:"metal",anchored:true,reading:stationNorthRouteNote});
-  for(const side of [-1,1]){landmark("階段の下　路線案内・無料の水",X+.67,H+.47,Z+.08+side*.12,side,"shop");const q=streetSigns.at(-1);q.restaurantNormal=[0,side];q.maxFont=21;Object.assign(q.e.style,{background:"#f7e6c9",color:"#49332f",border:"1px solid #895035",whiteSpace:"nowrap"});}
+  for(const side of [-1,1]){landmark("入口案内",X+.67,H+.47,Z+.08+side*.12,side,"shop");const q=streetSigns.at(-1);q.restaurantNormal=[0,side];q.maxFont=15;q.stationNorthCue=true;Object.assign(q.e.style,{background:"#f7e6c9",color:"#49332f",border:"1px solid #895035",whiteSpace:"nowrap"});}
  }
 
  // Permanent landmark sign at actual descent and B1 fork; the signs never take E or generate a route.
- function northSightSign(label,X,Y,Z,side,color){landmark(label,X,Y,Z,side,"shop");const q=streetSigns.at(-1);q.restaurantNormal=[0,side];q.maxFont=23;Object.assign(q.e.style,{background:color,color:"#fff8dd",border:"1px solid #e9d5a7",whiteSpace:"nowrap",padding:"3px 7px"});}
+ function northSightSign(label,X,Y,Z,side,color){landmark(label,X,Y,Z,side,"shop");const q=streetSigns.at(-1);q.restaurantNormal=[0,side];q.maxFont=18;q.stationNorthCue=true;Object.assign(q.e.style,{whiteSpace:"nowrap",padding:"3px 7px"});q.e.style.setProperty("background",color,"important");q.e.style.setProperty("color","#fff8dd","important");q.e.style.setProperty("border","1px solid #e9d5a7","important");}
  bx(440.75,4.25,619.62,8.5,.47,.18,0x536e62);
  northSightSign("階段下　西：市民の木　東：七灯ガス燈",445,4.50,619.82,1,"#536e62");
  for(const [X,C] of [[435.7,0x64864e],[454.4,0x9b793b]]){bx(X-1.03,1.42,614.92,2.06,.54,.12,C);for(const q of [-.98,.92])bx(X+q,-.39,614.97,.065,1.82,.08,0x895035);}
  northSightSign("← 市民の木",435.7,1.70,615.055,1,"#56764c");
  northSightSign("七灯ガス燈 →",454.4,1.70,615.055,1,"#976e35");
+ northSightSign("市民の木・西",435.7,1.70,614.91,-1,"#56764c");
+ northSightSign("七灯ガス燈・東",454.4,1.70,614.91,-1,"#976e35");
+ northSightSign("市民の木・西",436.9,1.70,615.00,1,"#56764c");streetSigns.at(-1).restaurantNormal=[1,0];
+ northSightSign("七灯ガス燈・東",453.3,1.70,615.00,1,"#976e35");streetSigns.at(-1).restaurantNormal=[-1,0];
  // Discrete square pavement inlays tied to the existing plaza design, not a line or a path planner.
  for(const [X,C] of [[435.7,0x829f61],[454.4,0xd5ad65]]){for(let i=0;i<2;i++)for(let j=0;j<2;j++){const a=X-.8+i*.8,b=615.1+j*.8;quad([a,-.363,b],[a+.72,-.363,b],[a+.72,-.363,b+.72],[a,-.363,b+.72],hex(C));}}
- stationWaySign("左：赤い路線案内　右奥：水",445,614.50,2.17);
- {const q=streetSigns.at(-1);q.maxFont=22;}
+ stationWaySign("北：青い庇・水",445,614.50,2.17);
+ {const q=streetSigns.at(-1);q.maxFont=16;}
  // Red floor arrow crossing the pedestrian lane points directly to the real board, no runtime routing.
  {const y=-.355,R=hex(0xba4939);for(let j=0;j<5;j++){const a=444.38+j*.37;quad([a,y,613.12],[a+.23,y,613.12],[a+.23,y,613.43],[a,y,613.43],R);}
  for(const v of [[444.45,y,612.98],[443.95,y,613.275],[444.45,y,613.57]])verts.push(...v,...R);}
  
- stationWaySign("水 →",445,608.5,1.92);
- {const q=streetSigns.at(-1);q.maxFont=18;q.e.style.fontSize="8px";q.e.style.padding="2px 4px";q.e.style.maxWidth="6em";}
+ stationWaySign("無料の水 →",445,608.5,1.92);
+ {const q=streetSigns.at(-1);q.maxFont=16;q.e.style.fontSize="8px";q.e.style.padding="2px 4px";q.e.style.maxWidth="8em";}
  // Cyan floor markers are small planar decals, follow the walkable B1 floor, and never add solid bodies.
  const W=hex(0x4f9fb8);
  for(let b=614;b>=609;b-=.65){
@@ -6795,12 +6808,7 @@ const stationHub=(()=>{
  }
  {const a=447,b=608.55,y=groundWorld(a,b)+.039;for(const v of [[a-.08,y,b+.25],[a+.58,y,b],[a-.08,y,b-.25]])verts.push(...v,...W);}
  // Permanent red physical wayfinding. No generated quest path. From the water look south or left at the red marks.
- {const C=hex(0xba4939);for(let i=0;i<8;i++){
-   const u=i/7,a=446.24-1.48*u,b=608.42+4.30*u,y=groundWorld(a,b)+.048;
-   // Narrow southbound V chevron, shown along the actual safe pedestrian lane.
-   quad([a-.19,y,b-.12],[a-.105,y,b-.18],[a+.04,y,b+.06],[a-.045,y,b+.14],C);
-   quad([a+.04,y,b+.06],[a+.20,y,b-.11],[a+.27,y,b-.045],[a-.045,y,b+.14],C);
-  }
+ {
   // Visible from the ordinary drink position while looking north: a small red turn-back sign on the same canopy.
   const y=1.51,X=445.46,Z=607.37;
   bx(X-.35,y-.14,Z-.06,.70,.28,.09,0xba4939);bx(X-.27,y-.05,Z+.04,.54,.06,.01,0xf7e6c9);
@@ -6846,8 +6854,10 @@ const stationHub=(()=>{
   globe(0,4.70,0,.46);
   for(let i=0;i<6;i++){const a=i*Math.PI/3,dx=Math.cos(a),dz=Math.sin(a),r=1.34,h=i%2?3.77:4.04;const q=[P(0,2.89,0),P(dx*.48,2.97,dz*.48),P(dx*.96,2.94,dz*.96),P(dx*r,3.15,dz*r),P(dx*r,h-.40,dz*r)];for(let j=0;j<q.length-1;j++)civicTube(q[j],q[j+1],.065,.048,6,gilt);globe(dx*r,h,dz*r,.35);}
  },{materialKey:"metal",anchored:true,mallFloor:civicFloor,reading:"記念ガス燈。七つの灯りが夜の駅前を照らす。"});
- northSightSign("市民の木",treeX,1.25,treeZ+2.86,1,"#56764c");
- northSightSign("七灯の記念ガス燈",lampX,1.38,lampZ+1.66,1,"#976e35");
+ northSightSign("市民の木・銘板",treeX,1.25,treeZ+2.86,1,"#56764c");
+ northSightSign("市民の木・銘板",treeX+.6,1.25,treeZ+2.86,1,"#56764c");streetSigns.at(-1).restaurantNormal=[1,0];
+ northSightSign("七灯・銘板",lampX,1.38,lampZ+2.55,1,"#976e35");
+ northSightSign("七灯・銘板",lampX-.6,1.38,lampZ+2.55,1,"#976e35");streetSigns.at(-1).restaurantNormal=[-1,0];
  const gasPlaque=group("landmark","記念ガス燈・銘板",()=>{bx(lampX-.42,civicY+.14,lampZ+2.22,.84,.52,.16,0x7c6745);bx(lampX-.34,civicY+.31,lampZ+2.39,.68,.24,.035,0xe5bd73);},{mallFloor:civicFloor,stationSight:true,materialKey:"metal",anchored:true,reading:"記念ガス燈。七つの灯りが夜の駅前を照らす。夕方には足元の石畳も暖色に染まる。"});stationSightObjects.push(gasPlaque);
 
  // A compact red train on an elevated display is public wayfinding toward the actual ten-kilometer station.
@@ -6968,7 +6978,7 @@ const stationHub=(()=>{
  for(const b of [631-.12,693+.12])for(let f=3;f<9;f++)bx(410,mallFloorHeight(m,f)+1.15,b,70,1.15,.11,0x78a2b3);
  for(let f=0;f<7;f++)bx(474,mallFloorHeight(m,3)+f*3.7,633,6.6,3.7,7.5,f%2?0x8daab7:0xaf806c);
  landmark("はまかぜ駅・駅ビル",445,15.2,630.72,-1,"store");
- landmark("遠州百貨館・双館",380,13.4,585.12,1,"store");landmark("輪の広場・サンクンガーデン",445,2.65,620.1,1,"store");
+ landmark("遠州百貨館・双館",380,13.4,585.12,1,"store");landmark("輪の広場",445,2.65,620.1,1,"store");streetSigns.at(-1).maxFont=15;streetSigns.at(-1).stationNorthTitle=true;
  districtMeshes.push({x:425,z:580,verts});verts=old;
  m.islandSt=islandSt;m.terraceSt=terraceSt;m.deckSt=deckSt;m.stationRise=stationRise;m.deptEdges=deptEdges;m.stationEdge=e;return m;
 })();
@@ -15881,7 +15891,19 @@ function fixedCaveSignAction(){
 function paintSigns(m,eye,w,h){
  const caveSignAction=fixedCaveSignAction();
  const signBoxes=signVisibleBoxes(eye),classroom=storyClassInside()&&residentFloor(actors[0])===1&&!mallMode;
- const hud=document.querySelector(".tag").getBoundingClientRect(),candidates=[];for(const s of streetSigns){
+ const hud=document.querySelector(".tag").getBoundingClientRect(),candidates=[],northDirectoryZone=x>=439&&x<=452&&z>=604&&z<=633;
+ let northHead=null;
+ if(x>=423&&x<=466&&z>=604&&z<=633){
+  const H=playerDrawGround()+1.58*residentHeight(actors[0]),xs=[],ys=[];
+  for(const A of [x-.30,x+.30])for(const B of [z-.30,z+.30])for(const Y of [H-.38,H+.17]){
+   const Q=A*m[3]+Y*m[7]+B*m[11]+m[15];if(Q<=.08)continue;
+   xs.push((1+(A*m[0]+Y*m[4]+B*m[8]+m[12])/Q)*innerWidth*.5);ys.push((1-(A*m[1]+Y*m[5]+B*m[9]+m[13])/Q)*innerHeight*.5);
+  }
+  if(xs.length)northHead=[Math.min(...xs)-5,Math.min(...ys)-5,Math.max(...xs)+5,Math.max(...ys)+5];
+ }
+ for(const s of streetSigns){
+  if(northDirectoryZone&&s.stationNorthTitle){s.e.hidden=true;continue;}
+  if(northDirectoryZone&&s.stationNorthCue&&s.e.textContent.startsWith("階段下")){s.e.hidden=true;continue;}
   if(s.toolInterior&&(x<s.toolInterior[0]||x>s.toolInterior[2]||z<s.toolInterior[1]||z>s.toolInterior[3]||residentFloor(actors[0])!==1)){s.e.hidden=true;continue;}if(s.homeExitSign&&!homeRoomInside()){s.e.hidden=true;continue;}if(s.fixedCaveOffer&&fixedCaveOpen()||s.fixedCaveGuide&&!fixedCaveOpen()){s.e.hidden=true;continue;}
   if(s.fixedCaveOffer||s.fixedCaveInfoSign){
    const p=caveSignAction,ids=s.fixedCaveOffer?["fixed-cave-offer","fixed-cave-guild-report"]:s.fixedCaveInfoSign==="lake"?["fixed-cave-lake"]:["fixed-cave-diner","fixed-cave-diner-inside","fixed-cave-mother-report"];
@@ -15898,7 +15920,7 @@ function paintSigns(m,eye,w,h){
    if(forestRestSafe(s.bench)&&!forestRestRenderPick){const raw=pick(),direct=interactStructure(raw)?null:raw;forestRestRenderPick={raw,chosen:interactPick(direct)};}
    const label=forestRestPromptLabel(s.bench,forestRestRenderPick?.chosen);if(s.e.textContent!==label)s.e.textContent=label;if(forestRestRenderPick?.chosen===s.bench){s.e.hidden=true;continue;}
   }
-  s.e.hidden=false;s.e.style.left=((X+1)*50)+"%";s.e.style.top=((1-Y)*50)+"%";s.e.style.fontSize=clamp(h/Math.min(devicePixelRatio||1,1.55)*.25/q,lit?16:9,s.bench?16:s.e.classList.contains("forestTrailGuide")?20:s.maxFont??(s.e.textContent==="遠州用事ギルド・受付"?27:48)).toFixed(1)+"px";const r=s.e.getBoundingClientRect(),over=r.left<hud.right&&r.right>hud.left&&r.top<hud.bottom&&r.bottom>hud.top;s.e.style.opacity=s.homeExitSign?"1":over?".20":d<2.5&&!lit?".45":"1";
+  s.e.hidden=false;s.e.style.left=((X+1)*50)+"%";s.e.style.top=((1-Y)*50)+"%";s.e.style.fontSize=clamp(h/Math.min(devicePixelRatio||1,1.55)*.25/q,lit?16:9,s.bench?16:s.e.classList.contains("forestTrailGuide")?20:s.maxFont??(s.e.textContent==="遠州用事ギルド・受付"?27:48)).toFixed(1)+"px";const r=s.e.getBoundingClientRect(),over=r.left<hud.right&&r.right>hud.left&&r.top<hud.bottom&&r.bottom>hud.top;if(northHead&&s.x>=423&&s.x<=466&&s.z>=604&&s.z<=633&&(r.left<4||r.right>innerWidth-4||r.top<4||r.bottom>innerHeight-4||r.left<northHead[2]&&r.right>northHead[0]&&r.top<northHead[3]&&r.bottom>northHead[1])){s.e.hidden=true;continue;}s.e.style.opacity=s.homeExitSign?"1":over?".20":d<2.5&&!lit?".45":"1";
   const name=s.e.textContent,main=s.homeExitSign||(!STORY.stamp&&STORY.phase==="deliver"&&name.includes("夜間教室"))||(!STORY.stamp&&["register","boards","stamp"].includes(STORY.phase)&&name.includes("用事ギルド"));
   candidates.push({e:s.e,r,d,main});
  }
