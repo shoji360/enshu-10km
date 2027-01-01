@@ -30,14 +30,16 @@
   "embedded_cave_textures": 27,
   "tate_wide": {
     "entry": "tate/",
-    "build": "p32-wide1",
+    "build": "p33-wide1",
     "bounds_m": [
       160,
       200
     ],
     "roofs": 56,
     "enemy_count": 27,
-    "tate_js_sha256": "f1729a9a69ca730ae0973c70454c8acacc6f65a7d692e61f8ebe2dbdd9b0a02f",
-    "source_lab_sha256": "4f1d71b5e4023c616c16f5173962a6632eaf5be635cf40006a9de07578af351d"
+    "tate_js_sha256": "f93679377f33afeb1c8b6fd6ca525a21f596526f5c206d0e084421977d5b2448",
+    "source_lab_sha256": "3a9f748bfc15900297e6225bc5f35ff55b6009cdf948dc3d7246c8c931e1ad3a",
+    "equipment_source_commit": "ae473a8003988605586cd7e936e6695c31e01b64",
+    "equipment_count": 39
   }
 }
