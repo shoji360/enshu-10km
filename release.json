@@ -30,17 +30,21 @@
   "embedded_cave_textures": 27,
   "tate_wide": {
     "entry": "tate/",
-    "build": "p37-wide1",
+    "build": "p38-wide1",
     "bounds_m": [
       160,
       200
     ],
     "roofs": 56,
     "enemy_count": 27,
-    "tate_js_sha256": "5b85a083729cead60a19d6aa9312b905f288b052be4d907753466c7bcda946ed",
+    "tate_js_sha256": "a77713f1d590d7faa8ab189b680af3ea023402efa5ccc1f4afa0b9d5eb0fd052",
     "source_lab_sha256": "3a41b54cd5fd95f2ac8441d57139eb382d01cc3e02ff97905d1bd027e429171c",
     "equipment_source_commit": "ae473a8003988605586cd7e936e6695c31e01b64",
     "equipment_count": 39,
-    "wand_visual_scale": 1.25
+    "wand_visual_scale": 1.25,
+    "cast_source_commit": "3957c41bbe926aeeec7cb27574d12b4e07d3ac18",
+    "cast_count": 83,
+    "cast_triangles": 28499,
+    "cast_mode": "tate/?cast=1"
   }
 }
